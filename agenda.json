@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-02T18:09:38+00:00",
+  "updated_at": "2026-12-02T18:10:31+00:00",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -2791,6 +2791,22 @@
       "end_time": "13:00",
       "price": "25 € (taller + pica-pica + copa de vi)",
       "description": "Reserva a info@massisdelalbera.com."
+    },
+    {
+      "id": "2026-12-05-12-30-toxic-picnic-palamos",
+      "title": "Toxic Picnic (1a edició): Jake Maxwell, Sheebam i Marmara",
+      "date": "2026-12-05",
+      "venue": "Hotel Mas Ribas",
+      "municipality": "Palamós",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/toxic_picnic/",
+      "source_label": "@toxic_picnic (cartell compartit per Hotel Mas Ribas)",
+      "checked_on": "2026-12-02",
+      "start_time": "12:30",
+      "artists": "Jake Maxwell, Sheebam, Marmara",
+      "price": "Taquilla inversa · plat d'arròs La Paella Brava 15 €",
+      "description": "Música original. Reserves per a l'arròs per Instagram a @toxic_picnic."
     }
   ]
 }
