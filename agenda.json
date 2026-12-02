@@ -225,6 +225,20 @@
       "start_time": "19:00"
     },
     {
+      "id": "2026-12-04-19-00-a-casa-na-clementina-arderiu-cadaques-19-castello-d-empuries",
+      "title": "«A casa na Clementina Arderiu, Cadaqués 1959»",
+      "date": "2026-12-04",
+      "venue": "Capella del Convent de Santa Clara",
+      "municipality": "Castelló d'Empúries",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/aj_castellodempuries/",
+      "source_label": "@aj_castellodempuries",
+      "checked_on": "2026-12-02",
+      "start_time": "19:00",
+      "description": "Biografia teatralitzada. Organitza la Biblioteca Ramon Bordas i Estragués."
+    },
+    {
       "id": "2026-12-04-19-45-gala-final-de-viu-en-viu-girona",
       "title": "Gala final De Viu en Viu",
       "date": "2026-12-04",
@@ -583,6 +597,19 @@
       "checked_on": "2026-12-02"
     },
     {
+      "id": "2026-12-04-nit-gib-s-obert-pel-pont-de-la-purissima-platja-d-aro",
+      "title": "Gib's obert pel pont de la Puríssima",
+      "date": "2026-12-04",
+      "venue": "Gib's",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/gibs_platjadaro/",
+      "source_label": "@gibs_platjadaro",
+      "checked_on": "2026-12-02",
+      "time_label": "Nit"
+    },
+    {
       "id": "2026-12-05-00-30-la-mona-salt",
       "title": "La Mona",
       "date": "2026-12-05",
@@ -681,6 +708,19 @@
       "start_time": "10:00"
     },
     {
+      "id": "2026-12-05-10-00-reobertura-de-rockaway-beach-tossa-de-mar",
+      "title": "Reobertura de Rockaway Beach",
+      "date": "2026-12-05",
+      "venue": "Rockaway Beach",
+      "municipality": "Tossa de Mar",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/rockawaybeachtossa/",
+      "source_label": "@rockawaybeachtossa",
+      "checked_on": "2026-12-02",
+      "start_time": "10:00"
+    },
+    {
       "id": "2026-12-05-10-30-grallers-30-anys-cercavila-torroella-de-montgri",
       "title": "Grallers 30 anys: cercavila",
       "date": "2026-12-05",
@@ -705,6 +745,20 @@
       "source_label": "Cens BravaParty",
       "checked_on": "2026-12-02",
       "start_time": "10:30"
+    },
+    {
+      "id": "2026-12-05-11-00-els-guies-ufissials-calonge-i-sant-antoni",
+      "title": "Els Guies Ufissials",
+      "date": "2026-12-05",
+      "venue": "Plaça de la Doma (punt de trobada)",
+      "municipality": "Calonge i Sant Antoni",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/activitats_baixemporda/",
+      "source_label": "@activitats_baixemporda",
+      "checked_on": "2026-12-02",
+      "start_time": "11:00",
+      "description": "Visita teatralitzada i familiar pel nucli antic de Calonge (Calonge Poble del Llibre)."
     },
     {
       "id": "2026-12-05-12-00-les-muses-conferencia-l-escala",
@@ -732,22 +786,6 @@
       "source_label": "@lasaladelcinema",
       "checked_on": "2026-12-02",
       "start_time": "12:00"
-    },
-    {
-      "id": "2026-12-05-15-00-fino-sant-feliu-de-guixols",
-      "title": "FINO",
-      "date": "2026-12-05",
-      "venue": "La Salada",
-      "municipality": "Sant Feliu de Guíxols",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/finocb/",
-      "source_label": "@finocb",
-      "checked_on": "2026-12-02",
-      "start_time": "18:00",
-      "artists": "Derumber's (rumba en directe) + 5 DJs: Ruggy, Licco, D-San, Gennkie i Kaay",
-      "price": "Gratis amb llista",
-      "end_time": "02:00"
     },
     {
       "id": "2026-12-05-16-00-xocoliada-de-la-colla-la-liada-palamos",
@@ -829,6 +867,22 @@
       "source_label": "temporada-alta.com",
       "status": "confirmed",
       "checked_on": "2026-12-02"
+    },
+    {
+      "id": "2026-12-05-15-00-fino-sant-feliu-de-guixols",
+      "title": "FINO",
+      "date": "2026-12-05",
+      "venue": "La Salada",
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/finocb/",
+      "source_label": "@finocb",
+      "checked_on": "2026-12-02",
+      "start_time": "18:00",
+      "artists": "Derumber's (rumba en directe) + 5 DJs: Ruggy, Licco, D-San, Gennkie i Kaay",
+      "price": "Gratis amb llista",
+      "end_time": "02:00"
     },
     {
       "id": "2026-12-05-18-00-el-palmeo-platja-d-aro",
@@ -1131,6 +1185,20 @@
       "start_time": "22:30"
     },
     {
+      "id": "2026-12-05-22-30-manu-navas-en-directe-roses",
+      "title": "Manu Navas en directe",
+      "date": "2026-12-05",
+      "venue": "Harry's Bar",
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/harrys___bar/",
+      "source_label": "@harrys___bar",
+      "checked_on": "2026-12-02",
+      "start_time": "22:30",
+      "artists": "Manu Navas"
+    },
+    {
       "id": "2026-12-05-23-00-dj-tito-planas-platja-d-aro",
       "title": "DJ Tito Planas",
       "date": "2026-12-05",
@@ -1375,6 +1443,32 @@
       "description": "Vermell compromès, groc indecís, verd solter.",
       "source_url": "https://www.instagram.com/p/DgXUCvqoZOS/",
       "source_label": "@arena_blanes"
+    },
+    {
+      "id": "2026-12-05-nit-bluu-girona",
+      "title": "BLUU",
+      "date": "2026-12-05",
+      "venue": "Lux Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/luxgirona/",
+      "source_label": "@luxgirona",
+      "checked_on": "2026-12-02",
+      "time_label": "Nit"
+    },
+    {
+      "id": "2026-12-05-nit-gib-s-obert-pel-pont-de-la-purissima-platja-d-aro",
+      "title": "Gib's obert pel pont de la Puríssima",
+      "date": "2026-12-05",
+      "venue": "Gib's",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/gibs_platjadaro/",
+      "source_label": "@gibs_platjadaro",
+      "checked_on": "2026-12-02",
+      "time_label": "Nit"
     },
     {
       "id": "2026-12-06-01-00-statuz-platja-d-aro",
@@ -1728,6 +1822,19 @@
       "checked_on": "2026-12-02"
     },
     {
+      "id": "2026-12-06-nit-gib-s-obert-pel-pont-de-la-purissima-platja-d-aro",
+      "title": "Gib's obert pel pont de la Puríssima",
+      "date": "2026-12-06",
+      "venue": "Gib's",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/gibs_platjadaro/",
+      "source_label": "@gibs_platjadaro",
+      "checked_on": "2026-12-02",
+      "time_label": "Nit"
+    },
+    {
       "id": "2026-12-07-00-30-dj-genkie-salt",
       "title": "Mirona Clubs: DJ Genkie",
       "date": "2026-12-07",
@@ -1910,6 +2017,19 @@
       "source_label": "@malavida_platjadaro",
       "checked_on": "2026-12-02",
       "start_time": "23:00"
+    },
+    {
+      "id": "2026-12-07-nit-gib-s-obert-pel-pont-de-la-purissima-platja-d-aro",
+      "title": "Gib's obert pel pont de la Puríssima",
+      "date": "2026-12-07",
+      "venue": "Gib's",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/gibs_platjadaro/",
+      "source_label": "@gibs_platjadaro",
+      "checked_on": "2026-12-02",
+      "time_label": "Nit"
     },
     {
       "id": "2026-12-08-11-00-expo-100-municipis-castell-de-calonge",
@@ -2663,124 +2783,20 @@
       "source_label": "@sttroplloret"
     },
     {
-      "id": "2026-12-04-19-00-a-casa-na-clementina-arderiu-cadaques-19-castello-d-empuries",
-      "title": "«A casa na Clementina Arderiu, Cadaqués 1959»",
-      "date": "2026-12-04",
-      "venue": "Capella del Convent de Santa Clara",
-      "municipality": "Castelló d'Empúries",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/aj_castellodempuries/",
-      "source_label": "@aj_castellodempuries",
-      "checked_on": "2026-12-02",
-      "start_time": "19:00",
-      "description": "Biografia teatralitzada. Organitza la Biblioteca Ramon Bordas i Estragués."
-    },
-    {
-      "id": "2026-12-04-nit-gib-s-obert-pel-pont-de-la-purissima-platja-d-aro",
-      "title": "Gib's obert pel pont de la Puríssima",
-      "date": "2026-12-04",
-      "venue": "Gib's",
-      "municipality": "Platja d'Aro",
+      "id": "2027-01-01-despres-campanades-revetlla-cap-d-any-sala-las-vegas-sant-feliu-de-guixols",
+      "title": "Gran Revetlla de Cap d'Any",
+      "date": "2027-01-01",
+      "time_label": "Després de les campanades",
+      "venue": "Sala Las Vegas",
+      "municipality": "Sant Feliu de Guíxols",
       "comarca": "Baix Empordà",
       "status": "confirmed",
-      "source_url": "https://www.instagram.com/gibs_platjadaro/",
-      "source_label": "@gibs_platjadaro",
-      "checked_on": "2026-12-02",
-      "time_label": "Nit"
-    },
-    {
-      "id": "2026-12-05-10-00-reobertura-de-rockaway-beach-tossa-de-mar",
-      "title": "Reobertura de Rockaway Beach",
-      "date": "2026-12-05",
-      "venue": "Rockaway Beach",
-      "municipality": "Tossa de Mar",
-      "comarca": "Selva",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/rockawaybeachtossa/",
-      "source_label": "@rockawaybeachtossa",
-      "checked_on": "2026-12-02",
-      "start_time": "10:00"
-    },
-    {
-      "id": "2026-12-05-11-00-els-guies-ufissials-calonge-i-sant-antoni",
-      "title": "Els Guies Ufissials",
-      "date": "2026-12-05",
-      "venue": "Plaça de la Doma (punt de trobada)",
-      "municipality": "Calonge i Sant Antoni",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/activitats_baixemporda/",
-      "source_label": "@activitats_baixemporda",
-      "checked_on": "2026-12-02",
-      "start_time": "11:00",
-      "description": "Visita teatralitzada i familiar pel nucli antic de Calonge (Calonge Poble del Llibre)."
-    },
-    {
-      "id": "2026-12-05-22-30-manu-navas-en-directe-roses",
-      "title": "Manu Navas en directe",
-      "date": "2026-12-05",
-      "venue": "Harry's Bar",
-      "municipality": "Roses",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/harrys___bar/",
-      "source_label": "@harrys___bar",
-      "checked_on": "2026-12-02",
-      "start_time": "22:30",
-      "artists": "Manu Navas"
-    },
-    {
-      "id": "2026-12-05-nit-bluu-girona",
-      "title": "BLUU",
-      "date": "2026-12-05",
-      "venue": "Lux Girona",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/luxgirona/",
-      "source_label": "@luxgirona",
-      "checked_on": "2026-12-02",
-      "time_label": "Nit"
-    },
-    {
-      "id": "2026-12-05-nit-gib-s-obert-pel-pont-de-la-purissima-platja-d-aro",
-      "title": "Gib's obert pel pont de la Puríssima",
-      "date": "2026-12-05",
-      "venue": "Gib's",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/gibs_platjadaro/",
-      "source_label": "@gibs_platjadaro",
-      "checked_on": "2026-12-02",
-      "time_label": "Nit"
-    },
-    {
-      "id": "2026-12-06-nit-gib-s-obert-pel-pont-de-la-purissima-platja-d-aro",
-      "title": "Gib's obert pel pont de la Puríssima",
-      "date": "2026-12-06",
-      "venue": "Gib's",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/gibs_platjadaro/",
-      "source_label": "@gibs_platjadaro",
-      "checked_on": "2026-12-02",
-      "time_label": "Nit"
-    },
-    {
-      "id": "2026-12-07-nit-gib-s-obert-pel-pont-de-la-purissima-platja-d-aro",
-      "title": "Gib's obert pel pont de la Puríssima",
-      "date": "2026-12-07",
-      "venue": "Gib's",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/gibs_platjadaro/",
-      "source_label": "@gibs_platjadaro",
-      "checked_on": "2026-12-02",
-      "time_label": "Nit"
+      "artists": "DJ Pere, DJ Toni",
+      "price": "26 € anticipada / 30 € taquilla (consumició + copa de cava)",
+      "description": "Sessió de ball. Entrades a salalasvegas.es o a taquilla (dc i dg des de les 18 h).",
+      "source_url": "https://www.instagram.com/p/DgdBdhLIDf5/",
+      "source_label": "@sala_lasvegas",
+      "checked_on": "2026-12-02"
     }
   ]
 }
