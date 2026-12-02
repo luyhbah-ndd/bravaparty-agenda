@@ -48,7 +48,7 @@ E=[
 ("2026-12-05","17:00",None,"Nit de Puríssims","Mas Sorrer","Gualta",None,"Entrada lliure"),
 ("2026-12-05","17:00",None,"Vespreig amb DJ Tarada","Grallers","Torroella de Montgrí",None,None),
 ("2026-12-05","17:00",None,"Les Muses: performance","Les Muses · Alfolí de la Sal","L'Escala","Sílvia Rodríguez",None),
-("2026-12-05","17:30",None,"El Palmeo","Zsa Zsa","Platja d'Aro","Flamenc, rumba, afrohouse i techno",None),
+("2026-12-05","18:00",None,"El Palmeo","Zsa Zsa","Platja d'Aro","Flamenc, rumba, afrohouse i techno","15 €"),
 ("2026-12-05","18:00",None,"Plàstics: vinils","BEATS","Girona",None,"Gratis"),
 ("2026-12-05","18:00",None,"Concert Yes The Music","Mercat de Nadal","Peratallada",None,None),
 ("2026-12-05","18:00",None,"Cantada de nadales","La Rambla","Sant Feliu de Guíxols",None,None),
@@ -160,6 +160,15 @@ for d,t,l,ti,ve,mu,ar,pr in E:
     if ar: e["artists"]=ar
     if pr: e["price"]=pr
     ev.append(e)
+# Fusió: conserva els plans d'agenda.json que no surten de la llista E (afegits a mà o per altres censos)
+try:
+    prev=json.load(open('agenda.json'))['events']
+except Exception:
+    prev=[]
+# si un id ja existeix a agenda.json, mana la versió d'agenda.json (pot tenir correccions fetes a mà)
+pids={e['id'] for e in prev}
+ev=[e for e in ev if e['id'] not in pids]+prev
+ev.sort(key=lambda e:(e['date'],e.get('start_time') or '99'))
 out={"schema_version":"2.0.0","updated_at":datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),"timezone":"Europe/Madrid","events":ev}
 json.dump(out,open('agenda.json','w'),ensure_ascii=False,indent=1)
 print(len(ev))
