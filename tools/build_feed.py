@@ -4,7 +4,7 @@ H={"La Mirona":"salalamirona","Zsa Zsa":"zsazsadiscotheque","Mala Vida":"malavid
 "Massís de l'Albera":"massisdelalbera.com","Sala del Cinema":"lasaladelcinema","Grallers":"lasaladelcinema","Mas Sorrer":"massorrer","TZVR Club":"tzvrclub","BEATS":"plaaaastics",
 "Be Out":"beoutdisco","El Club":"its.babylongroup","La Salada":"finocb","El Mas Ribas":"toxic_picnic","Vermuteria LU":"vermuterialu","Can Font":"terramar_visites",
 "La Punta":"ultramarclub","Millennium":"thebabyraves","Replay":"miki_pujol","Bar CER":"sotasons.emporda","Clara":"clara__begur","La Fàbrica":"lafabrica.calonge","Auditori":"auditori_gi",
-"Platea":"platea_girona","Les Muses":"lesmuses_lescala","Palau d'Esports":"femplatjadaro","Kandinsky":"bravaparty","Local Social":"festesmajors","Pl. Mn. Baldiri Reixac":"santacristina_aj"}
+"Platea":"platea_girona","Cerveseria del Barri Vell":"cerveseria.barrivell","Sala Las Vegas":"sala_lasvegas","Hotel Samba":"palacining","Ultramar":"this.order","El Club":"elclubgirona","Les Muses":"lesmuses_lescala","Palau d'Esports":"femplatjadaro","Kandinsky":"bravaparty","Local Social":"festesmajors","Pl. Mn. Baldiri Reixac":"santacristina_aj"}
 G={"Girona":"Gironès","Salt":"Gironès","Platja d'Aro":"Baix Empordà","Sant Feliu de Guíxols":"Baix Empordà","Calonge":"Baix Empordà","Palamós":"Baix Empordà","L'Estartit":"Baix Empordà",
 "Torroella de Montgrí":"Baix Empordà","Santa Cristina d'Aro":"Baix Empordà","La Bisbal d'Empordà":"Baix Empordà","Begur":"Baix Empordà","Gualta":"Baix Empordà","Peratallada":"Baix Empordà",
 "Figueres":"Alt Empordà","L'Escala":"Alt Empordà","Cadaqués":"Alt Empordà","Castelló d'Empúries":"Alt Empordà","Llançà":"Alt Empordà","Pedret i Marzà":"Alt Empordà","Vilajuïga":"Alt Empordà",
@@ -100,6 +100,20 @@ E=[
 ("2026-12-08","19:00",None,"Quina","Cabanes","Cabanes",None,None),
 ("2026-12-08","19:00",None,"Quina","Llers","Llers",None,None),
 ("2026-12-08","19:00",None,"Quina","Sant Miquel de Fluvià","Sant Miquel de Fluvià",None,None),
+("2026-12-03","23:30",None,"Eleccions a la Santa Casa","Platea","Girona","Cosmik, Owlow, Pol Arroyo",None),
+("2026-12-04","23:30",None,"Especial sopars d'empresa","Federal Cafè","Figueres",None,"Portes 23:30"),
+("2026-12-04","00:30",None,"La Santa Casa","Platea","Girona","Aarpa, Arzze",None),
+("2026-12-04",None,"Nit","Friday Music","El Club","Girona","Vanto Degree (all night long)","Llista a Fourvenues"),
+("2026-12-05",None,"Nit","Entredoscuerdas","Cerveseria del Barri Vell","Girona",None,None),
+("2026-12-05",None,"Nit","Érase una vez los 80","Sala Las Vegas","Sant Feliu de Guíxols","Jorge Santini",None),
+("2026-12-05","00:30",None,"La Santa Casa","Platea","Girona","Adco & Brunz","Entrades a plateagirona.com"),
+("2026-12-06","11:30",None,"Concert Vermut","Bar Hotel Samba","Lloret de Mar","El Güeno (rumba)","Entrada lliure"),
+("2026-12-11",None,"Nit","Krasi","Cerveseria del Barri Vell","Girona",None,None),
+("2026-12-12",None,"Nit","Toni Cayena","Cerveseria del Barri Vell","Girona",None,None),
+("2026-12-12","23:00",None,"Planta Baixa","Ultramar Club","L'Escala","This Order + Angela Blackburn",None),
+("2026-12-18",None,"Nit","Sons al Parc","Cerveseria del Barri Vell","Girona",None,None),
+("2026-12-19",None,"Nit","Babylon Group","Cerveseria del Barri Vell","Girona",None,None),
+("2026-12-24",None,"Nit","Regi & Friends","Cerveseria del Barri Vell","Girona",None,None),
 ]
 def slug(s):
     s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()
@@ -113,6 +127,7 @@ for d,t,l,ti,ve,mu,ar,pr in E:
     seen.add(i)
     e={"id":i,"title":ti,"date":d,"venue":ve,"municipality":mu,"comarca":G[mu],"status":"confirmed",
        "source_url":f"https://www.instagram.com/{h}/","source_label":f"@{h}" if h!='bravaparty' else "Cens BravaParty","checked_on":"2026-12-02"}
+    
     if t: e["start_time"]=t
     if l and not t: e["time_label"]=l
     if ar: e["artists"]=ar
