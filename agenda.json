@@ -1,6 +1,6 @@
 {
  "schema_version": "2.0.0",
- "updated_at": "2026-12-02T07:48:48+00:00",
+ "updated_at": "2026-12-02T14:30:00+01:00",
  "timezone": "Europe/Madrid",
  "events": [
   {
@@ -531,6 +531,20 @@
    "price": "Llista a Fourvenues"
   },
   {
+   "id": "2026-12-04-nit-reobertura-ultramar-club-l-escala",
+   "title": "Reobertura d'Ultramar Club",
+   "date": "2026-12-04",
+   "venue": "Ultramar Club",
+   "municipality": "L'Escala",
+   "comarca": "Alt Empordà",
+   "status": "confirmed",
+   "source_url": "https://www.instagram.com/ultramarclub/",
+   "source_label": "@ultramarclub",
+   "checked_on": "2026-12-02",
+   "time_label": "Vespre / nit",
+   "description": "Tornen a obrir després de vacances, amb cap de setmana llarg."
+  },
+  {
    "id": "2026-12-05-00-30-la-mona-salt",
    "title": "La Mona",
    "date": "2026-12-05",
@@ -573,6 +587,19 @@
    "checked_on": "2026-12-02",
    "start_time": "01:00",
    "price": "Llista per DM a @elrociobcn"
+  },
+  {
+   "id": "2026-12-05-09-30-recuperem-cami-vell-sant-sebastia-cadaques",
+   "title": "Recuperem el Camí Vell de Sant Sebastià (voluntariat)",
+   "date": "2026-12-05",
+   "venue": "Platja del Llané Gran",
+   "municipality": "Cadaqués",
+   "comarca": "Alt Empordà",
+   "status": "confirmed",
+   "source_url": "https://www.instagram.com/visitcadaquesoficial/",
+   "source_label": "@visitcadaquesoficial",
+   "checked_on": "2026-12-02",
+   "start_time": "09:30"
   },
   {
    "id": "2026-12-05-10-00-festa-del-primer-oli-pedret-i-marza",
@@ -1867,6 +1894,19 @@
    "start_time": "17:00"
   },
   {
+   "id": "2026-12-10-nit-jam-session-leila-claud-can-shelabi-cadaques",
+   "title": "Jam session (organitza Leila Claud)",
+   "date": "2026-12-10",
+   "venue": "Can Shelabi",
+   "municipality": "Cadaqués",
+   "comarca": "Alt Empordà",
+   "status": "confirmed",
+   "source_url": "https://www.instagram.com/capdecreusclub/",
+   "source_label": "@capdecreusclub",
+   "checked_on": "2026-12-02",
+   "time_label": "Nit"
+  },
+  {
    "id": "2026-12-11-00-30-la-nostra-club-salt",
    "title": "la nostrA CLUB: trap, reggaeton i urbà català",
    "date": "2026-12-11",
@@ -1973,6 +2013,20 @@
    "checked_on": "2026-12-02"
   },
   {
+   "id": "2026-12-12-19-00-nacion-funk-allstars-koko-jean-davis-girona",
+   "title": "Nación Funk Allstars ft. Koko-Jean Davis: Soulful Christmas",
+   "date": "2026-12-12",
+   "venue": "Centre Cultural La Mercè",
+   "municipality": "Girona",
+   "comarca": "Gironès",
+   "status": "confirmed",
+   "source_url": "https://www.instagram.com/blackmusicfest/",
+   "source_label": "@blackmusicfest",
+   "checked_on": "2026-12-02",
+   "start_time": "19:00",
+   "description": "Black Music Festival. Entrades a blackmusicfestival.com"
+  },
+  {
    "id": "2026-12-12-21-00-la-sotana-ypnosi-salt",
    "title": "La Sotana + Ypnosi (Festival NEU!)",
    "date": "2026-12-12",
@@ -2030,6 +2084,46 @@
    "artists": "Phat Otiz, Apocalipz, Lobotek (live)"
   },
   {
+   "id": "2026-12-12-nit-motosierras-can-shelabi-cadaques",
+   "title": "Motosierras en directe",
+   "date": "2026-12-12",
+   "venue": "Can Shelabi",
+   "municipality": "Cadaqués",
+   "comarca": "Alt Empordà",
+   "status": "confirmed",
+   "source_url": "https://www.instagram.com/capdecreusclub/",
+   "source_label": "@capdecreusclub",
+   "checked_on": "2026-12-02",
+   "time_label": "Nit"
+  },
+  {
+   "id": "2026-12-12-nit-40-anys-millennium-sils",
+   "title": "40 anys d'Ultraclub Millennium (tardeo amb Dream Team)",
+   "date": "2026-12-12",
+   "venue": "Ultraclub Millennium",
+   "municipality": "Sils",
+   "comarca": "Selva",
+   "status": "confirmed",
+   "source_url": "https://www.instagram.com/lanovapergola/",
+   "source_label": "@lanovapergola",
+   "checked_on": "2026-12-02",
+   "time_label": "Tarda / nit",
+   "description": "Entrades a ultraclubmillennium.com"
+  },
+  {
+   "id": "2026-12-12-nit-musica-pal-barrio-sixnine69-girona",
+   "title": "Música Pal Barrio",
+   "date": "2026-12-12",
+   "venue": "Discoteca SIXNINE69",
+   "municipality": "Girona",
+   "comarca": "Gironès",
+   "status": "confirmed",
+   "source_url": "https://www.instagram.com/sixnine69_club_girona/",
+   "source_label": "@sixnine69_club_girona",
+   "checked_on": "2026-12-02",
+   "time_label": "Nit"
+  },
+  {
    "id": "2026-12-13-18-00-concert-de-la-marato-salt",
    "title": "Concert de La Marató",
    "date": "2026-12-13",
@@ -2043,6 +2137,19 @@
    "source_label": "lamirona.cat",
    "status": "confirmed",
    "checked_on": "2026-12-02"
+  },
+  {
+   "id": "2026-12-15-23-00-open-mic-can-shelabi-cadaques",
+   "title": "Open mic",
+   "date": "2026-12-15",
+   "venue": "Can Shelabi",
+   "municipality": "Cadaqués",
+   "comarca": "Alt Empordà",
+   "status": "confirmed",
+   "source_url": "https://www.instagram.com/capdecreusclub/",
+   "source_label": "@capdecreusclub",
+   "checked_on": "2026-12-02",
+   "start_time": "23:00"
   },
   {
    "id": "2026-12-16-19-00-concert-de-nadal-auditori-josep-irla-girona",
@@ -2060,6 +2167,33 @@
    "checked_on": "2026-12-02"
   },
   {
+   "id": "2026-12-17-nit-jam-session-can-shelabi-cadaques",
+   "title": "Jam session",
+   "date": "2026-12-17",
+   "venue": "Can Shelabi",
+   "municipality": "Cadaqués",
+   "comarca": "Alt Empordà",
+   "status": "confirmed",
+   "source_url": "https://www.instagram.com/capdecreusclub/",
+   "source_label": "@capdecreusclub",
+   "checked_on": "2026-12-02",
+   "time_label": "Nit"
+  },
+  {
+   "id": "2026-12-17-nit-the-r3set-beats-girona",
+   "title": "The R3SET amb DJ Jean AB",
+   "date": "2026-12-17",
+   "venue": "BEATS",
+   "municipality": "Girona",
+   "comarca": "Gironès",
+   "status": "confirmed",
+   "source_url": "https://www.instagram.com/beatsgirona/",
+   "source_label": "@beatsgirona",
+   "checked_on": "2026-12-02",
+   "time_label": "Nit",
+   "price": "Gratis (copes a 8 €)"
+  },
+  {
    "id": "2026-12-18-nit-sons-al-parc-girona",
    "title": "Sons al Parc",
    "date": "2026-12-18",
@@ -2069,6 +2203,19 @@
    "status": "confirmed",
    "source_url": "https://www.instagram.com/cerveseria.barrivell/",
    "source_label": "@cerveseria.barrivell",
+   "checked_on": "2026-12-02",
+   "time_label": "Nit"
+  },
+  {
+   "id": "2026-12-18-nit-obsesion-can-shelabi-cadaques",
+   "title": "Obsesión en directe",
+   "date": "2026-12-18",
+   "venue": "Can Shelabi",
+   "municipality": "Cadaqués",
+   "comarca": "Alt Empordà",
+   "status": "confirmed",
+   "source_url": "https://www.instagram.com/capdecreusclub/",
+   "source_label": "@capdecreusclub",
    "checked_on": "2026-12-02",
    "time_label": "Nit"
   },
@@ -2086,6 +2233,46 @@
    "time_label": "Nit"
   },
   {
+   "id": "2026-12-19-nit-bohemios-autorizados-can-shelabi-cadaques",
+   "title": "Bohemios Autorizados en directe",
+   "date": "2026-12-19",
+   "venue": "Can Shelabi",
+   "municipality": "Cadaqués",
+   "comarca": "Alt Empordà",
+   "status": "confirmed",
+   "source_url": "https://www.instagram.com/capdecreusclub/",
+   "source_label": "@capdecreusclub",
+   "checked_on": "2026-12-02",
+   "time_label": "Nit"
+  },
+  {
+   "id": "2026-12-19-nit-juicy-pijamada-christmas-millennium-sils",
+   "title": "Juicy Pijamada · Christmas Edition",
+   "date": "2026-12-19",
+   "venue": "Ultraclub Millennium",
+   "municipality": "Sils",
+   "comarca": "Selva",
+   "status": "confirmed",
+   "source_url": "https://www.instagram.com/ultraclubmillennium/",
+   "source_label": "@ultraclubmillennium",
+   "checked_on": "2026-12-02",
+   "time_label": "Nit",
+   "price": "Gratis amb pijama abans de l'1:00 (promo)"
+  },
+  {
+   "id": "2026-12-19-nit-dark-club-romero-millennium-sils",
+   "title": "Dark Club: RØMERØ (hard techno)",
+   "date": "2026-12-19",
+   "venue": "Ultraclub Millennium",
+   "municipality": "Sils",
+   "comarca": "Selva",
+   "status": "confirmed",
+   "source_url": "https://www.instagram.com/darkclubevents/",
+   "source_label": "@darkclubevents",
+   "checked_on": "2026-12-02",
+   "time_label": "Nit"
+  },
+  {
    "id": "2026-12-24-nit-regi-friends-girona",
    "title": "Regi & Friends",
    "date": "2026-12-24",
@@ -2097,6 +2284,20 @@
    "source_label": "@cerveseria.barrivell",
    "checked_on": "2026-12-02",
    "time_label": "Nit"
+  },
+  {
+   "id": "2026-12-25-01-30-lapaca-nadal-rowsi-didixx-sala-del-cel-girona",
+   "title": "LaPaca Nadal: Rowsi & Didixx + Friends",
+   "date": "2026-12-25",
+   "venue": "Sala del Cel",
+   "municipality": "Girona",
+   "comarca": "Gironès",
+   "status": "confirmed",
+   "source_url": "https://www.instagram.com/saladelcelgirona/",
+   "source_label": "@saladelcelgirona",
+   "checked_on": "2026-12-02",
+   "start_time": "01:30",
+   "description": "Nit de Nadal (24 a 25/12). Entrades a NoCashMarket.com"
   },
   {
    "id": "2026-12-25-nit-supernadal-cayena-sergimarty-girona",
@@ -2139,6 +2340,47 @@
    "source_label": "@rogerdeflorbyseleqtta",
    "status": "confirmed",
    "checked_on": "2026-12-02"
+  },
+  {
+   "id": "2026-12-31-nit-cap-d-any-whynot-sils",
+   "title": "Cap d'Any 80s, 90s & 2000s amb La Cassette DJs",
+   "date": "2026-12-31",
+   "venue": "WhyNot (La Nova Pèrgola)",
+   "municipality": "Sils",
+   "comarca": "Selva",
+   "status": "confirmed",
+   "source_url": "https://www.instagram.com/lanovapergola/",
+   "source_label": "@lanovapergola",
+   "checked_on": "2026-12-02",
+   "time_label": "Nit"
+  },
+  {
+   "id": "2026-12-31-nit-nochevieja-perreo-disco-prive-lloret",
+   "title": "Cap d'Any: La nostàlgia del perreo",
+   "date": "2026-12-31",
+   "venue": "Disco Privé",
+   "municipality": "Lloret de Mar",
+   "comarca": "Selva",
+   "status": "confirmed",
+   "source_url": "https://www.instagram.com/discoprivelloret/",
+   "source_label": "@discoprivelloret",
+   "checked_on": "2026-12-02",
+   "time_label": "Nit"
+  },
+  {
+   "id": "2027-01-01-01-00-cap-d-any-origen-technostars-girona",
+   "title": "Cap d'Any: 1r aniversari de Technostars",
+   "date": "2027-01-01",
+   "venue": "Origen",
+   "municipality": "Girona",
+   "comarca": "Gironès",
+   "status": "confirmed",
+   "source_url": "https://www.instagram.com/origen.girona/",
+   "source_label": "@origen.girona",
+   "checked_on": "2026-12-02",
+   "start_time": "01:00",
+   "end_time": "07:00",
+   "description": "Nit del 31/12 a l'1/1, house i electrònica, esmorzar inclòs."
   }
  ]
 }
