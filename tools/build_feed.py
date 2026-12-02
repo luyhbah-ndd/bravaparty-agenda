@@ -1,0 +1,123 @@
+import json, re, unicodedata, datetime
+H={"La Mirona":"salalamirona","Zsa Zsa":"zsazsadiscotheque","Mala Vida":"malavida_platjadaro","Casa Club":"casaclubpda","Gotham":"gotham_lloret",
+"La Cate":"barlacate","La Frontera":"lafronteracadaques","Sala EPIK":"epik_figueres","Federal Cafè":"el_federal_cafe_figueres","Grand Café Latino":"grandcafelatino",
+"Massís de l'Albera":"massisdelalbera.com","Sala del Cinema":"lasaladelcinema","Grallers":"lasaladelcinema","Mas Sorrer":"massorrer","TZVR Club":"tzvrclub","BEATS":"plaaaastics",
+"Be Out":"beoutdisco","El Club":"its.babylongroup","La Salada":"finocb","El Mas Ribas":"toxic_picnic","Vermuteria LU":"vermuterialu","Can Font":"terramar_visites",
+"La Punta":"ultramarclub","Millennium":"thebabyraves","Replay":"miki_pujol","Bar CER":"sotasons.emporda","Clara":"clara__begur","La Fàbrica":"lafabrica.calonge","Auditori":"auditori_gi",
+"Platea":"platea_girona","Les Muses":"lesmuses_lescala","Palau d'Esports":"femplatjadaro","Kandinsky":"bravaparty","Local Social":"festesmajors","Pl. Mn. Baldiri Reixac":"santacristina_aj"}
+G={"Girona":"Gironès","Salt":"Gironès","Platja d'Aro":"Baix Empordà","Sant Feliu de Guíxols":"Baix Empordà","Calonge":"Baix Empordà","Palamós":"Baix Empordà","L'Estartit":"Baix Empordà",
+"Torroella de Montgrí":"Baix Empordà","Santa Cristina d'Aro":"Baix Empordà","La Bisbal d'Empordà":"Baix Empordà","Begur":"Baix Empordà","Gualta":"Baix Empordà","Peratallada":"Baix Empordà",
+"Figueres":"Alt Empordà","L'Escala":"Alt Empordà","Cadaqués":"Alt Empordà","Castelló d'Empúries":"Alt Empordà","Llançà":"Alt Empordà","Pedret i Marzà":"Alt Empordà","Vilajuïga":"Alt Empordà",
+"Viladamat":"Alt Empordà","Darnius":"Alt Empordà","Palau-saverdera":"Alt Empordà","Garriguella":"Alt Empordà","Maçanet de Cabrenys":"Alt Empordà","Cabanes":"Alt Empordà","Llers":"Alt Empordà",
+"Sant Miquel de Fluvià":"Alt Empordà","Espolla":"Alt Empordà","Lloret de Mar":"Selva","Sils":"Selva","Banyoles":"Pla de l'Estany"}
+# (date, time or None, label, title, venue, municipality, artists, price)
+E=[
+("2026-12-04",None,"Tot el dia (fins al 8/12)","Pista de gel i roda de fira","Pl. dels Estanys","Platja d'Aro",None,"Pista 9 € (45 min)"),
+("2026-12-04","15:00",None,"Les Muses: taller de fotobrodat","Les Muses · Alfolí de la Sal","L'Escala","Núria Espinach",None),
+("2026-12-04","17:30",None,"Encesa de llums i berenar","Pl. de l'Església","L'Estartit",None,None),
+("2026-12-04","18:00",None,"Encesa de llums i xocolatada","Pl. Mn. Baldiri Reixac","Santa Cristina d'Aro",None,None),
+("2026-12-04","19:00",None,"Up Quintet","Casa de Cultura","Girona",None,None),
+("2026-12-04","19:00",None,"«Les ànimes del mar»","Les Muses · Pl. Víctor Català","L'Escala","BOON",None),
+("2026-12-04","19:00",None,"Joan Tardà presenta llibre","Casa Irla","Sant Feliu de Guíxols",None,None),
+("2026-12-04","19:45",None,"Gala final De Viu en Viu","Platea","Girona",None,None),
+("2026-12-04","20:00",None,"B1n0","Auditori","Girona",None,None),
+("2026-12-04","20:00",None,"Les Muses: conferència 5è aniversari","Les Muses","L'Escala","Chloé Tiravy",None),
+("2026-12-04","20:30",None,"Jodie Cash & Toni Espelta","La Fàbrica","Calonge",None,None),
+("2026-12-04","21:00",None,"Joan Rubau & Lluís Figueras","Bar CER","L'Escala",None,None),
+("2026-12-04","22:00",None,"Iván Ferreiro","La Mirona","Salt",None,None),
+("2026-12-04","22:00",None,"Ventafocs + Pentina't Lula","Sala Las Vegas","Sant Feliu de Guíxols",None,None),
+("2026-12-04","22:00",None,"Andreu Martínez","La Cate","Figueres",None,None),
+("2026-12-04","22:30",None,"Leila Claud","La Frontera","Cadaqués",None,None),
+("2026-12-04","23:00",None,"DJ Marc Dunjó","Mala Vida","Platja d'Aro",None,None),
+("2026-12-04","23:30",None,"DJ Luis de Frutos","La Sonora","Figueres",None,"Gratis"),
+("2026-12-04","01:00",None,"DVS1 · CRŪ Act III","La Mirona","Salt","DVS1 + residents","+18"),
+("2026-12-04","01:00",None,"Après-ski","Zsa Zsa","Platja d'Aro","Ian Puig, Alec SRL, Beatsker",None),
+("2026-12-04",None,"Nit","Gotham 6è aniversari","Gotham","Lloret de Mar","Dream Team",None),
+("2026-12-04",None,"Nit","Los Cumbiones, nit de cumbia","Grand Café Latino","Lloret de Mar",None,None),
+("2026-12-04",None,"Nit","Rumba al Federal","Sala EPIK","Figueres",None,None),
+("2026-12-05","10:00",None,"Festa del primer oli","Can Font","Pedret i Marzà","Catversiono","Gratis amb reserva"),
+("2026-12-05","10:00",None,"Fira de Nadal (fins a les 19 h)","Pl. Joan Alsina","Castelló d'Empúries",None,None),
+("2026-12-05","10:00",None,"Les Muses: tallers de dibuix i collage","Les Muses","L'Escala",None,None),
+("2026-12-05","10:30",None,"Grallers 30 anys: cercavila","Grallers","Torroella de Montgrí",None,None),
+("2026-12-05","10:30",None,"Fira de Nadal","La Rambla","Sant Feliu de Guíxols",None,None),
+("2026-12-05","12:00",None,"Les Muses: conferència","Galeria Port 25","L'Escala","Manel Menéndez",None),
+("2026-12-05","12:00",None,"Vermut musical Chihiro & Totoro","La Sala del Cinema","Torroella de Montgrí",None,None),
+("2026-12-05",None,"Migdia","Toxic Picnic Vol. 1","El Mas Ribas","Palamós","Sheebam, Jake Maxwell, Marmara","Paella 15 € · taquilla inversa"),
+("2026-12-05",None,"Migdia","Calçotada de singles","Vermuteria LU","Llançà",None,"25 €"),
+("2026-12-05","15:00",None,"FINO","La Salada","Sant Feliu de Guíxols","Derumber's + DJs","Gratis amb llista"),
+("2026-12-05","17:00",None,"Nit de Puríssims","Mas Sorrer","Gualta",None,"Entrada lliure"),
+("2026-12-05","17:00",None,"Vespreig amb DJ Tarada","Grallers","Torroella de Montgrí",None,None),
+("2026-12-05","17:00",None,"Les Muses: performance","Les Muses · Alfolí de la Sal","L'Escala","Sílvia Rodríguez",None),
+("2026-12-05","17:30",None,"El Palmeo","Zsa Zsa","Platja d'Aro","Flamenc, rumba, afrohouse i techno",None),
+("2026-12-05","18:00",None,"Plàstics: vinils","BEATS","Girona",None,"Gratis"),
+("2026-12-05","18:00",None,"Concert Yes The Music","Mercat de Nadal","Peratallada",None,None),
+("2026-12-05","18:00",None,"Cantada de nadales","La Rambla","Sant Feliu de Guíxols",None,None),
+("2026-12-05","18:00",None,"Les Muses: tastet de llibre d'artista","Les Muses","L'Escala","Elena Ramos",None),
+("2026-12-05","18:00",None,"Quina amb botifarra","Societat la Concòrdia","Darnius",None,"15 €"),
+("2026-12-05","18:30",None,"Vespreig Millenni@l","La Mirona","Salt","DJ Genkie",None),
+("2026-12-05","18:30",None,"La Quina Verdadera","Centre Cívic","Palau-saverdera",None,None),
+("2026-12-05","19:00",None,"Tano!Fest 10è aniversari","TZVR Club","Sant Feliu de Guíxols",None,None),
+("2026-12-05","19:00",None,"Toni Cayena: Tardeo Rumbero","La Ruina","Palamós",None,None),
+("2026-12-05","19:00",None,"Gran Quina","Sala Polivalent","Garriguella",None,None),
+("2026-12-05","19:00",None,"Quina","L'Horta","Maçanet de Cabrenys",None,None),
+("2026-12-05","20:00",None,"Jordi Lara: recital","Teatre Mundial","La Bisbal d'Empordà",None,None),
+("2026-12-05","22:30",None,"Festa d'Hivern","Local Social","Viladamat",None,None),
+("2026-12-05","23:00",None,"DJ Tito Planas","Mala Vida","Platja d'Aro",None,None),
+("2026-12-05","23:59",None,"Casoplón","Casa Club","Platja d'Aro",None,"+23"),
+("2026-12-05","00:30",None,"La Mona","La Mirona","Salt","DJ Office & DJ Astra","Gratis fins a les 2 h amb la samarreta"),
+("2026-12-05","01:00",None,"El Rocío","Zsa Zsa","Platja d'Aro",None,"Llista per DM a @elrociobcn"),
+("2026-12-05",None,"Nit","Thirsty Winter","Be Out","Platja d'Aro","Genkiiee, Byruggy",None),
+("2026-12-05",None,"Nit","Babylon Group","El Club","Girona","Telastika, Alex VA",None),
+("2026-12-05",None,"Nit","Entre2cuerdas","Federal Cafè","Figueres",None,None),
+("2026-12-05",None,"Nit","DJ Nieto","Kandinsky Lounge","Figueres",None,None),
+("2026-12-05",None,"Nit","Enciende Party","Euphoria Latina","Girona",None,None),
+("2026-12-06","10:00",None,"Festa d'Empordàlia","Empordàlia","Vilajuïga",None,"Esmorzar 5 €"),
+("2026-12-06","10:00",None,"Fira de Nadal (fins a les 19 h)","Pl. Joan Alsina","Castelló d'Empúries",None,None),
+("2026-12-06","10:00",None,"Les Muses: tallers d'art","Les Muses","L'Escala",None,None),
+("2026-12-06","12:30",None,"Playgrxvnd en directe","La Punta","L'Escala",None,None),
+("2026-12-06","16:00",None,"The Babyraves, festa familiar","Ultraclub Millennium","Sils",None,None),
+("2026-12-06","17:00",None,"Quina Freak","Palau d'Esports","Platja d'Aro",None,"Reserva a arocinema.com"),
+("2026-12-06","18:00",None,"Deejay Moi + Toni Cayena (19 h)","Mala Vida","Platja d'Aro",None,"Entrada lliure amb consum · +25"),
+("2026-12-06","18:00",None,"Impuríssima","Bar CER","L'Escala","Riki Undersounds","Gratis"),
+("2026-12-06","18:00",None,"Balls de saló + Remember (21:20)","Replay","Banyoles",None,None),
+("2026-12-06","18:30",None,"La Quina Verdadera","Centre Cívic","Palau-saverdera",None,None),
+("2026-12-06","19:00",None,"Remember 70s-80s-90s","La Sonora","Figueres",None,None),
+("2026-12-06","19:00",None,"Quina","Cabanes","Cabanes",None,None),
+("2026-12-06","19:00",None,"Quina","Llers","Llers",None,None),
+("2026-12-06","19:00",None,"Quina","Sant Miquel de Fluvià","Sant Miquel de Fluvià",None,None),
+("2026-12-06","19:45",None,"Hotel Cochambre, 6è aniversari","Gotham","Lloret de Mar",None,"Portes 18:15"),
+("2026-12-06","23:59",None,"SHARK","Casa Club","Platja d'Aro",None,None),
+("2026-12-06","01:00",None,"Statuz","Zsa Zsa","Platja d'Aro","DJ El Cejas",None),
+("2026-12-07","17:00",None,"Final Party","Clara","Begur","DJ This Order","Copes 8 €"),
+("2026-12-07","17:00",None,"«La meva mare és una goril·la»","Teatre Mundial","La Bisbal d'Empordà",None,None),
+("2026-12-07","19:00",None,"«L'Olívia i el terratrèmol invisible»","Teatre Mundial","La Bisbal d'Empordà",None,None),
+("2026-12-07","19:00",None,"Quina","Cabanes","Cabanes",None,None),
+("2026-12-07","20:00",None,"Quina dels Bordegassos + DJ","Pavelló","Vilajuïga",None,"12 €"),
+("2026-12-07","23:00",None,"DJ Marc Dunjó","Mala Vida","Platja d'Aro",None,None),
+("2026-12-07","01:00",None,"Zsa Zsa Puríssima","Zsa Zsa","Platja d'Aro","Music by Alecs",None),
+("2026-12-08","18:00",None,"Yes Nadal!","Teatre Mundial","La Bisbal d'Empordà","Yes The Music",None),
+("2026-12-08","18:30",None,"La Quina Verdadera","Centre Cívic","Palau-saverdera",None,None),
+("2026-12-08","19:00",None,"Quina","Cabanes","Cabanes",None,None),
+("2026-12-08","19:00",None,"Quina","Llers","Llers",None,None),
+("2026-12-08","19:00",None,"Quina","Sant Miquel de Fluvià","Sant Miquel de Fluvià",None,None),
+]
+def slug(s):
+    s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+','-',s).strip('-')
+ev=[];seen=set()
+for d,t,l,ti,ve,mu,ar,pr in E:
+    h=next((v for k,v in H.items() if k.lower() in ve.lower()),'bravaparty')
+    i=slug(f"{d}-{t or l}-{ti}-{mu}")[:118]
+    n=2
+    while i in seen: i=i[:115]+f"-{n}"; n+=1
+    seen.add(i)
+    e={"id":i,"title":ti,"date":d,"venue":ve,"municipality":mu,"comarca":G[mu],"status":"confirmed",
+       "source_url":f"https://www.instagram.com/{h}/","source_label":f"@{h}" if h!='bravaparty' else "Cens BravaParty","checked_on":"2026-12-02"}
+    if t: e["start_time"]=t
+    if l and not t: e["time_label"]=l
+    if ar: e["artists"]=ar
+    if pr: e["price"]=pr
+    ev.append(e)
+out={"schema_version":"2.0.0","updated_at":datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),"timezone":"Europe/Madrid","events":ev}
+json.dump(out,open('agenda.json','w'),ensure_ascii=False,indent=1)
+print(len(ev))
