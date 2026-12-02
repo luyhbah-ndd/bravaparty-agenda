@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-02T18:10:31+00:00",
+  "updated_at": "2026-12-02T22:27:29+00:00",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -643,18 +643,19 @@
     },
     {
       "id": "2026-12-05-00-30-la-mona-salt",
-      "title": "La Mona",
+      "title": "La Mona STOP!",
       "date": "2026-12-05",
       "venue": "La Mirona",
       "municipality": "Salt",
       "comarca": "Gironès",
       "status": "confirmed",
-      "source_url": "https://www.instagram.com/salalamirona/",
+      "source_url": "https://www.instagram.com/p/DgdYBdGNq00/",
       "source_label": "@salalamirona",
       "checked_on": "2026-12-02",
       "start_time": "00:30",
       "artists": "DJ Office & DJ Astra",
-      "price": "Gratis fins a les 2 h amb la samarreta"
+      "price": "Anticipada des de 4 € · taquilla 8-12 € · gratis fins a les 2 h amb la samarreta de La Mirona F.C. · +18",
+      "end_time": "06:00"
     },
     {
       "id": "2026-12-05-00-30-la-santa-casa-girona",
@@ -968,15 +969,17 @@
       "id": "2026-12-05-18-00-plastics-vinils-girona",
       "title": "Plàstics: vinils",
       "date": "2026-12-05",
-      "venue": "BEATS",
+      "venue": "BEATS (La Bohème)",
       "municipality": "Girona",
       "comarca": "Gironès",
       "status": "confirmed",
-      "source_url": "https://www.instagram.com/plaaaastics/",
+      "source_url": "https://www.instagram.com/p/DgdEEWnkcrn/",
       "source_label": "@plaaaastics",
       "checked_on": "2026-12-02",
       "start_time": "18:00",
-      "price": "Gratis"
+      "price": "Gratis",
+      "artists": "Bustins, Pyrénées, Entrenador (Early Grey), SoyRuben",
+      "end_time": "03:00"
     },
     {
       "id": "2026-12-05-18-00-concert-yes-the-music-peratallada",
@@ -1399,11 +1402,13 @@
       "municipality": "Girona",
       "comarca": "Gironès",
       "status": "confirmed",
-      "source_url": "https://www.instagram.com/elclubgirona/",
+      "source_url": "https://www.instagram.com/stories/elclubgirona/",
       "source_label": "@elclubgirona",
       "checked_on": "2026-12-02",
-      "time_label": "Nit",
-      "artists": "Telastika, Alex VA"
+      "artists": "Telastika, Alex VA, Kike Guardiola b2b Kalel",
+      "start_time": "00:00",
+      "end_time": "06:00",
+      "price": "Guest list fins a les 2 h"
     },
     {
       "id": "2026-12-05-nit-entre2cuerdas-figueres",
@@ -1943,10 +1948,10 @@
       "municipality": "Begur",
       "comarca": "Baix Empordà",
       "status": "confirmed",
-      "source_url": "https://www.instagram.com/clara__begur/",
+      "source_url": "https://www.instagram.com/p/DgdCCZeMXO0/",
       "source_label": "@clara__begur",
       "checked_on": "2026-12-02",
-      "start_time": "17:00",
+      "start_time": "18:00",
       "artists": "DJ This Order",
       "price": "Copes 8 €"
     },
@@ -2882,6 +2887,80 @@
       "description": "Sessió de ball. Entrades a salalasvegas.es o a taquilla (dc i dg des de les 18 h).",
       "source_url": "https://www.instagram.com/p/DgdBdhLIDf5/",
       "source_label": "@sala_lasvegas",
+      "checked_on": "2026-12-02"
+    },
+    {
+      "id": "2026-12-06-12-00-johnny-bigstone-sweet-marta-fortia",
+      "title": "Johnny Bigstone & Sweet Marta: vermut solidari",
+      "date": "2026-12-06",
+      "start_time": "12:00",
+      "venue": "Pl. de l'Església",
+      "municipality": "Fortià",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "description": "Festival Itinera. Vermut solidari per La Marató.",
+      "source_url": "https://www.instagram.com/stories/festivalitinera/",
+      "source_label": "@festivalitinera",
+      "checked_on": "2026-12-02"
+    },
+    {
+      "id": "2026-12-03-17-30-encesa-de-llums-pals",
+      "title": "Encesa de llums de Nadal i xocolatada",
+      "date": "2026-12-03",
+      "start_time": "17:30",
+      "venue": "Plaça Major",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "description": "17:30 animació infantil amb Rah-mon Roma i encesa; 18:30 xocolatada popular.",
+      "source_url": "https://www.instagram.com/p/Dgc8KwfhBfa/",
+      "source_label": "@ajuntamentdepals",
+      "checked_on": "2026-12-02"
+    },
+    {
+      "id": "2026-12-05-19-00-pessebre-monumental-cassa-de-la-selva",
+      "title": "Pessebre monumental (fins al 10/1)",
+      "date": "2026-12-05",
+      "start_time": "19:00",
+      "end_time": "20:00",
+      "venue": "Església de Sant Martí",
+      "municipality": "Cassà de la Selva",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "price": "Gratis",
+      "description": "De dilluns a dissabte de 19 a 20 h; diumenges i festius d'11 a 13 h.",
+      "source_url": "https://www.instagram.com/p/DgdRHj9jxlN/",
+      "source_label": "@ajcassa",
+      "checked_on": "2026-12-02"
+    },
+    {
+      "id": "2026-12-12-18-00-tardeo-sopars-d-empresa-girona",
+      "title": "Tardeo sopars d'empresa",
+      "date": "2026-12-12",
+      "start_time": "18:00",
+      "end_time": "00:00",
+      "venue": "Sala Platea",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "artists": "AARPA",
+      "price": "Gratis",
+      "source_url": "https://www.instagram.com/p/DgdMpm2CHi0/",
+      "source_label": "@platea_girona",
+      "checked_on": "2026-12-02"
+    },
+    {
+      "id": "2026-12-19-nit-desmayo-xmas-platja-d-aro",
+      "title": "Desmayo Xmas",
+      "date": "2026-12-19",
+      "time_label": "Nit",
+      "venue": "Zsa Zsa",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "artists": "Ruggy, Alecs, Sanabras",
+      "source_url": "https://www.instagram.com/p/DgdJvsKEdJl/",
+      "source_label": "@desmayo_fest",
       "checked_on": "2026-12-02"
     }
   ]
