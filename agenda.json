@@ -1318,6 +1318,22 @@
       "start_time": "23:00"
     },
     {
+      "id": "2026-12-05-23-30-dj-rz-la-sonora-figueres",
+      "title": "DJ RZ",
+      "date": "2026-12-05",
+      "start_time": "23:30",
+      "venue": "La Sonora",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "artists": "DJ RZ (artista convidat)",
+      "price": "Gratis",
+      "description": "+18. Ronda Sud, 17.",
+      "source_url": "https://www.instagram.com/p/DgdkANkBoUh/",
+      "source_label": "@lasonoradefigueres",
+      "checked_on": "2026-12-02"
+    },
+    {
       "id": "2026-12-05-23-59-casoplon-platja-d-aro",
       "title": "Casoplón",
       "date": "2026-12-05",
