@@ -102,6 +102,19 @@
       "artists": "Cosmik, Owlow, Pol Arroyo"
     },
     {
+      "venue": "Origen",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_label": "@origen.girona",
+      "checked_on": "2026-12-02",
+      "id": "2026-12-03-nit-xoriguers-origen-universitari-girona",
+      "title": "Xoriguers · Origen Universitari",
+      "date": "2026-12-03",
+      "time_label": "Nit",
+      "source_url": "https://www.instagram.com/p/DgdS9wyhavE/"
+    },
+    {
       "id": "2026-12-04-00-30-la-santa-casa-girona",
       "title": "La Santa Casa",
       "date": "2026-12-04",
@@ -503,6 +516,22 @@
       "price": "Entrades a gothamlloret.com"
     },
     {
+      "venue": "Origen",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_label": "@origen.girona",
+      "checked_on": "2026-12-02",
+      "id": "2026-12-04-23-59-falkone-all-night-long-origen-girona",
+      "title": "Falkone, all night long",
+      "date": "2026-12-04",
+      "start_time": "23:59",
+      "end_time": "06:00",
+      "artists": "Falkone",
+      "description": "Tech house i house tota la nit. Figuerola 12. Entrades a la bio.",
+      "source_url": "https://www.instagram.com/p/DgdXNnhBwty/"
+    },
+    {
       "id": "2026-12-04-tot-el-dia-fins-al-8-12-pista-de-gel-i-roda-de-fira-platja-d-aro",
       "title": "Pista de gel i roda de fira",
       "date": "2026-12-04",
@@ -724,6 +753,22 @@
       "start_time": "10:00"
     },
     {
+      "id": "2026-12-05-10-00-taller-corones-de-nadal-vilamaniscle",
+      "title": "Taller de corones de Nadal entre vinyes",
+      "date": "2026-12-05",
+      "venue": "Celler Massís de l'Albera",
+      "municipality": "Vilamaniscle",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DgW_CyusvoH/",
+      "source_label": "Celler Massís de l'Albera",
+      "checked_on": "2026-12-02",
+      "start_time": "10:00",
+      "end_time": "13:00",
+      "price": "25 € (taller + pica-pica + copa de vi)",
+      "description": "Reserva a info@massisdelalbera.com."
+    },
+    {
       "id": "2026-12-05-10-30-grallers-30-anys-cercavila-torroella-de-montgri",
       "title": "Grallers 30 anys: cercavila",
       "date": "2026-12-05",
@@ -789,6 +834,22 @@
       "source_label": "@lasaladelcinema",
       "checked_on": "2026-12-02",
       "start_time": "12:00"
+    },
+    {
+      "id": "2026-12-05-12-30-toxic-picnic-palamos",
+      "title": "Toxic Picnic (1a edició): Jake Maxwell, Sheebam i Marmara",
+      "date": "2026-12-05",
+      "venue": "Hotel Mas Ribas",
+      "municipality": "Palamós",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/toxic_picnic/",
+      "source_label": "@toxic_picnic (cartell compartit per Hotel Mas Ribas)",
+      "checked_on": "2026-12-02",
+      "start_time": "12:30",
+      "artists": "Jake Maxwell, Sheebam, Marmara",
+      "price": "Taquilla inversa · plat d'arròs La Paella Brava 15 €",
+      "description": "Música original. Reserves per a l'arròs per Instagram a @toxic_picnic."
     },
     {
       "id": "2026-12-05-16-00-xocoliada-de-la-colla-la-liada-palamos",
@@ -1175,6 +1236,21 @@
       "checked_on": "2026-12-02"
     },
     {
+      "id": "2026-12-05-nit-els-pets-40-anys-ultim-concert-de-la-gira-girona",
+      "title": "Els Pets, 40 anys: últim concert de la gira",
+      "date": "2026-12-05",
+      "venue": "Auditori",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/concert-dels-pets/271505",
+      "source_label": "surtdecasa.cat",
+      "checked_on": "2026-12-02",
+      "price": "34 € / 28 €",
+      "start_time": "20:00",
+      "description": "Queden molt poques entrades."
+    },
+    {
       "id": "2026-12-05-22-30-festa-d-hivern-viladamat",
       "title": "Festa d'Hivern",
       "date": "2026-12-05",
@@ -1270,6 +1346,22 @@
       "artists": "Albert Salvatierra, N-Gest, Slim Mode, Va08"
     },
     {
+      "venue": "Origen",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_label": "@origen.girona",
+      "checked_on": "2026-12-02",
+      "id": "2026-12-05-23-59-venus-origen-girona",
+      "title": "Venus",
+      "date": "2026-12-05",
+      "start_time": "23:59",
+      "end_time": "06:00",
+      "artists": "4Eva, Ellie Mich (directe), DJ Niwa",
+      "description": "Tech house. Figuerola 12. Entrades a la bio.",
+      "source_url": "https://www.instagram.com/p/DgdS9wyhavE/"
+    },
+    {
       "id": "2026-12-05-nit-thirsty-winter-platja-d-aro",
       "title": "Thirsty Winter Edition",
       "date": "2026-12-05",
@@ -1348,21 +1440,6 @@
       "source_label": "@cerveseria.barrivell",
       "checked_on": "2026-12-02",
       "time_label": "Nit"
-    },
-    {
-      "id": "2026-12-05-nit-els-pets-40-anys-ultim-concert-de-la-gira-girona",
-      "title": "Els Pets, 40 anys: últim concert de la gira",
-      "date": "2026-12-05",
-      "venue": "Auditori",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "status": "confirmed",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/concert-dels-pets/271505",
-      "source_label": "surtdecasa.cat",
-      "checked_on": "2026-12-02",
-      "price": "34 € / 28 €",
-      "start_time": "20:00",
-      "description": "Queden molt poques entrades."
     },
     {
       "id": "2026-12-05-nit-toni-torrico-cadaques",
@@ -2775,38 +2852,6 @@
       "source_url": "https://www.instagram.com/p/DgdBdhLIDf5/",
       "source_label": "@sala_lasvegas",
       "checked_on": "2026-12-02"
-    },
-    {
-      "id": "2026-12-05-10-00-taller-corones-de-nadal-vilamaniscle",
-      "title": "Taller de corones de Nadal entre vinyes",
-      "date": "2026-12-05",
-      "venue": "Celler Massís de l'Albera",
-      "municipality": "Vilamaniscle",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DgW_CyusvoH/",
-      "source_label": "Celler Massís de l'Albera",
-      "checked_on": "2026-12-02",
-      "start_time": "10:00",
-      "end_time": "13:00",
-      "price": "25 € (taller + pica-pica + copa de vi)",
-      "description": "Reserva a info@massisdelalbera.com."
-    },
-    {
-      "id": "2026-12-05-12-30-toxic-picnic-palamos",
-      "title": "Toxic Picnic (1a edició): Jake Maxwell, Sheebam i Marmara",
-      "date": "2026-12-05",
-      "venue": "Hotel Mas Ribas",
-      "municipality": "Palamós",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/toxic_picnic/",
-      "source_label": "@toxic_picnic (cartell compartit per Hotel Mas Ribas)",
-      "checked_on": "2026-12-02",
-      "start_time": "12:30",
-      "artists": "Jake Maxwell, Sheebam, Marmara",
-      "price": "Taquilla inversa · plat d'arròs La Paella Brava 15 €",
-      "description": "Música original. Reserves per a l'arròs per Instagram a @toxic_picnic."
     }
   ]
 }
