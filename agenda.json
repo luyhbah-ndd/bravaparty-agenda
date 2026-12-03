@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-03T17:48:41+00:00",
+  "updated_at": "2026-12-03T23:10:53Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -2979,7 +2979,7 @@
       "description": "Tallers, espectacles familiars, música en directe i Pare Noel. Vermut amb Llucià Ferrer (cal inscripció: vermut@grupflaix.cat)."
     },
     {
-      "id": "2026-12-14-19-00-pianofortissimo-glenn-gould-hereafter-projeccio-girona",
+      "id": "2026-12-14-20-00-pianofortissimo-glenn-gould-hereafter-projeccio-girona",
       "title": "Pianofortissimo: «Glenn Gould Hereafter» (projecció)",
       "date": "2026-12-14",
       "venue": "Sunset Jazz Club",
@@ -2988,9 +2988,9 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/p/DgNbu6sC38Y/",
       "source_label": "@sunsetjazzclub",
-      "checked_on": "2026-12-03",
-      "start_time": "19:00",
-      "description": "Entrades a sunsetjazzclub.com"
+      "checked_on": "2026-12-04",
+      "start_time": "20:00",
+      "description": "Projecció en VOSE dins el festival de piano solo Pianofortissimo (14–20/12). Entrades a sunsetjazzclub.com"
     },
     {
       "id": "2026-12-15-23-00-open-mic-can-shelabi-cadaques",
@@ -3309,7 +3309,7 @@
       "price": "Entrades a entrapolis.com"
     },
     {
-      "id": "2026-12-20-20-00-pianofortissimo-juan-esteban-cuacci-girona",
+      "id": "2026-12-20-22-00-pianofortissimo-juan-esteban-cuacci-girona",
       "title": "Pianofortissimo: Juan Esteban Cuacci",
       "date": "2026-12-20",
       "venue": "Sunset Jazz Club",
@@ -3318,8 +3318,8 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/p/DgNbu6sC38Y/",
       "source_label": "@sunsetjazzclub",
-      "checked_on": "2026-12-03",
-      "start_time": "20:00",
+      "checked_on": "2026-12-04",
+      "start_time": "22:00",
       "description": "Entrades a sunsetjazzclub.com"
     },
     {
@@ -3747,6 +3747,75 @@
       "start_time": "18:00",
       "end_time": "20:00",
       "price": "Entrades a Codetickets"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2026-12-11-nit-yailin-la-mas-viral-millennium-sils",
+      "title": "Yailin «La Más Viral» a Millennium",
+      "date": "2026-12-11",
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/ultraclubmillennium/",
+      "source_label": "@ultraclubmillennium (story)",
+      "time_label": "Nit",
+      "artists": [
+        "Yailin La Más Viral"
+      ],
+      "description": "Divendres. Entrades a ultraclubmillennium.com"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2026-12-12-21-30-javijavier-jeune-senior-weekend-atzavara-sant-feliu-de-guixols",
+      "title": "JaviJavier & Jeune Senior Weekend",
+      "date": "2026-12-12",
+      "venue": "Atzavara Club (TZVR)",
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/tzvrclub/",
+      "source_label": "@tzvrclub (story)",
+      "start_time": "21:30",
+      "artists": [
+        "JaviJavier",
+        "Jeune Senior Weekend"
+      ],
+      "price": "Donatiu 10 €",
+      "description": "Portes 21:00, inici 21:30."
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2026-12-31-nit-cap-d-any-80s-90s-00s-millennium-sils",
+      "title": "Festa Cap d'Any 80s 90s 00s",
+      "date": "2026-12-31",
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/lanovapergola/",
+      "source_label": "@lanovapergola (story)",
+      "time_label": "Nit",
+      "description": "Entrades ja a la venda."
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2027-01-01-00-45-cap-d-any-2027-la-mirona-salt",
+      "title": "Cap d'Any 2027 a La Mirona",
+      "date": "2027-01-01",
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/mironaclubs/",
+      "source_label": "@mironaclubs (story)",
+      "start_time": "00:45",
+      "artists": [
+        "DJ Astra",
+        "DJ Office"
+      ],
+      "price": "21–28 € amb consumició (segons tram d'anticipada)",
+      "description": "Nit del 31/12. Obertura de portes 00:45. +18. Entrades a lamirona.cat"
     }
   ]
 }
