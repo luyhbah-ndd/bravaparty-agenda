@@ -152,7 +152,7 @@ for d,t,l,ti,ve,mu,ar,pr in E:
     n=2
     while i in seen: i=i[:115]+f"-{n}"; n+=1
     seen.add(i)
-    e={"id":i,"title":ti,"date":d,"venue":ve,"municipality":mu,"comarca":G[mu],"status":"confirmed",
+    e={"id":i,"title":ti,"date":d,"venue":ve,"municipality":mu,"comarca":G.get(mu,""),"status":"confirmed",
        "source_url":f"https://www.instagram.com/{h}/","source_label":f"@{h}" if h!='bravaparty' else "Cens BravaParty","checked_on":"2026-12-02"}
     
     if t: e["start_time"]=t
@@ -168,6 +168,10 @@ except Exception:
 # si un id ja existeix a agenda.json, mana la versió d'agenda.json (pot tenir correccions fetes a mà)
 pids={e['id'] for e in prev}
 ev=[e for e in ev if e['id'] not in pids]+prev
+# Comarques fora de l'àmbit de BravaParty (decisió de Lluís, 03/12/2026). El Pla de l'Estany sí que hi és.
+EXCLOSES={"Garrotxa","Ripollès"}
+MUNICIPIS_EXCLOSOS={"Olot","Ripoll","Besalú","Castellfollit de la Roca","Santa Pau","Sant Joan les Fonts","Camprodon","Sant Joan de les Abadesses","Ribes de Freser","Campdevànol","Setcases","Vallfogona de Ripollès","Ogassa"}
+ev=[e for e in ev if e.get('comarca') not in EXCLOSES and e.get('municipality') not in MUNICIPIS_EXCLOSOS]
 ev.sort(key=lambda e:(e['date'],e.get('start_time') or '99'))
 out={"schema_version":"2.0.0","updated_at":datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'),"timezone":"Europe/Madrid","events":ev}
 json.dump(out,open('agenda.json','w'),ensure_ascii=False,indent=1)
