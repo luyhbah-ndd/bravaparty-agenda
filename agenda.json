@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-02T23:55:27+00:00",
+  "updated_at": "2026-12-03T17:08:35+00:00",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -195,11 +195,11 @@
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
       "status": "confirmed",
-      "source_url": "https://www.instagram.com/zsazsadiscotheque/",
+      "source_url": "https://www.instagram.com/stories/zsazsadiscotheque/",
       "source_label": "@zsazsadiscotheque",
-      "checked_on": "2026-12-02",
+      "checked_on": "2026-12-03",
       "start_time": "01:00",
-      "artists": "Ian Puig, Alec SRL, Beatsker"
+      "artists": "Alecs, Pucho, Beatsker"
     },
     {
       "id": "2026-12-04-15-00-les-muses-taller-de-fotobrodat-l-escala",
@@ -597,10 +597,10 @@
       "municipality": "Lloret de Mar",
       "comarca": "Selva",
       "status": "confirmed",
-      "source_url": "https://www.instagram.com/grandcafelatino/",
+      "source_url": "https://www.instagram.com/stories/grandcafelatino/",
       "source_label": "@grandcafelatino",
-      "checked_on": "2026-12-02",
-      "time_label": "Nit"
+      "checked_on": "2026-12-03",
+      "start_time": "22:00"
     },
     {
       "id": "2026-12-04-nit-rumba-al-federal-figueres",
@@ -3200,6 +3200,36 @@
       "source_label": "@barmood_emporda (via @tonicayena)",
       "checked_on": "2026-12-03",
       "description": "Concerts de Nadal al Barmood."
+    },
+    {
+      "id": "2027-01-01-01-00-cap-d-any-gotham-lloret-de-mar",
+      "title": "Festa de Cap d'Any",
+      "date": "2027-01-01",
+      "time_label": "Després de les campanades",
+      "venue": "Gotham",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "artists": "Dani Escamilla (Los 80P), Gnaposs (Jarabe de Palo), DJ Luis Hungria",
+      "price": "Primeres 200 entrades: 18 € (1 consumició) · 23 € (2 consumicions) · cotilló i esmorzar inclosos",
+      "description": "Música remember: dels 80 a l'actualitat.",
+      "source_url": "https://www.instagram.com/p/DgfcV--BTK9/",
+      "source_label": "@gotham_lloret",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "2027-01-02-20-00-erio-concert-comiat-salt",
+      "title": "Erio: concert de comiat",
+      "date": "2027-01-02",
+      "start_time": "20:00",
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "artists": "Erio, Far'n'Hate, Hallucinox",
+      "source_url": "https://www.instagram.com/p/DgfNUiGNy2Y/",
+      "source_label": "@salalamirona",
+      "checked_on": "2026-12-03"
     }
   ]
 }
