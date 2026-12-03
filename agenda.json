@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-03T17:38:29+00:00",
+  "updated_at": "2026-12-03T17:48:41+00:00",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -156,6 +156,20 @@
       "description": "Dijous 3/12, de 00:00 a till late.",
       "source_url": "https://www.instagram.com/stories/luxuniversitari/",
       "source_label": "@luxuniversitari",
+      "checked_on": "2026-12-03"
+    },
+    {
+      "id": "2026-12-03-vespre-dijous-de-tapes-les-muses-l-escala",
+      "title": "Dijous de Tapes × Les Muses: l'art també es tasta",
+      "date": "2026-12-03",
+      "time_label": "Vespre",
+      "venue": "22 establiments del poble",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "description": "Edició especial per la 5a Mostra d'Art Contemporani de l'Escala-Empúries: 22 bars i restaurants, 22 tapes inspirades en l'art. Ruta de tapa i copa pel poble.",
+      "source_url": "https://www.instagram.com/p/DgdGhfUgNfJ/",
+      "source_label": "@dijousdetapes",
       "checked_on": "2026-12-03"
     },
     {
