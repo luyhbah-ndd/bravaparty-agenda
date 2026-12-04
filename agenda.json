@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T19:14:56Z",
+  "updated_at": "2026-12-04T19:15:24Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -4397,6 +4397,20 @@
       "source_label": "@femplatjadaro",
       "time_label": "Tot el dia",
       "description": "Del 30 de gener al 10 de febrer.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2026-12-12-tot-el-dia-fins-al-13-12-fum-fum-fum-festa-familiar-de-nadal-cassa-de-la-selva",
+      "title": "Fum, Fum, Fum! Festa familiar de Nadal (8a edició)",
+      "date": "2026-12-12",
+      "venue": "Plaça de la Coma",
+      "municipality": "Cassà de la Selva",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/p/DghYZVuFQ2E/",
+      "source_label": "@ajcassa",
+      "time_label": "Tot el dia",
+      "description": "12 i 13 de desembre. Programa a cassa.cat/nadal.",
       "status": "confirmed",
       "checked_on": "2026-12-04"
     }
