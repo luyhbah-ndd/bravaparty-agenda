@@ -3837,6 +3837,23 @@
       "artists": "DJ Tarada, DJ Genkie"
     },
     {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2026-12-18-nit-foresta-coma-cros-salt",
+      "title": "Foresta en directe",
+      "date": "2026-12-18",
+      "venue": "Ateneu Popular Coma Cros",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "source_url": "https://www.songkick.com/",
+      "source_label": "Songkick",
+      "time_label": "Nit",
+      "artists": [
+        "Foresta"
+      ],
+      "description": "Concert a la Coma Cros. Hora per confirmar."
+    },
+    {
       "id": "2026-12-19-17-00-quina-quina-quina-collaborativa-de-nadal-gualta",
       "title": "Quina Quina: quina col·laborativa de Nadal",
       "date": "2026-12-19",
@@ -4835,6 +4852,20 @@
       "source_url": "https://www.instagram.com/p/DgiU5PiqcpQ/",
       "source_label": "@elclubgirona",
       "checked_on": "2026-12-04"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2027-01-01-nit-cap-dany-millennium-sils",
+      "title": "Cap d'Any 2027 a Millennium",
+      "date": "2027-01-01",
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "source_url": "https://xceed.me/pt/girona/event/31-12-cap-dany-millennium-2027/251036",
+      "source_label": "Xceed",
+      "time_label": "Després de les campanades",
+      "description": "Nit de Cap d'Any (31/12) al Millennium. Entrades a Xceed."
     },
     {
       "id": "2027-01-02-18-00-cayena-l-estartit",
