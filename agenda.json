@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T19:37:01Z",
+  "updated_at": "2026-12-04T19:39:32Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -4556,6 +4556,41 @@
       "description": "Dilluns 7/12, de 00:30 fins a tancar. Entrades i VIP a plateagirona.com",
       "status": "confirmed",
       "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2026-12-04-23-59-tony-cayena-beats-girona",
+      "title": "Tony Cayena a BEATS",
+      "date": "2026-12-04",
+      "venue": "BEATS (La Bohème)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/beatsgirona/",
+      "source_label": "@beatsgirona (story)",
+      "start_time": "23:59",
+      "artists": [
+        "Tony Cayena"
+      ],
+      "description": "Nit de divendres, a les 0:00. Plaça Jaume Vicens Vives.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2026-12-07-nit-shock-lux-universitari-girona",
+      "title": "Shock · Lux Universitari",
+      "date": "2026-12-07",
+      "venue": "Lux Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/luxgirona/",
+      "source_label": "@luxgirona (story)",
+      "artists": [
+        "DJ Driss",
+        "DJ Mermix"
+      ],
+      "price": "Llista gratis",
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit"
     }
   ]
 }
