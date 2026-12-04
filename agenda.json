@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T19:31:58Z",
+  "updated_at": "2026-12-04T19:36:11Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -736,10 +736,14 @@
       "comarca": "Alt Empordà",
       "status": "confirmed",
       "time_label": "Nit",
-      "price": "Entrada gratis · +18",
+      "price": "Entrada gratuïta",
       "source_url": "https://www.instagram.com/stories/sikim_empuriabrava/",
       "source_label": "@sikim_empuriabrava",
-      "checked_on": "2026-12-03"
+      "checked_on": "2026-12-04",
+      "artists": [
+        "Dooki",
+        "Zetta"
+      ]
     },
     {
       "status": "confirmed",
@@ -4525,6 +4529,24 @@
       "venue": "Davant de l'Ajuntament",
       "start_time": "12:30",
       "source_url": "https://www.instagram.com/p/DgiCg_XOrcr/",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2026-12-07-00-30-la-santa-casa-girona",
+      "title": "La Santa Casa · nit de la Puríssima",
+      "date": "2026-12-07",
+      "venue": "Platea",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/platea_girona/",
+      "source_label": "@platea_girona (story)",
+      "start_time": "00:30",
+      "artists": [
+        "Adcø",
+        "Arzze"
+      ],
+      "description": "Dilluns 7/12, de 00:30 fins a tancar. Entrades i VIP a plateagirona.com",
       "status": "confirmed",
       "checked_on": "2026-12-04"
     }
