@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T19:39:32Z",
+  "updated_at": "2026-12-04T19:42:02Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -1279,14 +1279,23 @@
       "id": "2026-12-05-19-00-tano-fest-10e-aniversari-sant-feliu-de-guixols",
       "title": "Tano!Fest 10è aniversari",
       "date": "2026-12-05",
-      "venue": "TZVR Club",
+      "venue": "Atzavara Club (TZVR)",
       "municipality": "Sant Feliu de Guíxols",
       "comarca": "Baix Empordà",
       "status": "confirmed",
       "source_url": "https://www.instagram.com/tzvrclub/",
       "source_label": "@tzvrclub",
-      "checked_on": "2026-12-02",
-      "start_time": "19:00"
+      "checked_on": "2026-12-04",
+      "start_time": "19:00",
+      "artists": [
+        "Zeidun",
+        "Notes To Myself",
+        "Meconio",
+        "Jane Doe",
+        "Tano!",
+        "DJ Agustano"
+      ],
+      "description": "Portes 18:00, concerts a partir de les 19:00 (ordre sorpresa) fins a les 00:00; després DJ Agustano. Foodtruck per sopar."
     },
     {
       "id": "2026-12-05-19-00-toni-cayena-tardeo-rumbero-palamos",
@@ -4221,9 +4230,9 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/p/DgVIYT5x9tk/",
       "source_label": "@makinalegends",
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-04",
       "time_label": "Nit",
-      "artists": "Pastis, DJ Nau, Lia Jensen",
+      "artists": "Pastis, DJ Nau, Lia Jensen, DJ Carrasco",
       "price": "Entrades a passarel-la.com"
     },
     {
