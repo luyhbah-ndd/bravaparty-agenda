@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T22:05:40Z",
+  "updated_at": "2026-12-04T22:06:03Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -3122,9 +3122,11 @@
       "source_label": "@ultraclubmillennium (story)",
       "time_label": "Nit",
       "artists": [
-        "Yailin La Más Viral"
+        "Yailin La Más Viral",
+        "AARPA"
       ],
-      "description": "Divendres. Entrades a ultraclubmillennium.com"
+      "description": "Divendres. Entrades a ultraclubmillennium.com",
+      "start_time": "23:00"
     },
     {
       "id": "2026-12-11-nit-platea-goes-hard-el-club-girona",
@@ -3431,7 +3433,7 @@
     },
     {
       "id": "2026-12-12-nit-40-anys-millennium-sils",
-      "title": "40 anys d'Ultraclub Millennium (tardeo amb Dream Team)",
+      "title": "Tardeo 40 anys de La Pèrgola (80s, 90s, 00s)",
       "date": "2026-12-12",
       "venue": "Ultraclub Millennium",
       "municipality": "Sils",
@@ -3441,7 +3443,12 @@
       "source_label": "@lanovapergola",
       "checked_on": "2026-12-02",
       "time_label": "Tarda / nit",
-      "description": "Entrades a ultraclubmillennium.com"
+      "description": "Entrades a ultraclubmillennium.com",
+      "start_time": "18:00",
+      "artists": [
+        "La Cassette DJs",
+        "Dream Team"
+      ]
     },
     {
       "id": "2026-12-12-nit-musica-pal-barrio-sixnine69-girona",
@@ -3979,7 +3986,12 @@
       "source_label": "@ultraclubmillennium",
       "checked_on": "2026-12-02",
       "time_label": "Nit",
-      "price": "Gratis amb pijama abans de l'1:00 (promo)"
+      "price": "Gratis amb pijama abans de l'1:00 (promo)",
+      "start_time": "23:59",
+      "artists": [
+        "Mon DJ",
+        "AARPA"
+      ]
     },
     {
       "id": "2026-12-19-nit-dark-club-romero-millennium-sils",
@@ -5594,6 +5606,48 @@
       "status": "confirmed",
       "checked_on": "2026-12-04",
       "time_label": "Nit"
+    },
+    {
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "source_url": "https://xceed.me/es/girona/events",
+      "source_label": "Xceed",
+      "id": "2026-12-05-23-59-pijamada-by-juicy-millennium-sils",
+      "title": "Pijamada by Juicy",
+      "date": "2026-12-05",
+      "start_time": "23:59",
+      "artists": [
+        "AARPA"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "source_url": "https://xceed.me/es/girona/events",
+      "source_label": "Xceed",
+      "id": "2026-12-07-22-00-20e-aniversari-madhouse-millennium-sils",
+      "title": "20è aniversari Madhouse",
+      "date": "2026-12-07",
+      "start_time": "22:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "source_url": "https://xceed.me/es/girona/events",
+      "source_label": "Xceed",
+      "id": "2026-12-19-23-59-m-twenty-one-la-ultima-del-ano-whynot-sils",
+      "title": "M. Twenty One · La última del año (Sala WhyNot)",
+      "date": "2026-12-19",
+      "start_time": "23:59",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     }
   ]
 }
