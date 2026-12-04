@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-03T23:10:53Z",
+  "updated_at": "2026-12-04T00:13:12Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -3566,7 +3566,10 @@
       "source_url": "https://www.instagram.com/lanovapergola/",
       "source_label": "@lanovapergola",
       "checked_on": "2026-12-02",
-      "time_label": "Nit"
+      "time_label": "Nit",
+      "artists": [
+        "La Cassette DJs"
+      ]
     },
     {
       "id": "2026-12-31-nit-cap-d-any-hotel-marina-palamos",
@@ -3787,20 +3790,6 @@
     {
       "status": "confirmed",
       "checked_on": "2026-12-04",
-      "id": "2026-12-31-nit-cap-d-any-80s-90s-00s-millennium-sils",
-      "title": "Festa Cap d'Any 80s 90s 00s",
-      "date": "2026-12-31",
-      "venue": "Ultraclub Millennium",
-      "municipality": "Sils",
-      "comarca": "Selva",
-      "source_url": "https://www.instagram.com/lanovapergola/",
-      "source_label": "@lanovapergola (story)",
-      "time_label": "Nit",
-      "description": "Entrades ja a la venda."
-    },
-    {
-      "status": "confirmed",
-      "checked_on": "2026-12-04",
       "id": "2027-01-01-00-45-cap-d-any-2027-la-mirona-salt",
       "title": "Cap d'Any 2027 a La Mirona",
       "date": "2027-01-01",
@@ -3816,6 +3805,20 @@
       ],
       "price": "21–28 € amb consumició (segons tram d'anticipada)",
       "description": "Nit del 31/12. Obertura de portes 00:45. +18. Entrades a lamirona.cat"
+    },
+    {
+      "id": "2026-12-31-nit-cap-d-any-popular-roses",
+      "title": "Cap d'Any popular a Roses: campanades, focs i drons",
+      "date": "2026-12-31",
+      "venue": "Plaça Frederic Rahola",
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dgdb_v7g1Kx/",
+      "source_label": "@livingroses_empresaris",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit",
+      "description": "Campanades pirotècniques, espectacle de drons i festa popular a la plaça Frederic Rahola per rebre el 2027."
     }
   ]
 }
