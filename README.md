@@ -5,6 +5,7 @@ Feed públic de l'agenda de plans de [BravaParty](https://bravaparty.com/calenda
 - `agenda.json` — llista de plans confirmats (schema 2.0.0). La web la llegeix cada 10 minuts.
 - S'actualitza cada dia a partir del cens BravaParty (Instagram + agendes oficials).
 - Només s'hi publiquen plans amb data, hora (o franja) i lloc confirmats per una font.
+- Àmbit: Girona i Costa Brava. No s'hi publiquen plans de la Garrotxa ni del Ripollès (sí del Pla de l'Estany).
 
 ## Format d'un pla
 
