@@ -270,6 +270,19 @@
       "start_time": "18:00"
     },
     {
+      "id": "2026-12-04-18-00-encesa-dels-llums-de-nadal-salt",
+      "title": "Encesa dels llums de Nadal",
+      "date": "2026-12-04",
+      "venue": "Salt",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://surtdecasa.cat/girona/agenda",
+      "source_label": "Surt de Casa",
+      "checked_on": "2026-12-04",
+      "start_time": "18:00"
+    },
+    {
       "id": "2026-12-04-19-00-up-quintet-girona",
       "title": "Up Quintet",
       "date": "2026-12-04",
@@ -529,6 +542,24 @@
       "start_time": "23:00"
     },
     {
+      "venue": "L'Antic Pub Musical",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/pub_lantic/",
+      "source_label": "@pub_lantic (story)",
+      "end_time": "03:00",
+      "id": "2026-12-04-23-00-dj-b-marshall-l-antic-l-escala",
+      "title": "DJ B.Marshall",
+      "date": "2026-12-04",
+      "start_time": "23:00",
+      "artists": [
+        "DJ B.Marshall"
+      ],
+      "description": "C/ de la Torre 50.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-04-23-30-dj-luis-de-frutos-figueres",
       "title": "DJ Luis de Frutos",
       "date": "2026-12-04",
@@ -618,6 +649,23 @@
       "artists": "Falkone",
       "description": "Tech house i house tota la nit. Figuerola 12. Entrades a la bio.",
       "source_url": "https://www.instagram.com/p/DgdXNnhBwty/"
+    },
+    {
+      "id": "2026-12-04-23-59-tony-cayena-beats-girona",
+      "title": "Tony Cayena a BEATS",
+      "date": "2026-12-04",
+      "venue": "BEATS (La Bohème)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/beatsgirona/",
+      "source_label": "@beatsgirona (story)",
+      "start_time": "23:59",
+      "artists": [
+        "Tony Cayena"
+      ],
+      "description": "Nit de divendres, a les 0:00. Plaça Jaume Vicens Vives.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     },
     {
       "id": "2026-12-04-tot-el-dia-fins-al-8-12-pista-de-gel-i-roda-de-fira-platja-d-aro",
@@ -1088,22 +1136,6 @@
       "checked_on": "2026-12-02"
     },
     {
-      "id": "2026-12-05-15-00-fino-sant-feliu-de-guixols",
-      "title": "FINO",
-      "date": "2026-12-05",
-      "venue": "La Salada",
-      "municipality": "Sant Feliu de Guíxols",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/finocb/",
-      "source_label": "@finocb",
-      "checked_on": "2026-12-02",
-      "start_time": "18:00",
-      "artists": "Derumber's (rumba en directe) + 5 DJs: Ruggy, Licco, D-San, Gennkie i Kaay",
-      "price": "Gratis amb llista",
-      "end_time": "02:00"
-    },
-    {
       "id": "2026-12-05-18-00-el-palmeo-platja-d-aro",
       "title": "El Palmeo · Festival Flamenco",
       "date": "2026-12-05",
@@ -1124,6 +1156,22 @@
       "end_time": "23:00",
       "price": "15 €",
       "description": "Flamenc, techno i afro house."
+    },
+    {
+      "id": "2026-12-05-15-00-fino-sant-feliu-de-guixols",
+      "title": "FINO",
+      "date": "2026-12-05",
+      "venue": "La Salada",
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/finocb/",
+      "source_label": "@finocb",
+      "checked_on": "2026-12-02",
+      "start_time": "18:00",
+      "artists": "Derumber's (rumba en directe) + 5 DJs: Ruggy, Licco, D-San, Gennkie i Kaay",
+      "price": "Gratis amb llista",
+      "end_time": "02:00"
     },
     {
       "id": "2026-12-05-18-00-plastics-vinils-girona",
@@ -1236,6 +1284,25 @@
       "description": "Pot haver-hi llista d'espera: consulta la disponibilitat a temporada-alta.com.",
       "status": "confirmed",
       "checked_on": "2026-12-02"
+    },
+    {
+      "municipality": "Vilobí d'Onyar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/p/Dgfx1VCCdez/",
+      "source_label": "@festesmajors",
+      "id": "2026-12-05-18-00-ball-infantil-festa-major-vilobi-d-onyar",
+      "title": "Festa Major: ball infantil amb Pau Morales i Santi Fontclara",
+      "date": "2026-12-05",
+      "venue": "Pavelló",
+      "start_time": "18:00",
+      "end_time": "19:00",
+      "artists": [
+        "Pau Morales",
+        "Santi Fontclara"
+      ],
+      "description": "Inflables i jocs des de les 16 h; butifarrada popular a partir de les 19 h.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     },
     {
       "id": "2026-12-05-18-30-vespreig-millenni-l-salt",
@@ -1539,6 +1606,24 @@
       "start_time": "23:00"
     },
     {
+      "id": "2026-12-05-23-00-lolita-s-nights-lloret-de-mar",
+      "title": "Lolita's Nights",
+      "date": "2026-12-05",
+      "venue": "La Carpa",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/p/DgiOLvSIUTn/",
+      "source_label": "@lolitascostabrava",
+      "start_time": "23:00",
+      "end_time": "03:00",
+      "artists": [
+        "DJ 2000 Marks"
+      ],
+      "price": "+25 · entrades a l'enllaç de la bio",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-05-23-30-dj-rz-la-sonora-figueres",
       "title": "DJ RZ",
       "date": "2026-12-05",
@@ -1763,6 +1848,36 @@
       "description": "Mercat solidari amb taller infantil nadalenc tot el dia (COCU Associació Cultural)."
     },
     {
+      "id": "2026-12-05-nit-candela-by-velcro-dj-palafrugell",
+      "title": "Candela by Velcro DJ: indie & electro",
+      "date": "2026-12-05",
+      "venue": "Candela & Bar",
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/candelapalafrugell/",
+      "source_label": "@candelapalafrugell (story)",
+      "artists": [
+        "Velcro DJ"
+      ],
+      "description": "Amb La Liada Costa Brava.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit"
+    },
+    {
+      "id": "2026-12-05-tot-el-dia-fira-de-nadal-de-tossa-de-mar",
+      "title": "Fira de Nadal de Tossa de Mar",
+      "date": "2026-12-05",
+      "time_label": "Del 5 al 8/12",
+      "venue": "Tossa de Mar",
+      "municipality": "Tossa de Mar",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://surtdecasa.cat/girona/agenda",
+      "source_label": "Surt de Casa",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-06-01-00-statuz-platja-d-aro",
       "title": "Statuz",
       "date": "2026-12-06",
@@ -1903,6 +2018,23 @@
       "description": "C/ de la Barca, 2. Vermut amb música en directe."
     },
     {
+      "id": "2026-12-06-13-00-canela-n-drama-sant-feliu-de-guixols",
+      "title": "Canela N'Drama: bossa, bolero, rumba & roll",
+      "date": "2026-12-06",
+      "venue": "Sala Las Vegas (Terrassa Fènix)",
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/Dgh3DAwovxE/",
+      "source_label": "@sala_lasvegas",
+      "start_time": "13:00",
+      "artists": [
+        "Canela N'Drama"
+      ],
+      "description": "Concert de migdia. Entrades a Taquilla Inversa.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-06-16-00-the-babyraves-festa-familiar-sils",
       "title": "The Babyraves, festa familiar",
       "date": "2026-12-06",
@@ -1929,6 +2061,23 @@
       "checked_on": "2026-12-02",
       "start_time": "17:00",
       "price": "Reserva a arocinema.com"
+    },
+    {
+      "municipality": "Vilobí d'Onyar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/p/Dgfx1VCCdez/",
+      "source_label": "@festesmajors",
+      "id": "2026-12-06-17-00-ball-duet-dava-festa-major-vilobi-d-onyar",
+      "title": "Festa Major: ball amb Duet Dava",
+      "date": "2026-12-06",
+      "venue": "Vilobí d'Onyar",
+      "start_time": "17:00",
+      "artists": [
+        "Duet Dava"
+      ],
+      "description": "Al matí (des de les 9 h) concentració de cotxes clàssics.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     },
     {
       "id": "2026-12-06-18-00-deejay-moi-toni-cayena-19-h-platja-d-aro",
@@ -2152,6 +2301,20 @@
       "checked_on": "2026-12-04"
     },
     {
+      "venue": "L'Antic Pub Musical",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/pub_lantic/",
+      "source_label": "@pub_lantic (story)",
+      "end_time": "03:00",
+      "id": "2026-12-06-23-00-tu-tries-la-musica-l-antic-l-escala",
+      "title": "Tu tries la música",
+      "date": "2026-12-06",
+      "start_time": "23:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-06-23-59-shark-platja-d-aro",
       "title": "SHARK",
       "date": "2026-12-06",
@@ -2206,6 +2369,24 @@
       "source_label": "lamirona.cat",
       "status": "confirmed",
       "checked_on": "2026-12-02"
+    },
+    {
+      "id": "2026-12-07-00-30-la-santa-casa-girona",
+      "title": "La Santa Casa · nit de la Puríssima",
+      "date": "2026-12-07",
+      "venue": "Platea",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/platea_girona/",
+      "source_label": "@platea_girona (story)",
+      "start_time": "00:30",
+      "artists": [
+        "Adcø",
+        "Arzze"
+      ],
+      "description": "Dilluns 7/12, de 00:30 fins a tancar. Entrades i VIP a plateagirona.com",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     },
     {
       "id": "2026-12-07-01-00-zsa-zsa-purissima-platja-d-aro",
@@ -2334,6 +2515,19 @@
       "checked_on": "2026-12-02"
     },
     {
+      "id": "2026-12-07-20-00-ni-a-pastori-nadal-a-l-auditori-girona",
+      "title": "Niña Pastori (Nadal a l'Auditori)",
+      "date": "2026-12-07",
+      "venue": "Auditori de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://auditori.girona.cat/cat/programacio.php",
+      "source_label": "Auditori de Girona",
+      "checked_on": "2026-12-04",
+      "start_time": "20:00"
+    },
+    {
       "id": "2026-12-07-20-45-quina-portbou",
       "title": "Quina",
       "date": "2026-12-07",
@@ -2345,6 +2539,24 @@
       "source_label": "Cens BravaParty",
       "checked_on": "2026-12-02",
       "start_time": "20:45"
+    },
+    {
+      "municipality": "Vilobí d'Onyar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/p/Dgfx1VCCdez/",
+      "source_label": "@festesmajors",
+      "id": "2026-12-07-21-00-sopar-popular-all-the-covers-band-vilobi-d-onyar",
+      "title": "Festa Major: sopar popular + All The Covers Band",
+      "date": "2026-12-07",
+      "venue": "Poliesportiu de Sant Dalmai",
+      "start_time": "21:00",
+      "artists": [
+        "All The Covers Band"
+      ],
+      "price": "Adult 23 € · infantil 12 €",
+      "description": "Sopar popular i després concert d'All The Covers Band (Albert Martínez i Xavi Viñas).",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     },
     {
       "status": "confirmed",
@@ -2447,6 +2659,37 @@
       "artists": "Apivs, Pau Saborit"
     },
     {
+      "id": "2026-12-07-nit-shock-lux-universitari-girona",
+      "title": "Shock · Lux Universitari",
+      "date": "2026-12-07",
+      "venue": "Lux Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/luxgirona/",
+      "source_label": "@luxgirona (story)",
+      "artists": [
+        "DJ Driss",
+        "DJ Mermix"
+      ],
+      "price": "Llista gratis",
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit"
+    },
+    {
+      "municipality": "Vilobí d'Onyar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/p/Dgfx1VCCdez/",
+      "source_label": "@festesmajors",
+      "id": "2026-12-08-10-30-cercavila-de-gegants-i-vermut-festa-major-vilobi-d-onyar",
+      "title": "Festa Major: cercavila de gegants i vermut final",
+      "date": "2026-12-08",
+      "venue": "Vilobí d'Onyar",
+      "start_time": "10:30",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-08-11-00-expo-100-municipis-castell-de-calonge",
       "title": "Exposició fotogràfica: els 100 municipis més petits de Catalunya",
       "date": "2026-12-08",
@@ -2474,6 +2717,22 @@
       "source_label": "surtdecasa.cat",
       "status": "confirmed",
       "checked_on": "2026-12-02"
+    },
+    {
+      "id": "2026-12-08-12-00-konunpar-cabanelles",
+      "title": "Könunpar en directe",
+      "date": "2026-12-08",
+      "venue": "La Sala Bar (terrassa)",
+      "municipality": "Cabanelles",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/Dgf3IuNBV4f/",
+      "source_label": "@lasaladecabanelles",
+      "start_time": "12:00",
+      "artists": [
+        "Könunpar"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     },
     {
       "id": "2026-12-08-17-00-quina-dels-jubilats-la-rectoria-sant-pere-pescador",
@@ -2624,6 +2883,19 @@
       "start_time": "23:00"
     },
     {
+      "id": "2026-12-08-dia-mercadet-d-hivern-cabanelles",
+      "title": "Mercadet d'hivern",
+      "date": "2026-12-08",
+      "venue": "LaSala de Cabanelles",
+      "municipality": "Cabanelles",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/Dgf28o0BBWo/",
+      "source_label": "@lasaladecabanelles",
+      "time_label": "Dia",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-09-17-00-histories-nadalenques-titelles-pals",
       "title": "«Històries nadalenques», titelles",
       "date": "2026-12-09",
@@ -2748,6 +3020,19 @@
       "source_url": "https://www.instagram.com/p/DgfTlm8Oz1H/",
       "source_label": "@culturablanes",
       "checked_on": "2026-12-03",
+      "start_time": "20:00"
+    },
+    {
+      "id": "2026-12-11-20-00-orchestra-fireluche-girona",
+      "title": "Orchestra Fireluche",
+      "date": "2026-12-11",
+      "venue": "Sala La Planeta",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://www.songkick.com/es/metro-areas/56332-spain-girona",
+      "source_label": "Songkick",
+      "checked_on": "2026-12-04",
       "start_time": "20:00"
     },
     {
@@ -3202,6 +3487,20 @@
       "artists": "Ander Race, Canvi"
     },
     {
+      "id": "2026-12-12-tot-el-dia-fins-al-13-12-fum-fum-fum-festa-familiar-de-nadal-cassa-de-la-selva",
+      "title": "Fum, Fum, Fum! Festa familiar de Nadal (8a edició)",
+      "date": "2026-12-12",
+      "venue": "Plaça de la Coma",
+      "municipality": "Cassà de la Selva",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/p/DghYZVuFQ2E/",
+      "source_label": "@ajcassa",
+      "time_label": "Tot el dia",
+      "description": "12 i 13 de desembre. Programa a cassa.cat/nadal.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-13-10-00-en-carn-propia-laboratori-de-dansa-pals",
       "title": "«En carn pròpia»: laboratori de dansa",
       "date": "2026-12-13",
@@ -3231,6 +3530,20 @@
       "description": "Obra de Mercè Nonell. Organitza l'Associació Pastorets de Pals."
     },
     {
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "source_label": "@culturablanes",
+      "id": "2026-12-13-17-30-neu-de-nadal-kali-teatre-blanes",
+      "title": "Neu de Nadal (Kali Teatre): contes i pallassos",
+      "date": "2026-12-13",
+      "venue": "Teatre de Blanes",
+      "start_time": "17:30",
+      "price": "8 €",
+      "source_url": "https://www.instagram.com/p/DghoSL5RKfJ/",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-13-18-00-concert-de-la-marato-salt",
       "title": "Concert de La Marató",
       "date": "2026-12-13",
@@ -3244,6 +3557,19 @@
       "source_label": "lamirona.cat",
       "status": "confirmed",
       "checked_on": "2026-12-02"
+    },
+    {
+      "id": "2026-12-13-18-00-el-messies-participatiu-nadal-a-l-auditori-girona",
+      "title": "El Messies Participatiu (Nadal a l'Auditori)",
+      "date": "2026-12-13",
+      "venue": "Auditori de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://auditori.girona.cat/cat/programacio.php",
+      "source_label": "Auditori de Girona",
+      "checked_on": "2026-12-04",
+      "start_time": "18:00"
     },
     {
       "id": "2026-12-13-dia-fira-de-nadal-santa-cristina-d-aro",
@@ -3470,6 +3796,33 @@
       "artists": "Ricard Garroset, Licco, De Leonardo"
     },
     {
+      "id": "2026-12-18-nit-orquestra-di-versiones-salt",
+      "title": "Orquestra Di-Versiones",
+      "date": "2026-12-18",
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit"
+    },
+    {
+      "id": "2026-12-18-nit-festa-sopars-d-empresa-dj-tarada-dj-genkie-salt",
+      "title": "Festa sopars d'empresa: DJ Tarada & DJ Genkie",
+      "date": "2026-12-18",
+      "venue": "La Mirona (Mirona Clubs)",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit",
+      "artists": "DJ Tarada, DJ Genkie"
+    },
+    {
       "id": "2026-12-19-17-00-quina-quina-quina-collaborativa-de-nadal-gualta",
       "title": "Quina Quina: quina col·laborativa de Nadal",
       "date": "2026-12-19",
@@ -3484,6 +3837,19 @@
       "end_time": "02:30",
       "artists": "Cantada per 31FAM · hosted by Andreu Juanola · afterquina: Jor-B i Ruggy",
       "price": "Reserva de taula"
+    },
+    {
+      "id": "2026-12-19-19-00-cor-geriona-nadal-a-l-auditori-girona",
+      "title": "Cor Geriona (Nadal a l'Auditori)",
+      "date": "2026-12-19",
+      "venue": "Auditori de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://auditori.girona.cat/cat/programacio.php",
+      "source_label": "Auditori de Girona",
+      "checked_on": "2026-12-04",
+      "start_time": "19:00"
     },
     {
       "id": "2026-12-19-20-00-els-pastorets-i-misteris-blanes",
@@ -3622,6 +3988,47 @@
       "checked_on": "2026-12-04"
     },
     {
+      "id": "2026-12-19-nit-lax-n-busto-concert-final-de-gira-25-anys-la-mirona-salt",
+      "title": "Lax'n'Busto: concert final de gira (25 anys La Mirona)",
+      "date": "2026-12-19",
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit",
+      "description": "Entrades exhaurides segons la web de la sala."
+    },
+    {
+      "id": "2026-12-19-nit-la-mona-ngel-vs-dimoni-salt",
+      "title": "La Mona: Àngel vs dimoni",
+      "date": "2026-12-19",
+      "venue": "La Mirona (Mirona Clubs)",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit",
+      "artists": "DJ Carrasco, DJ Office"
+    },
+    {
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "source_label": "@culturablanes",
+      "id": "2026-12-20-12-30-concert-de-nadal-banda-cobla-blanes",
+      "title": "Concert de Nadal de la Banda-Cobla del Col·legi Santa Maria",
+      "date": "2026-12-20",
+      "venue": "Davant de l'Ajuntament",
+      "start_time": "12:30",
+      "source_url": "https://www.instagram.com/p/DgiCg_XOrcr/",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-20-17-00-els-pastorets-de-casa-nostra-pals",
       "title": "Els Pastorets de Casa Nostra",
       "date": "2026-12-20",
@@ -3663,6 +4070,19 @@
       "checked_on": "2026-12-03",
       "start_time": "18:00",
       "price": "Entrades a entrapolis.com"
+    },
+    {
+      "id": "2026-12-20-18-00-la-ludwig-band-nadal-a-l-auditori-girona",
+      "title": "La Ludwig Band (Nadal a l'Auditori)",
+      "date": "2026-12-20",
+      "venue": "Auditori de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://auditori.girona.cat/cat/programacio.php",
+      "source_label": "Auditori de Girona",
+      "checked_on": "2026-12-04",
+      "start_time": "18:00"
     },
     {
       "id": "2026-12-20-22-00-pianofortissimo-juan-esteban-cuacci-girona",
@@ -3779,6 +4199,20 @@
       "artists": "Kinki, Will, Yu Lee, Roto"
     },
     {
+      "id": "2026-12-24-nit-la-nit-del-ti-salt",
+      "title": "La nit del Tió!",
+      "date": "2026-12-24",
+      "venue": "La Mirona (Mirona Clubs)",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit",
+      "artists": "DJ Dadaa, DJ Genkie"
+    },
+    {
       "id": "2026-12-25-01-30-lapaca-nadal-rowsi-didixx-sala-del-cel-girona",
       "title": "LaPaca Nadal: Rowsi & Didixx + Friends",
       "date": "2026-12-25",
@@ -3835,6 +4269,19 @@
       "source_label": "@elclubgirona",
       "checked_on": "2026-12-04",
       "artists": "Krasi"
+    },
+    {
+      "id": "2026-12-25-nit-magn-tic-techno-connection-boiler-room-especial-nadal-salt",
+      "title": "Magnètic: techno connection (Boiler Room especial Nadal)",
+      "date": "2026-12-25",
+      "venue": "La Mirona (Mirona Clubs)",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit"
     },
     {
       "id": "2026-12-26-17-00-exposicio-poesies-del-paisatge-huma-pals",
@@ -3914,6 +4361,20 @@
       "artists": "Eli Kapowski, Rubenhit, Yotumeneo"
     },
     {
+      "id": "2026-12-26-nit-mishima-concert-de-nadal-salt",
+      "title": "Mishima: concert de Nadal",
+      "date": "2026-12-26",
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit",
+      "artists": "Mishima"
+    },
+    {
       "id": "2026-12-27-18-00-3a-quina-musical-de-les-barrakudes-begur",
       "title": "3a Quina Musical de les Barrakudes",
       "date": "2026-12-27",
@@ -3958,6 +4419,19 @@
       "price": "Entrades a Codetickets"
     },
     {
+      "id": "2026-12-27-18-00-festival-de-valsos-i-danses-nadal-a-l-auditori-girona",
+      "title": "Festival de valsos i danses (Nadal a l'Auditori)",
+      "date": "2026-12-27",
+      "venue": "Auditori de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://auditori.girona.cat/cat/programacio.php",
+      "source_label": "Auditori de Girona",
+      "checked_on": "2026-12-04",
+      "start_time": "18:00"
+    },
+    {
       "id": "2026-12-27-11-14-h-i-17-20-h-exposicio-poesies-del-paisatge-huma-pals",
       "title": "Exposició «Poesies del paisatge humà»",
       "date": "2026-12-27",
@@ -4000,6 +4474,19 @@
       "end_time": "19:30",
       "price": "5 €",
       "description": "Tallers, inflables i jocs gegants."
+    },
+    {
+      "id": "2026-12-29-19-00-cor-de-teatre-nadal-a-l-auditori-familiar-girona",
+      "title": "Cor de Teatre (Nadal a l'Auditori, familiar)",
+      "date": "2026-12-29",
+      "venue": "Auditori de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://auditori.girona.cat/cat/programacio.php",
+      "source_label": "Auditori de Girona",
+      "checked_on": "2026-12-04",
+      "start_time": "19:00"
     },
     {
       "id": "2026-12-30-18-00-visita-guiada-llums-de-nadal-dalinians-figueres",
@@ -4118,6 +4605,56 @@
       "checked_on": "2026-12-03",
       "start_time": "00:30",
       "price": "Entrada + consumició a porta · dress code elegant"
+    },
+    {
+      "id": "2027-01-01-00-30-cap-d-any-2027-lux-girona",
+      "title": "Cap d'Any 2027 a Lux",
+      "date": "2027-01-01",
+      "venue": "Lux Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/p/Dgh6HPIsO-5/",
+      "source_label": "@luxgirona",
+      "start_time": "00:30",
+      "artists": [
+        "Driss Music"
+      ],
+      "description": "Nit del 31/12, de 00:30 fins a tancar. C/ Figuerola 50.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2027-01-01-00-30-new-year-s-eve-lolita-s-lloret-de-mar",
+      "title": "New Year's Eve Lolita's",
+      "date": "2027-01-01",
+      "venue": "Lolita's",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/p/Dgf2-7GI5r-/",
+      "source_label": "@lolitascostabrava",
+      "start_time": "00:30",
+      "artists": [
+        "DJ 2000 Marks",
+        "DJ PitupB"
+      ],
+      "description": "Nit del 31/12. Boiler Room Experience + VIP Room; després es continua a Sassy.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2027-01-01-00-30-revetlla-de-cap-d-any-replay-banyoles",
+      "title": "Revetlla de Cap d'Any a Replay",
+      "date": "2027-01-01",
+      "venue": "Replay Disco",
+      "municipality": "Banyoles",
+      "comarca": "Pla de l'Estany",
+      "source_url": "https://www.instagram.com/replaybanyoles/",
+      "source_label": "@replaybanyoles (story)",
+      "start_time": "00:30",
+      "price": "Anticipada 15 € a la sala (entrada + consumició + regal de Cap d'Any)",
+      "description": "Nit del 31/12.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     },
     {
       "status": "confirmed",
@@ -4304,123 +4841,6 @@
       "price": "Entrades a Codetickets"
     },
     {
-      "id": "2026-12-06-13-00-canela-n-drama-sant-feliu-de-guixols",
-      "title": "Canela N'Drama: bossa, bolero, rumba & roll",
-      "date": "2026-12-06",
-      "venue": "Sala Las Vegas (Terrassa Fènix)",
-      "municipality": "Sant Feliu de Guíxols",
-      "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/p/Dgh3DAwovxE/",
-      "source_label": "@sala_lasvegas",
-      "start_time": "13:00",
-      "artists": [
-        "Canela N'Drama"
-      ],
-      "description": "Concert de migdia. Entrades a Taquilla Inversa.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2027-02-26-nit-ferrish-fest-salt",
-      "title": "Ferrish Fest",
-      "date": "2027-02-26",
-      "venue": "La Mirona",
-      "municipality": "Salt",
-      "comarca": "Gironès",
-      "source_url": "https://www.instagram.com/p/Dgf8axnRIt4/",
-      "source_label": "@salalamirona",
-      "artists": [
-        "Niña Coyote eta Chico Tornado"
-      ],
-      "status": "confirmed",
-      "checked_on": "2026-12-04",
-      "time_label": "Nit"
-    },
-    {
-      "municipality": "Vilobí d'Onyar",
-      "comarca": "Selva",
-      "source_url": "https://www.instagram.com/p/Dgfx1VCCdez/",
-      "source_label": "@festesmajors",
-      "id": "2026-12-05-18-00-ball-infantil-festa-major-vilobi-d-onyar",
-      "title": "Festa Major: ball infantil amb Pau Morales i Santi Fontclara",
-      "date": "2026-12-05",
-      "venue": "Pavelló",
-      "start_time": "18:00",
-      "end_time": "19:00",
-      "artists": [
-        "Pau Morales",
-        "Santi Fontclara"
-      ],
-      "description": "Inflables i jocs des de les 16 h; butifarrada popular a partir de les 19 h.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Vilobí d'Onyar",
-      "comarca": "Selva",
-      "source_url": "https://www.instagram.com/p/Dgfx1VCCdez/",
-      "source_label": "@festesmajors",
-      "id": "2026-12-06-17-00-ball-duet-dava-festa-major-vilobi-d-onyar",
-      "title": "Festa Major: ball amb Duet Dava",
-      "date": "2026-12-06",
-      "venue": "Vilobí d'Onyar",
-      "start_time": "17:00",
-      "artists": [
-        "Duet Dava"
-      ],
-      "description": "Al matí (des de les 9 h) concentració de cotxes clàssics.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Vilobí d'Onyar",
-      "comarca": "Selva",
-      "source_url": "https://www.instagram.com/p/Dgfx1VCCdez/",
-      "source_label": "@festesmajors",
-      "id": "2026-12-07-21-00-sopar-popular-all-the-covers-band-vilobi-d-onyar",
-      "title": "Festa Major: sopar popular + All The Covers Band",
-      "date": "2026-12-07",
-      "venue": "Poliesportiu de Sant Dalmai",
-      "start_time": "21:00",
-      "artists": [
-        "All The Covers Band"
-      ],
-      "price": "Adult 23 € · infantil 12 €",
-      "description": "Sopar popular i després concert d'All The Covers Band (Albert Martínez i Xavi Viñas).",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Vilobí d'Onyar",
-      "comarca": "Selva",
-      "source_url": "https://www.instagram.com/p/Dgfx1VCCdez/",
-      "source_label": "@festesmajors",
-      "id": "2026-12-08-10-30-cercavila-de-gegants-i-vermut-festa-major-vilobi-d-onyar",
-      "title": "Festa Major: cercavila de gegants i vermut final",
-      "date": "2026-12-08",
-      "venue": "Vilobí d'Onyar",
-      "start_time": "10:30",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2027-01-01-00-30-cap-d-any-2027-lux-girona",
-      "title": "Cap d'Any 2027 a Lux",
-      "date": "2027-01-01",
-      "venue": "Lux Girona",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "source_url": "https://www.instagram.com/p/Dgh6HPIsO-5/",
-      "source_label": "@luxgirona",
-      "start_time": "00:30",
-      "artists": [
-        "Driss Music"
-      ],
-      "description": "Nit del 31/12, de 00:30 fins a tancar. C/ Figuerola 50.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
       "id": "2027-01-30-tot-el-dia-fins-al-10-2-carnaval-de-platja-d-aro",
       "title": "50è Carnaval de Platja d'Aro",
       "date": "2027-01-30",
@@ -4431,85 +4851,6 @@
       "source_label": "@femplatjadaro",
       "time_label": "Tot el dia",
       "description": "Del 30 de gener al 10 de febrer.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2026-12-12-tot-el-dia-fins-al-13-12-fum-fum-fum-festa-familiar-de-nadal-cassa-de-la-selva",
-      "title": "Fum, Fum, Fum! Festa familiar de Nadal (8a edició)",
-      "date": "2026-12-12",
-      "venue": "Plaça de la Coma",
-      "municipality": "Cassà de la Selva",
-      "comarca": "Gironès",
-      "source_url": "https://www.instagram.com/p/DghYZVuFQ2E/",
-      "source_label": "@ajcassa",
-      "time_label": "Tot el dia",
-      "description": "12 i 13 de desembre. Programa a cassa.cat/nadal.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2026-12-05-23-00-lolita-s-nights-lloret-de-mar",
-      "title": "Lolita's Nights",
-      "date": "2026-12-05",
-      "venue": "La Carpa",
-      "municipality": "Lloret de Mar",
-      "comarca": "Selva",
-      "source_url": "https://www.instagram.com/p/DgiOLvSIUTn/",
-      "source_label": "@lolitascostabrava",
-      "start_time": "23:00",
-      "end_time": "03:00",
-      "artists": [
-        "DJ 2000 Marks"
-      ],
-      "price": "+25 · entrades a l'enllaç de la bio",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2027-01-01-00-30-new-year-s-eve-lolita-s-lloret-de-mar",
-      "title": "New Year's Eve Lolita's",
-      "date": "2027-01-01",
-      "venue": "Lolita's",
-      "municipality": "Lloret de Mar",
-      "comarca": "Selva",
-      "source_url": "https://www.instagram.com/p/Dgf2-7GI5r-/",
-      "source_label": "@lolitascostabrava",
-      "start_time": "00:30",
-      "artists": [
-        "DJ 2000 Marks",
-        "DJ PitupB"
-      ],
-      "description": "Nit del 31/12. Boiler Room Experience + VIP Room; després es continua a Sassy.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2026-12-08-12-00-konunpar-cabanelles",
-      "title": "Könunpar en directe",
-      "date": "2026-12-08",
-      "venue": "La Sala Bar (terrassa)",
-      "municipality": "Cabanelles",
-      "comarca": "Alt Empordà",
-      "source_url": "https://www.instagram.com/p/Dgf3IuNBV4f/",
-      "source_label": "@lasaladecabanelles",
-      "start_time": "12:00",
-      "artists": [
-        "Könunpar"
-      ],
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2026-12-08-dia-mercadet-d-hivern-cabanelles",
-      "title": "Mercadet d'hivern",
-      "date": "2026-12-08",
-      "venue": "LaSala de Cabanelles",
-      "municipality": "Cabanelles",
-      "comarca": "Alt Empordà",
-      "source_url": "https://www.instagram.com/p/Dgf28o0BBWo/",
-      "source_label": "@lasaladecabanelles",
-      "time_label": "Dia",
       "status": "confirmed",
       "checked_on": "2026-12-04"
     },
@@ -4530,145 +4871,17 @@
       "checked_on": "2026-12-04"
     },
     {
-      "municipality": "Blanes",
-      "comarca": "Selva",
-      "source_label": "@culturablanes",
-      "id": "2026-12-13-17-30-neu-de-nadal-kali-teatre-blanes",
-      "title": "Neu de Nadal (Kali Teatre): contes i pallassos",
-      "date": "2026-12-13",
-      "venue": "Teatre de Blanes",
-      "start_time": "17:30",
-      "price": "8 €",
-      "source_url": "https://www.instagram.com/p/DghoSL5RKfJ/",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Blanes",
-      "comarca": "Selva",
-      "source_label": "@culturablanes",
-      "id": "2026-12-20-12-30-concert-de-nadal-banda-cobla-blanes",
-      "title": "Concert de Nadal de la Banda-Cobla del Col·legi Santa Maria",
-      "date": "2026-12-20",
-      "venue": "Davant de l'Ajuntament",
-      "start_time": "12:30",
-      "source_url": "https://www.instagram.com/p/DgiCg_XOrcr/",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2026-12-07-00-30-la-santa-casa-girona",
-      "title": "La Santa Casa · nit de la Puríssima",
-      "date": "2026-12-07",
-      "venue": "Platea",
-      "municipality": "Girona",
+      "id": "2027-02-26-nit-ferrish-fest-salt",
+      "title": "Ferrish Fest",
+      "date": "2027-02-26",
+      "venue": "La Mirona",
+      "municipality": "Salt",
       "comarca": "Gironès",
-      "source_url": "https://www.instagram.com/platea_girona/",
-      "source_label": "@platea_girona (story)",
-      "start_time": "00:30",
+      "source_url": "https://www.instagram.com/p/Dgf8axnRIt4/",
+      "source_label": "@salalamirona",
       "artists": [
-        "Adcø",
-        "Arzze"
+        "Niña Coyote eta Chico Tornado"
       ],
-      "description": "Dilluns 7/12, de 00:30 fins a tancar. Entrades i VIP a plateagirona.com",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2026-12-04-23-59-tony-cayena-beats-girona",
-      "title": "Tony Cayena a BEATS",
-      "date": "2026-12-04",
-      "venue": "BEATS (La Bohème)",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "source_url": "https://www.instagram.com/beatsgirona/",
-      "source_label": "@beatsgirona (story)",
-      "start_time": "23:59",
-      "artists": [
-        "Tony Cayena"
-      ],
-      "description": "Nit de divendres, a les 0:00. Plaça Jaume Vicens Vives.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2026-12-07-nit-shock-lux-universitari-girona",
-      "title": "Shock · Lux Universitari",
-      "date": "2026-12-07",
-      "venue": "Lux Girona",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "source_url": "https://www.instagram.com/luxgirona/",
-      "source_label": "@luxgirona (story)",
-      "artists": [
-        "DJ Driss",
-        "DJ Mermix"
-      ],
-      "price": "Llista gratis",
-      "status": "confirmed",
-      "checked_on": "2026-12-04",
-      "time_label": "Nit"
-    },
-    {
-      "id": "2027-01-01-00-30-revetlla-de-cap-d-any-replay-banyoles",
-      "title": "Revetlla de Cap d'Any a Replay",
-      "date": "2027-01-01",
-      "venue": "Replay Disco",
-      "municipality": "Banyoles",
-      "comarca": "Pla de l'Estany",
-      "source_url": "https://www.instagram.com/replaybanyoles/",
-      "source_label": "@replaybanyoles (story)",
-      "start_time": "00:30",
-      "price": "Anticipada 15 € a la sala (entrada + consumició + regal de Cap d'Any)",
-      "description": "Nit del 31/12.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "venue": "L'Antic Pub Musical",
-      "municipality": "L'Escala",
-      "comarca": "Alt Empordà",
-      "source_url": "https://www.instagram.com/pub_lantic/",
-      "source_label": "@pub_lantic (story)",
-      "end_time": "03:00",
-      "id": "2026-12-04-23-00-dj-b-marshall-l-antic-l-escala",
-      "title": "DJ B.Marshall",
-      "date": "2026-12-04",
-      "start_time": "23:00",
-      "artists": [
-        "DJ B.Marshall"
-      ],
-      "description": "C/ de la Torre 50.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "venue": "L'Antic Pub Musical",
-      "municipality": "L'Escala",
-      "comarca": "Alt Empordà",
-      "source_url": "https://www.instagram.com/pub_lantic/",
-      "source_label": "@pub_lantic (story)",
-      "end_time": "03:00",
-      "id": "2026-12-06-23-00-tu-tries-la-musica-l-antic-l-escala",
-      "title": "Tu tries la música",
-      "date": "2026-12-06",
-      "start_time": "23:00",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2026-12-05-nit-candela-by-velcro-dj-palafrugell",
-      "title": "Candela by Velcro DJ: indie & electro",
-      "date": "2026-12-05",
-      "venue": "Candela & Bar",
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/candelapalafrugell/",
-      "source_label": "@candelapalafrugell (story)",
-      "artists": [
-        "Velcro DJ"
-      ],
-      "description": "Amb La Liada Costa Brava.",
       "status": "confirmed",
       "checked_on": "2026-12-04",
       "time_label": "Nit"
