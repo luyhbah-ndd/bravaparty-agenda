@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T20:31:57Z",
+  "updated_at": "2026-12-04T20:32:46Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -5177,6 +5177,39 @@
       "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-castell-d-aro-s-agaro-i-platja-d-aro.pdf",
       "source_label": "Programa Nadal Castell-Platja d'Aro 2026-27",
       "start_time": "19:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "venue": "Auditori de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.girona.cat/adminwebs/docs/2/0/2026-27_dossier_premsa_auditori_2026_canvis_10juny.pdf",
+      "source_label": "Auditori de Girona · temporada 2026/27",
+      "id": "2027-01-03-18-00-el-trencanous-ballet-de-barcelona-girona",
+      "title": "El Trencanous (Ballet de Barcelona)",
+      "date": "2027-01-03",
+      "start_time": "18:00",
+      "price": "25–32 €",
+      "description": "Sala Montsalvatge. Cicle Nadal a l'Auditori.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "venue": "Auditori de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.girona.cat/adminwebs/docs/2/0/2026-27_dossier_premsa_auditori_2026_canvis_10juny.pdf",
+      "source_label": "Auditori de Girona · temporada 2026/27",
+      "id": "2027-01-09-20-00-dani-nel-lo-40-anys-girona",
+      "title": "Dani Nel·lo: 40 anys als escenaris",
+      "date": "2027-01-09",
+      "start_time": "20:00",
+      "price": "22 €",
+      "artists": [
+        "Dani Nel·lo"
+      ],
+      "description": "Sala de Cambra.",
       "status": "confirmed",
       "checked_on": "2026-12-04"
     }
