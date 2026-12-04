@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T02:06:00Z",
+  "updated_at": "2026-12-04T19:03:39+00:00",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -2617,6 +2617,22 @@
       "start_time": "17:00"
     },
     {
+      "id": "2026-12-10-18-00-taller-de-centre-floral-de-nadal-pals",
+      "title": "Taller de centre floral de Nadal",
+      "date": "2026-12-10",
+      "venue": "Biblioteca Municipal",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dge6_HXm9Av/",
+      "source_label": "@visitpals",
+      "checked_on": "2026-12-04",
+      "start_time": "18:00",
+      "artists": "Dàlia Flors",
+      "price": "Gratuït · places limitades",
+      "description": "Inscripció a biblioteca@pals.cat (nom del taller, nom i cognoms, telèfon)."
+    },
+    {
       "id": "2026-12-10-21-00-dave-douglas-quartet-four-freedoms-girona",
       "title": "Dave Douglas Quartet: Four Freedoms",
       "date": "2026-12-10",
@@ -2672,6 +2688,20 @@
       "source_label": "agenda.cultura.gencat.cat",
       "status": "confirmed",
       "checked_on": "2026-12-02"
+    },
+    {
+      "id": "2026-12-11-19-00-presentacio-del-llibre-l-honor-d-una-victima-pals",
+      "title": "Presentació del llibre «L'honor d'una víctima»",
+      "date": "2026-12-11",
+      "venue": "Auditori de Ca la Pruna",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dge6_HXm9Av/",
+      "source_label": "@visitpals",
+      "checked_on": "2026-12-04",
+      "start_time": "19:00",
+      "artists": "Lluís Medir Huerta i Martí Reig Sabat"
     },
     {
       "id": "2026-12-11-20-00-l-arribada-del-grinch-danstudio-blanes",
@@ -2820,7 +2850,8 @@
       "source_label": "@ajuntamentdepals",
       "checked_on": "2026-12-03",
       "start_time": "11:00",
-      "end_time": "20:00"
+      "end_time": "20:00",
+      "description": "Trobada nadalenca del comerç local, associacions, veïns i visitants: venda de productes, tallers familiars i música."
     },
     {
       "id": "2026-12-12-12-00-tast-de-vins-kmo-palamos",
@@ -2851,6 +2882,21 @@
       "source_url": "https://www.instagram.com/p/DgYZzEANg1e/",
       "source_label": "@peranoies",
       "checked_on": "2026-12-02"
+    },
+    {
+      "id": "2026-12-12-16-00-en-carn-propia-laboratori-de-dansa-pals",
+      "title": "«En carn pròpia»: laboratori de dansa",
+      "date": "2026-12-12",
+      "venue": "Pavelló d'esports",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dge6_HXm9Av/",
+      "source_label": "@visitpals",
+      "checked_on": "2026-12-04",
+      "start_time": "16:00",
+      "end_time": "19:00",
+      "description": "Cos, comunitat i territori. No cal experiència en dansa. Més info: espaialcos.com"
     },
     {
       "id": "2026-12-12-18-00-tardeo-sopars-d-empresa-girona",
@@ -3121,6 +3167,35 @@
       "artists": "Ander Race, Canvi"
     },
     {
+      "id": "2026-12-13-10-00-en-carn-propia-laboratori-de-dansa-pals",
+      "title": "«En carn pròpia»: laboratori de dansa",
+      "date": "2026-12-13",
+      "venue": "Pavelló d'esports",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dge6_HXm9Av/",
+      "source_label": "@visitpals",
+      "checked_on": "2026-12-04",
+      "start_time": "10:00",
+      "end_time": "13:00",
+      "description": "Cos, comunitat i territori. No cal experiència en dansa. Més info: espaialcos.com"
+    },
+    {
+      "id": "2026-12-13-17-00-pastorets-infantils-les-tradicions-del-nadal-pals",
+      "title": "Pastorets infantils: «Les tradicions del Nadal»",
+      "date": "2026-12-13",
+      "venue": "Església de Sant Pere",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dge6_HXm9Av/",
+      "source_label": "@visitpals",
+      "checked_on": "2026-12-04",
+      "start_time": "17:00",
+      "description": "Obra de Mercè Nonell. Organitza l'Associació Pastorets de Pals."
+    },
+    {
       "id": "2026-12-13-18-00-concert-de-la-marato-salt",
       "title": "Concert de La Marató",
       "date": "2026-12-13",
@@ -3206,6 +3281,22 @@
       "description": "Entrades a sunsetjazzclub.com"
     },
     {
+      "id": "2026-12-17-17-00-taller-fem-un-follet-de-nadal-pals",
+      "title": "Taller «Fem un follet de Nadal»",
+      "date": "2026-12-17",
+      "venue": "Biblioteca Municipal",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dge6_HXm9Av/",
+      "source_label": "@visitpals",
+      "checked_on": "2026-12-04",
+      "start_time": "17:00",
+      "artists": "DJocs",
+      "price": "Gratuït · places limitades",
+      "description": "Taller infantil. Inscripció a biblioteca@pals.cat."
+    },
+    {
       "id": "2026-12-17-20-00-l-olivia-i-el-terratremol-invisible-cicle-gaudi-blanes",
       "title": "«L'Olívia i el terratrèmol invisible» (Cicle Gaudí)",
       "date": "2026-12-17",
@@ -3259,6 +3350,20 @@
       "checked_on": "2026-12-02",
       "time_label": "Nit",
       "price": "Gratis (copes a 8 €)"
+    },
+    {
+      "id": "2026-12-18-17-00-club-de-lectura-jove-xarxes-i-els-avantatges-de-ser-un-marginat-pals",
+      "title": "Club de lectura jove: «Xarxes» i «Els avantatges de ser un marginat»",
+      "date": "2026-12-18",
+      "venue": "Biblioteca Municipal",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dge6_HXm9Av/",
+      "source_label": "@visitpals",
+      "checked_on": "2026-12-04",
+      "start_time": "17:00",
+      "description": "Conductor: Joan de Boer."
     },
     {
       "id": "2026-12-18-22-00-pianofortissimo-chano-dominguez-girona",
@@ -3482,6 +3587,20 @@
       "checked_on": "2026-12-04"
     },
     {
+      "id": "2026-12-20-17-00-els-pastorets-de-casa-nostra-pals",
+      "title": "Els Pastorets de Casa Nostra",
+      "date": "2026-12-20",
+      "venue": "Església de Sant Pere",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dge6_HXm9Av/",
+      "source_label": "@visitpals",
+      "checked_on": "2026-12-04",
+      "start_time": "17:00",
+      "description": "Obra de Roc Esquius. Organitza l'Associació Pastorets de Pals."
+    },
+    {
       "id": "2026-12-20-18-00-visita-guiada-llums-de-nadal-dalinians-figueres",
       "title": "Visita guiada: llums de Nadal dalinians",
       "date": "2026-12-20",
@@ -3538,6 +3657,20 @@
       "time_label": "Dia"
     },
     {
+      "id": "2026-12-21-19-00-club-de-lectura-como-agua-para-chocolate-pals",
+      "title": "Club de lectura: «Como agua para chocolate»",
+      "date": "2026-12-21",
+      "venue": "Biblioteca Municipal",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dge6_HXm9Av/",
+      "source_label": "@visitpals",
+      "checked_on": "2026-12-04",
+      "start_time": "19:00",
+      "description": "Conductora: Laura Garcia."
+    },
+    {
       "id": "2026-12-23-18-00-visita-guiada-llums-de-nadal-dalinians-figueres",
       "title": "Visita guiada: llums de Nadal dalinians",
       "date": "2026-12-23",
@@ -3551,6 +3684,19 @@
       "start_time": "18:00",
       "price": "3-6 € (gratis menors d'11 anys)",
       "description": "Recorregut d'1 h 30 pels 12 models de llums inspirats en les postals de Nadal de Dalí."
+    },
+    {
+      "id": "2026-12-24-19-30-missa-del-gall-pals",
+      "title": "Missa del Gall",
+      "date": "2026-12-24",
+      "venue": "Església de Sant Pere",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dge6_HXm9Av/",
+      "source_label": "@visitpals",
+      "checked_on": "2026-12-04",
+      "start_time": "19:30"
     },
     {
       "status": "confirmed",
@@ -3654,6 +3800,21 @@
       "source_label": "@elclubgirona",
       "checked_on": "2026-12-04",
       "artists": "Krasi"
+    },
+    {
+      "id": "2026-12-26-17-00-exposicio-poesies-del-paisatge-huma-pals",
+      "title": "Exposició «Poesies del paisatge humà»",
+      "date": "2026-12-26",
+      "venue": "Ca la Pruna",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dge6_HXm9Av/",
+      "source_label": "@visitpals",
+      "checked_on": "2026-12-04",
+      "start_time": "17:00",
+      "end_time": "20:00",
+      "description": "A benefici de l'associació Amb les teves mans."
     },
     {
       "id": "2026-12-26-18-00-pessebre-vivent-de-pals-39a-edicio-pals",
@@ -3762,6 +3923,50 @@
       "price": "Entrades a Codetickets"
     },
     {
+      "id": "2026-12-27-11-14-h-i-17-20-h-exposicio-poesies-del-paisatge-huma-pals",
+      "title": "Exposició «Poesies del paisatge humà»",
+      "date": "2026-12-27",
+      "venue": "Ca la Pruna",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dge6_HXm9Av/",
+      "source_label": "@visitpals",
+      "checked_on": "2026-12-04",
+      "time_label": "11-14 h i 17-20 h",
+      "description": "A benefici de l'associació Amb les teves mans."
+    },
+    {
+      "id": "2026-12-28-11-14-h-i-17-20-h-exposicio-poesies-del-paisatge-huma-pals",
+      "title": "Exposició «Poesies del paisatge humà»",
+      "date": "2026-12-28",
+      "venue": "Ca la Pruna",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dge6_HXm9Av/",
+      "source_label": "@visitpals",
+      "checked_on": "2026-12-04",
+      "time_label": "11-14 h i 17-20 h",
+      "description": "A benefici de l'associació Amb les teves mans. Últim dia."
+    },
+    {
+      "id": "2026-12-29-15-30-nadal-menut-pals",
+      "title": "Nadal Menut",
+      "date": "2026-12-29",
+      "venue": "Pavelló d'esports",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dge6_HXm9Av/",
+      "source_label": "@visitpals",
+      "checked_on": "2026-12-04",
+      "start_time": "15:30",
+      "end_time": "19:30",
+      "price": "5 €",
+      "description": "Tallers, inflables i jocs gegants."
+    },
+    {
       "id": "2026-12-30-18-00-visita-guiada-llums-de-nadal-dalinians-figueres",
       "title": "Visita guiada: llums de Nadal dalinians",
       "date": "2026-12-30",
@@ -3850,6 +4055,20 @@
       "checked_on": "2026-12-04",
       "time_label": "Nit",
       "description": "Campanades pirotècniques, espectacle de drons i festa popular a la plaça Frederic Rahola per rebre el 2027."
+    },
+    {
+      "id": "2026-12-31-mitjanit-24-h-campanades-de-cap-d-any-pals",
+      "title": "Campanades de Cap d'Any",
+      "date": "2026-12-31",
+      "venue": "Església dels Masos",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dge6_HXm9Av/",
+      "source_label": "@visitpals",
+      "checked_on": "2026-12-04",
+      "time_label": "Mitjanit (24 h)",
+      "description": "Hi haurà música i servei de bar."
     },
     {
       "id": "2027-01-01-00-30-cap-d-any-lloret-de-mar",
