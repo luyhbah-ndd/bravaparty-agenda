@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T19:03:39+00:00",
+  "updated_at": "2026-12-04T19:14:19Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -1883,8 +1883,9 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/thebabyraves/",
       "source_label": "@thebabyraves",
-      "checked_on": "2026-12-02",
-      "start_time": "16:00"
+      "checked_on": "2026-12-04",
+      "start_time": "16:00",
+      "end_time": "20:00"
     },
     {
       "id": "2026-12-06-17-00-quina-freak-platja-d-aro",
@@ -4267,6 +4268,39 @@
       "start_time": "18:00",
       "end_time": "20:00",
       "price": "Entrades a Codetickets"
+    },
+    {
+      "id": "2026-12-06-13-00-canela-n-drama-sant-feliu-de-guixols",
+      "title": "Canela N'Drama: bossa, bolero, rumba & roll",
+      "date": "2026-12-06",
+      "venue": "Sala Las Vegas (Terrassa Fènix)",
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/Dgh3DAwovxE/",
+      "source_label": "@sala_lasvegas",
+      "start_time": "13:00",
+      "artists": [
+        "Canela N'Drama"
+      ],
+      "description": "Concert de migdia. Entrades a Taquilla Inversa.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2027-02-26-nit-ferrish-fest-salt",
+      "title": "Ferrish Fest",
+      "date": "2027-02-26",
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/p/Dgf8axnRIt4/",
+      "source_label": "@salalamirona",
+      "artists": [
+        "Niña Coyote eta Chico Tornado"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit"
     }
   ]
 }
