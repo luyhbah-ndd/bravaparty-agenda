@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T19:15:24Z",
+  "updated_at": "2026-12-04T19:29:00Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -4411,6 +4411,87 @@
       "source_label": "@ajcassa",
       "time_label": "Tot el dia",
       "description": "12 i 13 de desembre. Programa a cassa.cat/nadal.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2026-12-05-23-00-lolita-s-nights-lloret-de-mar",
+      "title": "Lolita's Nights",
+      "date": "2026-12-05",
+      "venue": "La Carpa",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/p/DgiOLvSIUTn/",
+      "source_label": "@lolitascostabrava",
+      "start_time": "23:00",
+      "end_time": "03:00",
+      "artists": [
+        "DJ 2000 Marks"
+      ],
+      "price": "+25 · entrades a l'enllaç de la bio",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2027-01-01-00-30-new-year-s-eve-lolita-s-lloret-de-mar",
+      "title": "New Year's Eve Lolita's",
+      "date": "2027-01-01",
+      "venue": "Lolita's",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/p/Dgf2-7GI5r-/",
+      "source_label": "@lolitascostabrava",
+      "start_time": "00:30",
+      "artists": [
+        "DJ 2000 Marks",
+        "DJ PitupB"
+      ],
+      "description": "Nit del 31/12. Boiler Room Experience + VIP Room; després es continua a Sassy.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2026-12-08-12-00-konunpar-cabanelles",
+      "title": "Könunpar en directe",
+      "date": "2026-12-08",
+      "venue": "La Sala Bar (terrassa)",
+      "municipality": "Cabanelles",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/Dgf3IuNBV4f/",
+      "source_label": "@lasaladecabanelles",
+      "start_time": "12:00",
+      "artists": [
+        "Könunpar"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2026-12-08-dia-mercadet-d-hivern-cabanelles",
+      "title": "Mercadet d'hivern",
+      "date": "2026-12-08",
+      "venue": "LaSala de Cabanelles",
+      "municipality": "Cabanelles",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/Dgf28o0BBWo/",
+      "source_label": "@lasaladecabanelles",
+      "time_label": "Dia",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2027-02-26-20-30-lluis-coloma-his-musical-troupe-xl-torroella-de-montgri",
+      "title": "Lluís Coloma & His Musical Troupe XL (Black Music Festival)",
+      "date": "2027-02-26",
+      "venue": "Auditori Espai Ter",
+      "municipality": "Torroella de Montgrí",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/DghqrKOiM_P/",
+      "source_label": "@blackmusicfest",
+      "start_time": "20:30",
+      "artists": [
+        "Lluís Coloma & His Musical Troupe XL"
+      ],
       "status": "confirmed",
       "checked_on": "2026-12-04"
     }
