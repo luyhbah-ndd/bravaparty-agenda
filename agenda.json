@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T00:25:32Z",
+  "updated_at": "2026-12-04T02:06:00Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -1815,6 +1815,21 @@
       "source_label": "@ultramarclub",
       "checked_on": "2026-12-02",
       "start_time": "12:30"
+    },
+    {
+      "id": "2026-12-06-12-30-tardeo-musical-river-girona",
+      "title": "Tardeo Musical al River",
+      "date": "2026-12-06",
+      "start_time": "12:30",
+      "venue": "River Vermuteria Bistrot & Cafè",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/rivergirona_/",
+      "source_label": "@rivergirona_ (story)",
+      "checked_on": "2026-12-04",
+      "artists": "Lydia Torrejón i Santi Fontclara",
+      "description": "C/ de la Barca, 2. Vermut amb música en directe."
     },
     {
       "id": "2026-12-06-16-00-the-babyraves-festa-familiar-sils",
