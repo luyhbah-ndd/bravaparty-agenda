@@ -742,6 +742,34 @@
       "checked_on": "2026-12-03"
     },
     {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2026-12-04-nit-ustedes-eligen-sixnine69-girona",
+      "title": "Ustedes Eligen (sorteig)",
+      "date": "2026-12-04",
+      "venue": "Discoteca SIXNINE69",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/sixnine69_club_girona/",
+      "source_label": "@sixnine69_club_girona (story)",
+      "time_label": "Nit",
+      "description": "Divendres amb sorteig: el públic vota el premi (patinet o tele de 65\")."
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2026-12-04-tot-el-dia-fins-al-6-12-open-studios-les-muses-l-escala",
+      "title": "Open Studios · Les Muses",
+      "date": "2026-12-04",
+      "venue": "Les Muses (diversos tallers)",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/lesmuses_lescala/",
+      "source_label": "@lesmuses_lescala (story)",
+      "time_label": "Tot el dia",
+      "description": "4, 5 i 6 de desembre: tallers d'artistes oberts dins del festival Les Muses."
+    },
+    {
       "id": "2026-12-05-nit-babylon-group-girona",
       "title": "Babylon Group",
       "date": "2026-12-05",
@@ -1303,6 +1331,22 @@
       "checked_on": "2026-12-02"
     },
     {
+      "id": "2026-12-05-19-00-tapeo-rumbero-entredoscuerdas-girona",
+      "title": "Tapeo Rumbero amb Entredoscuerdas",
+      "date": "2026-12-05",
+      "venue": "Cerveseria del Barri Vell",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/cerveseria.barrivell/",
+      "source_label": "@cerveseria.barrivell",
+      "checked_on": "2026-12-04",
+      "start_time": "19:00",
+      "artists": [
+        "Entredoscuerdas"
+      ]
+    },
+    {
       "id": "2026-12-05-20-00-jordi-lara-recital-la-bisbal-d-emporda",
       "title": "Jordi Lara: recital",
       "date": "2026-12-05",
@@ -1566,22 +1610,6 @@
       "time_label": "Nit"
     },
     {
-      "id": "2026-12-05-19-00-tapeo-rumbero-entredoscuerdas-girona",
-      "title": "Tapeo Rumbero amb Entredoscuerdas",
-      "date": "2026-12-05",
-      "venue": "Cerveseria del Barri Vell",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/cerveseria.barrivell/",
-      "source_label": "@cerveseria.barrivell",
-      "checked_on": "2026-12-04",
-      "start_time": "19:00",
-      "artists": [
-        "Entredoscuerdas"
-      ]
-    },
-    {
       "id": "2026-12-05-nit-toni-torrico-cadaques",
       "title": "Toni Torrico",
       "date": "2026-12-05",
@@ -1690,6 +1718,20 @@
       "source_url": "https://www.instagram.com/stories/sikim_empuriabrava/",
       "source_label": "@sikim_empuriabrava",
       "checked_on": "2026-12-03"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2026-12-05-tot-el-dia-mercat-solidari-de-nadal-peratallada",
+      "title": "Mercat Solidari de Nadal de Peratallada",
+      "date": "2026-12-05",
+      "venue": "L'arbreda",
+      "municipality": "Peratallada (Forallac)",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/DgcWdKyxiyH/",
+      "source_label": "@mercat_nadal_peratallada",
+      "time_label": "Tot el dia",
+      "description": "Mercat solidari amb taller infantil nadalenc tot el dia (COCU Associació Cultural)."
     },
     {
       "id": "2026-12-06-01-00-statuz-platja-d-aro",
@@ -2328,6 +2370,22 @@
       "checked_on": "2026-12-04"
     },
     {
+      "id": "2026-12-07-nit-apivs-pau-saborit-el-club-girona",
+      "title": "Apivs · Pau Saborit",
+      "date": "2026-12-07",
+      "time_label": "Nit",
+      "venue": "El Club (sala de dalt de Platea)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "price": "Gratis per llista abans de la 1:30",
+      "description": "Programació de desembre de la sala de dalt de Platea (techno i electrònica).",
+      "source_url": "https://www.instagram.com/p/DgiU5PiqcpQ/",
+      "source_label": "@elclubgirona",
+      "checked_on": "2026-12-04",
+      "artists": "Apivs, Pau Saborit"
+    },
+    {
       "id": "2026-12-08-11-00-expo-100-municipis-castell-de-calonge",
       "title": "Exposició fotogràfica: els 100 municipis més petits de Catalunya",
       "date": "2026-12-08",
@@ -2675,6 +2733,39 @@
       "description": "Tallers, espectacles familiars, música en directe i Pare Noel. Vermut amb Llucià Ferrer (cal inscripció: vermut@grupflaix.cat)."
     },
     {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2026-12-11-nit-yailin-la-mas-viral-millennium-sils",
+      "title": "Yailin «La Más Viral» a Millennium",
+      "date": "2026-12-11",
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/ultraclubmillennium/",
+      "source_label": "@ultraclubmillennium (story)",
+      "time_label": "Nit",
+      "artists": [
+        "Yailin La Más Viral"
+      ],
+      "description": "Divendres. Entrades a ultraclubmillennium.com"
+    },
+    {
+      "id": "2026-12-11-nit-platea-goes-hard-el-club-girona",
+      "title": "Platea Goes Hard",
+      "date": "2026-12-11",
+      "time_label": "Nit",
+      "venue": "El Club (sala de dalt de Platea)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "price": "Gratis per llista abans de la 1:30",
+      "description": "Programació de desembre de la sala de dalt de Platea (techno i electrònica).",
+      "source_url": "https://www.instagram.com/p/DgiU5PiqcpQ/",
+      "source_label": "@elclubgirona",
+      "checked_on": "2026-12-04",
+      "artists": "Loxive, Lobitotek"
+    },
+    {
       "id": "2026-12-12-00-30-la-mona-fluor-salt",
       "title": "La Mona Fluor!",
       "date": "2026-12-12",
@@ -2842,6 +2933,25 @@
       "checked_on": "2026-12-02"
     },
     {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2026-12-12-21-30-javijavier-jeune-senior-weekend-atzavara-sant-feliu-de-guixols",
+      "title": "JaviJavier & Jeune Senior Weekend",
+      "date": "2026-12-12",
+      "venue": "Atzavara Club (TZVR)",
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/tzvrclub/",
+      "source_label": "@tzvrclub (story)",
+      "start_time": "21:30",
+      "artists": [
+        "JaviJavier",
+        "Jeune Senior Weekend"
+      ],
+      "price": "Donatiu 10 €",
+      "description": "Portes 21:00, inici 21:30."
+    },
+    {
       "id": "2026-12-12-22-00-magma-wuolja-sala-mariscal-l-estartit",
       "title": "Magma + Wuolja en directe",
       "date": "2026-12-12",
@@ -2966,6 +3076,22 @@
       "checked_on": "2026-12-03",
       "time_label": "Dia",
       "description": "Tallers, espectacles familiars, música en directe i Pare Noel. Vermut amb Llucià Ferrer (cal inscripció: vermut@grupflaix.cat)."
+    },
+    {
+      "id": "2026-12-12-nit-ander-race-canvi-el-club-girona",
+      "title": "Ander Race · Canvi",
+      "date": "2026-12-12",
+      "time_label": "Nit",
+      "venue": "El Club (sala de dalt de Platea)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "price": "Gratis per llista abans de la 1:30",
+      "description": "Programació de desembre de la sala de dalt de Platea (techno i electrònica).",
+      "source_url": "https://www.instagram.com/p/DgiU5PiqcpQ/",
+      "source_label": "@elclubgirona",
+      "checked_on": "2026-12-04",
+      "artists": "Ander Race, Canvi"
     },
     {
       "id": "2026-12-13-18-00-concert-de-la-marato-salt",
@@ -3161,6 +3287,22 @@
       "time_label": "Dia"
     },
     {
+      "id": "2026-12-18-nit-ricard-garroset-licco-de-leonardo-el-club-girona",
+      "title": "Ricard Garroset · Licco · De Leonardo",
+      "date": "2026-12-18",
+      "time_label": "Nit",
+      "venue": "El Club (sala de dalt de Platea)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "price": "Gratis per llista abans de la 1:30",
+      "description": "Programació de desembre de la sala de dalt de Platea (techno i electrònica).",
+      "source_url": "https://www.instagram.com/p/DgiU5PiqcpQ/",
+      "source_label": "@elclubgirona",
+      "checked_on": "2026-12-04",
+      "artists": "Ricard Garroset, Licco, De Leonardo"
+    },
+    {
       "id": "2026-12-19-17-00-quina-quina-quina-collaborativa-de-nadal-gualta",
       "title": "Quina Quina: quina col·laborativa de Nadal",
       "date": "2026-12-19",
@@ -3298,6 +3440,21 @@
       "time_label": "Dia"
     },
     {
+      "id": "2026-12-19-nit-pump-n-trip-el-club-girona",
+      "title": "Pump N' Trip",
+      "date": "2026-12-19",
+      "time_label": "Nit",
+      "venue": "El Club (sala de dalt de Platea)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "price": "Gratis per llista abans de la 1:30",
+      "description": "Programació de desembre de la sala de dalt de Platea (techno i electrònica).",
+      "source_url": "https://www.instagram.com/p/DgiU5PiqcpQ/",
+      "source_label": "@elclubgirona",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-20-18-00-visita-guiada-llums-de-nadal-dalinians-figueres",
       "title": "Visita guiada: llums de Nadal dalinians",
       "date": "2026-12-20",
@@ -3398,6 +3555,22 @@
       "time_label": "Nit"
     },
     {
+      "id": "2026-12-24-nit-972-kinki-will-yu-lee-roto-el-club-girona",
+      "title": "972 · Kinki · Will · Yu Lee · Roto",
+      "date": "2026-12-24",
+      "time_label": "Nit",
+      "venue": "El Club (sala de dalt de Platea)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "price": "Gratis per llista abans de la 1:30",
+      "description": "Programació de desembre de la sala de dalt de Platea (techno i electrònica).",
+      "source_url": "https://www.instagram.com/p/DgiU5PiqcpQ/",
+      "source_label": "@elclubgirona",
+      "checked_on": "2026-12-04",
+      "artists": "Kinki, Will, Yu Lee, Roto"
+    },
+    {
       "id": "2026-12-25-01-30-lapaca-nadal-rowsi-didixx-sala-del-cel-girona",
       "title": "LaPaca Nadal: Rowsi & Didixx + Friends",
       "date": "2026-12-25",
@@ -3438,6 +3611,22 @@
       "source_label": "@cerveseria.barrivell",
       "status": "confirmed",
       "checked_on": "2026-12-02"
+    },
+    {
+      "id": "2026-12-25-nit-krasi-friends-el-club-girona",
+      "title": "Krasi & Friends",
+      "date": "2026-12-25",
+      "time_label": "Nit",
+      "venue": "El Club (sala de dalt de Platea)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "price": "Gratis per llista abans de la 1:30",
+      "description": "Programació de desembre de la sala de dalt de Platea (techno i electrònica).",
+      "source_url": "https://www.instagram.com/p/DgiU5PiqcpQ/",
+      "source_label": "@elclubgirona",
+      "checked_on": "2026-12-04",
+      "artists": "Krasi"
     },
     {
       "id": "2026-12-26-18-00-pessebre-vivent-de-pals-39a-edicio-pals",
@@ -3484,6 +3673,22 @@
       "checked_on": "2026-12-03",
       "start_time": "22:00",
       "description": "Entrades a sunsetjazzclub.com"
+    },
+    {
+      "id": "2026-12-26-nit-haus-of-beat-el-club-girona",
+      "title": "Haus of Beat",
+      "date": "2026-12-26",
+      "time_label": "Nit",
+      "venue": "El Club (sala de dalt de Platea)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "price": "Gratis per llista abans de la 1:30",
+      "description": "Programació de desembre de la sala de dalt de Platea (techno i electrònica).",
+      "source_url": "https://www.instagram.com/p/DgiU5PiqcpQ/",
+      "source_label": "@elclubgirona",
+      "checked_on": "2026-12-04",
+      "artists": "Eli Kapowski, Rubenhit, Yotumeneo"
     },
     {
       "id": "2026-12-27-18-00-3a-quina-musical-de-les-barrakudes-begur",
@@ -3606,6 +3811,20 @@
       "checked_on": "2026-12-03"
     },
     {
+      "id": "2026-12-31-nit-cap-d-any-popular-roses",
+      "title": "Cap d'Any popular a Roses: campanades, focs i drons",
+      "date": "2026-12-31",
+      "venue": "Plaça Frederic Rahola",
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dgdb_v7g1Kx/",
+      "source_label": "@livingroses_empresaris",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit",
+      "description": "Campanades pirotècniques, espectacle de drons i festa popular a la plaça Frederic Rahola per rebre el 2027."
+    },
+    {
       "id": "2027-01-01-00-30-cap-d-any-lloret-de-mar",
       "title": "Cap d'Any",
       "date": "2027-01-01",
@@ -3618,6 +3837,25 @@
       "checked_on": "2026-12-03",
       "start_time": "00:30",
       "price": "Entrada + consumició a porta · dress code elegant"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2027-01-01-00-45-cap-d-any-2027-la-mirona-salt",
+      "title": "Cap d'Any 2027 a La Mirona",
+      "date": "2027-01-01",
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/mironaclubs/",
+      "source_label": "@mironaclubs (story)",
+      "start_time": "00:45",
+      "artists": [
+        "DJ Astra",
+        "DJ Office"
+      ],
+      "price": "21–28 € amb consumició (segons tram d'anticipada)",
+      "description": "Nit del 31/12. Obertura de portes 00:45. +18. Entrades a lamirona.cat"
     },
     {
       "id": "2027-01-01-01-00-cap-d-any-origen-technostars-girona",
@@ -3725,6 +3963,21 @@
       "price": "Entrades a passarel-la.com"
     },
     {
+      "id": "2027-01-01-nit-new-year-s-eve-a-el-club-el-club-girona",
+      "title": "New Year's Eve a El Club",
+      "date": "2027-01-01",
+      "time_label": "Després de les campanades",
+      "venue": "El Club (sala de dalt de Platea)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "price": "Gratis per llista abans de la 1:30",
+      "description": "Programació de desembre de la sala de dalt de Platea (techno i electrònica). Line-up per anunciar.",
+      "source_url": "https://www.instagram.com/p/DgiU5PiqcpQ/",
+      "source_label": "@elclubgirona",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2027-01-02-18-00-cayena-l-estartit",
       "title": "Cayena",
       "date": "2027-01-02",
@@ -3768,117 +4021,6 @@
       "start_time": "18:00",
       "end_time": "20:00",
       "price": "Entrades a Codetickets"
-    },
-    {
-      "status": "confirmed",
-      "checked_on": "2026-12-04",
-      "id": "2026-12-11-nit-yailin-la-mas-viral-millennium-sils",
-      "title": "Yailin «La Más Viral» a Millennium",
-      "date": "2026-12-11",
-      "venue": "Ultraclub Millennium",
-      "municipality": "Sils",
-      "comarca": "Selva",
-      "source_url": "https://www.instagram.com/ultraclubmillennium/",
-      "source_label": "@ultraclubmillennium (story)",
-      "time_label": "Nit",
-      "artists": [
-        "Yailin La Más Viral"
-      ],
-      "description": "Divendres. Entrades a ultraclubmillennium.com"
-    },
-    {
-      "status": "confirmed",
-      "checked_on": "2026-12-04",
-      "id": "2026-12-12-21-30-javijavier-jeune-senior-weekend-atzavara-sant-feliu-de-guixols",
-      "title": "JaviJavier & Jeune Senior Weekend",
-      "date": "2026-12-12",
-      "venue": "Atzavara Club (TZVR)",
-      "municipality": "Sant Feliu de Guíxols",
-      "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/tzvrclub/",
-      "source_label": "@tzvrclub (story)",
-      "start_time": "21:30",
-      "artists": [
-        "JaviJavier",
-        "Jeune Senior Weekend"
-      ],
-      "price": "Donatiu 10 €",
-      "description": "Portes 21:00, inici 21:30."
-    },
-    {
-      "status": "confirmed",
-      "checked_on": "2026-12-04",
-      "id": "2027-01-01-00-45-cap-d-any-2027-la-mirona-salt",
-      "title": "Cap d'Any 2027 a La Mirona",
-      "date": "2027-01-01",
-      "venue": "La Mirona",
-      "municipality": "Salt",
-      "comarca": "Gironès",
-      "source_url": "https://www.instagram.com/mironaclubs/",
-      "source_label": "@mironaclubs (story)",
-      "start_time": "00:45",
-      "artists": [
-        "DJ Astra",
-        "DJ Office"
-      ],
-      "price": "21–28 € amb consumició (segons tram d'anticipada)",
-      "description": "Nit del 31/12. Obertura de portes 00:45. +18. Entrades a lamirona.cat"
-    },
-    {
-      "id": "2026-12-31-nit-cap-d-any-popular-roses",
-      "title": "Cap d'Any popular a Roses: campanades, focs i drons",
-      "date": "2026-12-31",
-      "venue": "Plaça Frederic Rahola",
-      "municipality": "Roses",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/Dgdb_v7g1Kx/",
-      "source_label": "@livingroses_empresaris",
-      "checked_on": "2026-12-04",
-      "time_label": "Nit",
-      "description": "Campanades pirotècniques, espectacle de drons i festa popular a la plaça Frederic Rahola per rebre el 2027."
-    },
-    {
-      "status": "confirmed",
-      "checked_on": "2026-12-04",
-      "id": "2026-12-04-nit-ustedes-eligen-sixnine69-girona",
-      "title": "Ustedes Eligen (sorteig)",
-      "date": "2026-12-04",
-      "venue": "Discoteca SIXNINE69",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "source_url": "https://www.instagram.com/sixnine69_club_girona/",
-      "source_label": "@sixnine69_club_girona (story)",
-      "time_label": "Nit",
-      "description": "Divendres amb sorteig: el públic vota el premi (patinet o tele de 65\")."
-    },
-    {
-      "status": "confirmed",
-      "checked_on": "2026-12-04",
-      "id": "2026-12-04-tot-el-dia-fins-al-6-12-open-studios-les-muses-l-escala",
-      "title": "Open Studios · Les Muses",
-      "date": "2026-12-04",
-      "venue": "Les Muses (diversos tallers)",
-      "municipality": "L'Escala",
-      "comarca": "Alt Empordà",
-      "source_url": "https://www.instagram.com/lesmuses_lescala/",
-      "source_label": "@lesmuses_lescala (story)",
-      "time_label": "Tot el dia",
-      "description": "4, 5 i 6 de desembre: tallers d'artistes oberts dins del festival Les Muses."
-    },
-    {
-      "status": "confirmed",
-      "checked_on": "2026-12-04",
-      "id": "2026-12-05-tot-el-dia-mercat-solidari-de-nadal-peratallada",
-      "title": "Mercat Solidari de Nadal de Peratallada",
-      "date": "2026-12-05",
-      "venue": "L'arbreda",
-      "municipality": "Peratallada (Forallac)",
-      "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/p/DgcWdKyxiyH/",
-      "source_label": "@mercat_nadal_peratallada",
-      "time_label": "Tot el dia",
-      "description": "Mercat solidari amb taller infantil nadalenc tot el dia (COCU Associació Cultural)."
     }
   ]
 }
