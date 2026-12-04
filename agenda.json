@@ -3727,6 +3727,20 @@
       "description": "Conductor: Joan de Boer."
     },
     {
+      "id": "2026-12-18-17-00-festa-del-tio-gegant-roses",
+      "title": "Festa del Tió Gegant",
+      "date": "2026-12-18",
+      "start_time": "17:00",
+      "venue": "Roses",
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "description": "Dins el programa de Nadal a Roses.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-roses/272048",
+      "source_label": "Surt de Casa · Nadal a Roses",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-18-22-00-pianofortissimo-chano-dominguez-girona",
       "title": "Pianofortissimo: Chano Domínguez",
       "date": "2026-12-18",
@@ -4314,6 +4328,20 @@
       "price": "Entrades a Codetickets"
     },
     {
+      "id": "2026-12-26-18-00-el-primer-nadal-dels-pastors-figueres",
+      "title": "«El primer Nadal dels pastors» (Pastorets)",
+      "date": "2026-12-26",
+      "start_time": "18:00",
+      "venue": "Teatre Municipal El Jardí",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "description": "També el 27/12 i el 3/1 a la mateixa hora.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-figueres/272035",
+      "source_label": "Surt de Casa · Nadal a Figueres",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-26-18-30-como-ayer-tardeo-sant-esteve-platea-girona",
       "title": "Como Ayer: Tardeo Popular de Sant Esteve",
       "date": "2026-12-26",
@@ -4430,6 +4458,19 @@
       "source_label": "Auditori de Girona",
       "checked_on": "2026-12-04",
       "start_time": "18:00"
+    },
+    {
+      "id": "2026-12-27-18-00-el-primer-nadal-dels-pastors-figueres",
+      "title": "«El primer Nadal dels pastors» (Pastorets)",
+      "date": "2026-12-27",
+      "start_time": "18:00",
+      "venue": "Teatre Municipal El Jardí",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-figueres/272035",
+      "source_label": "Surt de Casa · Nadal a Figueres",
+      "checked_on": "2026-12-04"
     },
     {
       "id": "2026-12-27-11-14-h-i-17-20-h-exposicio-poesies-del-paisatge-huma-pals",
