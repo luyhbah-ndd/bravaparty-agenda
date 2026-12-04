@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T19:42:02Z",
+  "updated_at": "2026-12-04T19:42:41Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -752,7 +752,7 @@
       "status": "confirmed",
       "checked_on": "2026-12-04",
       "id": "2026-12-04-nit-ustedes-eligen-sixnine69-girona",
-      "title": "Ustedes Eligen (sorteig)",
+      "title": "Rifa de Nadal: sorteig d'un patinet",
       "date": "2026-12-04",
       "venue": "Discoteca SIXNINE69",
       "municipality": "Girona",
@@ -760,7 +760,10 @@
       "source_url": "https://www.instagram.com/sixnine69_club_girona/",
       "source_label": "@sixnine69_club_girona (story)",
       "time_label": "Nit",
-      "description": "Divendres amb sorteig: el públic vota el premi (patinet o tele de 65\")."
+      "description": "Amb l'entrada et donen número per a la rifa d'un patinet elèctric. C/ Miquel Blay 3.",
+      "artists": [
+        "DJ Chuloso"
+      ]
     },
     {
       "status": "confirmed",
@@ -3160,8 +3163,9 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/sixnine69_club_girona/",
       "source_label": "@sixnine69_club_girona",
-      "checked_on": "2026-12-02",
-      "time_label": "Nit"
+      "checked_on": "2026-12-04",
+      "time_label": "Nit",
+      "price": "Anticipada 10 € (Bar La Hora, Bar Alcalá, El Petit Bar)"
     },
     {
       "id": "2026-12-12-dia-fira-de-nadal-santa-cristina-d-aro",
