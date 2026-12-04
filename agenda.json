@@ -3713,6 +3713,23 @@
       "price": "Gratis (copes a 8 €)"
     },
     {
+      "id": "2026-12-17-nit-eze-lux-universitari-girona",
+      "title": "EZE a Lux Universitari",
+      "date": "2026-12-17",
+      "venue": "Lux Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/p/DgiZbYcRmXV/",
+      "source_label": "@luxuniversitari",
+      "artists": [
+        "EZE"
+      ],
+      "description": "Dijous universitari. C/ Figuerola 50. Reserves VIP: 670 05 54 80.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit"
+    },
+    {
       "id": "2026-12-18-17-00-club-de-lectura-jove-xarxes-i-els-avantatges-de-ser-un-marginat-pals",
       "title": "Club de lectura jove: «Xarxes» i «Els avantatges de ser un marginat»",
       "date": "2026-12-18",
@@ -4114,6 +4131,23 @@
       "source_label": "Auditori de Girona",
       "checked_on": "2026-12-04",
       "start_time": "18:00"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2026-12-20-19-00-jazza-rai-castells-quintet-cassa-de-la-selva",
+      "title": "Jazzà: Rai Castells Quintet",
+      "date": "2026-12-20",
+      "start_time": "19:00",
+      "venue": "Les Golfes de Can Trinxeria",
+      "municipality": "Cassà de la Selva",
+      "comarca": "Gironès",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/jazza-rai-castells-quintet/271674",
+      "source_label": "surtdecasa.cat",
+      "artists": [
+        "Rai Castells Quintet"
+      ],
+      "description": "Cicle Jazzà de Cassà: jazz de proximitat a les golfes, diumenge al vespre."
     },
     {
       "id": "2026-12-20-22-00-pianofortissimo-juan-esteban-cuacci-girona",
@@ -4954,23 +4988,6 @@
       "artists": [
         "Niña Coyote eta Chico Tornado"
       ],
-      "status": "confirmed",
-      "checked_on": "2026-12-04",
-      "time_label": "Nit"
-    },
-    {
-      "id": "2026-12-17-nit-eze-lux-universitari-girona",
-      "title": "EZE a Lux Universitari",
-      "date": "2026-12-17",
-      "venue": "Lux Girona",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "source_url": "https://www.instagram.com/p/DgiZbYcRmXV/",
-      "source_label": "@luxuniversitari",
-      "artists": [
-        "EZE"
-      ],
-      "description": "Dijous universitari. C/ Figuerola 50. Reserves VIP: 670 05 54 80.",
       "status": "confirmed",
       "checked_on": "2026-12-04",
       "time_label": "Nit"
