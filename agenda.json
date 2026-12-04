@@ -1684,6 +1684,22 @@
       "source_url": "https://www.instagram.com/p/DgdS9wyhavE/"
     },
     {
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "source_url": "https://xceed.me/es/girona/events",
+      "source_label": "Xceed",
+      "id": "2026-12-05-23-59-pijamada-by-juicy-millennium-sils",
+      "title": "Pijamada by Juicy",
+      "date": "2026-12-05",
+      "start_time": "23:59",
+      "artists": [
+        "AARPA"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-05-nit-thirsty-winter-platja-d-aro",
       "title": "Thirsty Winter Edition",
       "date": "2026-12-05",
@@ -2559,6 +2575,19 @@
       "checked_on": "2026-12-04"
     },
     {
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "source_url": "https://xceed.me/es/girona/events",
+      "source_label": "Xceed",
+      "id": "2026-12-07-22-00-20e-aniversari-madhouse-millennium-sils",
+      "title": "20è aniversari Madhouse",
+      "date": "2026-12-07",
+      "start_time": "22:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "status": "confirmed",
       "checked_on": "2026-12-02",
       "id": "2026-12-07-22-30-mala-mente-sala-mariscal-l-estartit",
@@ -3037,6 +3066,20 @@
       "start_time": "20:00"
     },
     {
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
+      "source_label": "Llibret Nadal Roses 2026-27",
+      "id": "2026-12-11-20-00-concert-benefic-de-nadal-roses",
+      "title": "Concert benèfic de Nadal",
+      "date": "2026-12-11",
+      "venue": "Teatre Municipal",
+      "start_time": "20:00",
+      "price": "25 €",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-11-22-00-concert-25-anys-de-la-mirona-salt",
       "title": "Concert 25 anys de La Mirona",
       "date": "2026-12-11",
@@ -3067,6 +3110,25 @@
       "source_label": "Wegow",
       "status": "confirmed",
       "checked_on": "2026-12-02"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2026-12-11-nit-yailin-la-mas-viral-millennium-sils",
+      "title": "Yailin «La Más Viral» a Millennium",
+      "date": "2026-12-11",
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/ultraclubmillennium/",
+      "source_label": "@ultraclubmillennium (story)",
+      "time_label": "Nit",
+      "artists": [
+        "Yailin La Más Viral",
+        "AARPA"
+      ],
+      "description": "Divendres. Entrades a ultraclubmillennium.com",
+      "start_time": "23:00"
     },
     {
       "id": "2026-12-11-nit-krasi-girona",
@@ -3108,25 +3170,6 @@
       "checked_on": "2026-12-03",
       "time_label": "Dia",
       "description": "Tallers, espectacles familiars, música en directe i Pare Noel. Vermut amb Llucià Ferrer (cal inscripció: vermut@grupflaix.cat)."
-    },
-    {
-      "status": "confirmed",
-      "checked_on": "2026-12-04",
-      "id": "2026-12-11-nit-yailin-la-mas-viral-millennium-sils",
-      "title": "Yailin «La Más Viral» a Millennium",
-      "date": "2026-12-11",
-      "venue": "Ultraclub Millennium",
-      "municipality": "Sils",
-      "comarca": "Selva",
-      "source_url": "https://www.instagram.com/ultraclubmillennium/",
-      "source_label": "@ultraclubmillennium (story)",
-      "time_label": "Nit",
-      "artists": [
-        "Yailin La Más Viral",
-        "AARPA"
-      ],
-      "description": "Divendres. Entrades a ultraclubmillennium.com",
-      "start_time": "23:00"
     },
     {
       "id": "2026-12-11-nit-platea-goes-hard-el-club-girona",
@@ -3268,6 +3311,25 @@
       "description": "Recorregut d'1 h 30 pels 12 models de llums inspirats en les postals de Nadal de Dalí."
     },
     {
+      "id": "2026-12-12-nit-40-anys-millennium-sils",
+      "title": "Tardeo 40 anys de La Pèrgola (80s, 90s, 00s)",
+      "date": "2026-12-12",
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/lanovapergola/",
+      "source_label": "@lanovapergola",
+      "checked_on": "2026-12-02",
+      "time_label": "Tarda / nit",
+      "description": "Entrades a ultraclubmillennium.com",
+      "start_time": "18:00",
+      "artists": [
+        "La Cassette DJs",
+        "Dream Team"
+      ]
+    },
+    {
       "id": "2026-12-12-19-00-nacion-funk-allstars-koko-jean-davis-girona",
       "title": "Nación Funk Allstars ft. Koko-Jean Davis: Soulful Christmas",
       "date": "2026-12-12",
@@ -3295,6 +3357,20 @@
       "source_url": "https://www.instagram.com/p/DgdZPfcgOZU/",
       "source_label": "@lapedrabarrivellgirona",
       "checked_on": "2026-12-03"
+    },
+    {
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
+      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
+      "id": "2026-12-12-19-00-gala-d-opera-de-nadal-palafrugell",
+      "title": "Christmas Night Opera Gala",
+      "date": "2026-12-12",
+      "venue": "TeMePé",
+      "start_time": "19:00",
+      "price": "15 € (socis i menors de 12 anys gratis)",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     },
     {
       "id": "2026-12-12-20-00-l-orquestra-impossible-teatre-de-blanes",
@@ -3430,25 +3506,6 @@
       "source_label": "@capdecreusclub",
       "checked_on": "2026-12-02",
       "time_label": "Nit"
-    },
-    {
-      "id": "2026-12-12-nit-40-anys-millennium-sils",
-      "title": "Tardeo 40 anys de La Pèrgola (80s, 90s, 00s)",
-      "date": "2026-12-12",
-      "venue": "Ultraclub Millennium",
-      "municipality": "Sils",
-      "comarca": "Selva",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/lanovapergola/",
-      "source_label": "@lanovapergola",
-      "checked_on": "2026-12-02",
-      "time_label": "Tarda / nit",
-      "description": "Entrades a ultraclubmillennium.com",
-      "start_time": "18:00",
-      "artists": [
-        "La Cassette DJs",
-        "Dream Team"
-      ]
     },
     {
       "id": "2026-12-12-nit-musica-pal-barrio-sixnine69-girona",
@@ -3608,6 +3665,20 @@
       "description": "Projecció en VOSE dins el festival de piano solo Pianofortissimo (14–20/12). Entrades a sunsetjazzclub.com"
     },
     {
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-figueres/272035",
+      "source_label": "surtdecasa.cat · Nadal a Figueres",
+      "id": "2026-12-14-tot-el-dia-fins-al-6-1-gran-pista-de-gel-natural-figueres",
+      "title": "Gran pista de gel natural",
+      "date": "2026-12-14",
+      "venue": "Plaça Josep Pla (davant del Teatre El Jardí)",
+      "time_label": "Tot el dia",
+      "description": "Del 14 de desembre al 6 de gener. Novetat del Nadal a Figueres.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-15-23-00-open-mic-can-shelabi-cadaques",
       "title": "Open mic",
       "date": "2026-12-15",
@@ -3738,6 +3809,19 @@
       "time_label": "Nit"
     },
     {
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
+      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
+      "id": "2026-12-18-10-00-fira-d-artesania-de-nadal-palafrugell",
+      "title": "Fira d'artesania de Nadal (fins al 20/12)",
+      "date": "2026-12-18",
+      "venue": "Plaça Priorat de Santa Anna",
+      "start_time": "10:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-18-17-00-club-de-lectura-jove-xarxes-i-els-avantatges-de-ser-un-marginat-pals",
       "title": "Club de lectura jove: «Xarxes» i «Els avantatges de ser un marginat»",
       "date": "2026-12-18",
@@ -3763,6 +3847,37 @@
       "description": "Dins el programa de Nadal a Roses.",
       "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-roses/272048",
       "source_label": "Surt de Casa · Nadal a Roses",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
+      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
+      "id": "2026-12-18-20-00-miquel-abras-palafrugell",
+      "title": "Miquel Abras en concert",
+      "date": "2026-12-18",
+      "venue": "TeMePé",
+      "start_time": "20:00",
+      "price": "15 €",
+      "artists": [
+        "Miquel Abras"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
+      "source_label": "Llibret Nadal Roses 2026-27",
+      "id": "2026-12-18-21-30-concert-de-nadal-roses",
+      "title": "Concert de Nadal",
+      "date": "2026-12-18",
+      "venue": "Església de Santa Maria",
+      "start_time": "21:30",
+      "price": "Gratuït",
+      "status": "confirmed",
       "checked_on": "2026-12-04"
     },
     {
@@ -3895,6 +4010,34 @@
       "price": "Reserva de taula"
     },
     {
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
+      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
+      "id": "2026-12-19-18-00-iii-cursa-sant-silvestre-palafrugell",
+      "title": "III Cursa Sant Silvestre (5 km, solidària Creu Roja)",
+      "date": "2026-12-19",
+      "venue": "Plaça d'Ermengarda",
+      "start_time": "18:00",
+      "price": "10 € online · 12 € el mateix dia",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
+      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
+      "id": "2026-12-19-18-00-quines-nadalenques-centre-fraternal-palafrugell",
+      "title": "Quines Nadalenques del Centre Fraternal",
+      "date": "2026-12-19",
+      "venue": "INS Frederic Martí i Carreras",
+      "start_time": "18:00",
+      "description": "També 20, 25, 26, 27/12 i 1, 3, 6/1 a les 18 h.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-19-19-00-cor-geriona-nadal-a-l-auditori-girona",
       "title": "Cor Geriona (Nadal a l'Auditori)",
       "date": "2026-12-19",
@@ -3906,6 +4049,21 @@
       "source_label": "Auditori de Girona",
       "checked_on": "2026-12-04",
       "start_time": "19:00"
+    },
+    {
+      "title": "67è Pessebre Vivent de Castell d'Aro",
+      "venue": "Nucli antic i Vall de la Coma",
+      "municipality": "Castell d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/67e-pessebre-vivent-de-castell-daro/271754",
+      "source_label": "surtdecasa.cat",
+      "start_time": "19:00",
+      "price": "6 € · 3 € (4-13 anys)",
+      "description": "El pessebre vivent més antic de Catalunya (des de 1959). Recorregut d'1,5 km aprox.",
+      "id": "2026-12-19-19-00-67e-pessebre-vivent-de-castell-d-aro",
+      "date": "2026-12-19",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     },
     {
       "id": "2026-12-19-20-00-els-pastorets-i-misteris-blanes",
@@ -3949,6 +4107,38 @@
       "source_label": "@sttroplloret"
     },
     {
+      "id": "2026-12-19-nit-juicy-pijamada-christmas-millennium-sils",
+      "title": "Juicy Pijamada · Christmas Edition",
+      "date": "2026-12-19",
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/ultraclubmillennium/",
+      "source_label": "@ultraclubmillennium",
+      "checked_on": "2026-12-02",
+      "time_label": "Nit",
+      "price": "Gratis amb pijama abans de l'1:00 (promo)",
+      "start_time": "23:59",
+      "artists": [
+        "Mon DJ",
+        "AARPA"
+      ]
+    },
+    {
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "source_url": "https://xceed.me/es/girona/events",
+      "source_label": "Xceed",
+      "id": "2026-12-19-23-59-m-twenty-one-la-ultima-del-ano-whynot-sils",
+      "title": "M. Twenty One · La última del año (Sala WhyNot)",
+      "date": "2026-12-19",
+      "start_time": "23:59",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-19-nit-babylon-group-girona",
       "title": "Babylon Group",
       "date": "2026-12-19",
@@ -3973,25 +4163,6 @@
       "source_label": "@capdecreusclub",
       "checked_on": "2026-12-02",
       "time_label": "Nit"
-    },
-    {
-      "id": "2026-12-19-nit-juicy-pijamada-christmas-millennium-sils",
-      "title": "Juicy Pijamada · Christmas Edition",
-      "date": "2026-12-19",
-      "venue": "Ultraclub Millennium",
-      "municipality": "Sils",
-      "comarca": "Selva",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/ultraclubmillennium/",
-      "source_label": "@ultraclubmillennium",
-      "checked_on": "2026-12-02",
-      "time_label": "Nit",
-      "price": "Gratis amb pijama abans de l'1:00 (promo)",
-      "start_time": "23:59",
-      "artists": [
-        "Mon DJ",
-        "AARPA"
-      ]
     },
     {
       "id": "2026-12-19-nit-dark-club-romero-millennium-sils",
@@ -4077,6 +4248,20 @@
       "artists": "DJ Carrasco, DJ Office"
     },
     {
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
+      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
+      "id": "2026-12-20-12-00-neu-de-nadal-kali-teatre-palafrugell",
+      "title": "Neu de Nadal (Kali Teatre)",
+      "date": "2026-12-20",
+      "venue": "TeMePé",
+      "start_time": "12:00",
+      "price": "Gratuït amb reserva",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "municipality": "Blanes",
       "comarca": "Selva",
       "source_label": "@culturablanes",
@@ -4146,6 +4331,20 @@
       "start_time": "18:00"
     },
     {
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
+      "source_label": "Llibret Nadal Roses 2026-27",
+      "id": "2026-12-20-18-30-els-pastorets-roses",
+      "title": "Els Pastorets",
+      "date": "2026-12-20",
+      "venue": "Teatre Municipal",
+      "start_time": "18:30",
+      "price": "10 € · 5 €",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "status": "confirmed",
       "checked_on": "2026-12-04",
       "id": "2026-12-20-19-00-jazza-rai-castells-quintet-cassa-de-la-selva",
@@ -4161,6 +4360,21 @@
         "Rai Castells Quintet"
       ],
       "description": "Cicle Jazzà de Cassà: jazz de proximitat a les golfes, diumenge al vespre."
+    },
+    {
+      "title": "67è Pessebre Vivent de Castell d'Aro",
+      "venue": "Nucli antic i Vall de la Coma",
+      "municipality": "Castell d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/67e-pessebre-vivent-de-castell-daro/271754",
+      "source_label": "surtdecasa.cat",
+      "start_time": "19:00",
+      "price": "6 € · 3 € (4-13 anys)",
+      "description": "El pessebre vivent més antic de Catalunya (des de 1959). Recorregut d'1,5 km aprox.",
+      "id": "2026-12-20-19-00-67e-pessebre-vivent-de-castell-d-aro",
+      "date": "2026-12-20",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     },
     {
       "id": "2026-12-20-22-00-pianofortissimo-juan-esteban-cuacci-girona",
@@ -4204,6 +4418,51 @@
       "description": "Conductora: Laura Garcia."
     },
     {
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
+      "source_label": "Llibret Nadal Roses 2026-27",
+      "id": "2026-12-22-16-00-salo-infantil-de-nadal-roses",
+      "title": "Saló Infantil de Nadal",
+      "date": "2026-12-22",
+      "venue": "Pista Polivalent",
+      "start_time": "16:00",
+      "end_time": "19:00",
+      "price": "4,5 €",
+      "description": "Cada dia del 22/12 al 4/1.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2026-12-22-tot-el-dia-fins-al-6-1-pista-de-gel-de-girona",
+      "title": "Pista de gel de Girona",
+      "date": "2026-12-22",
+      "venue": "Palau de Fires",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/pista-de-gel-de-girona/272004",
+      "source_label": "surtdecasa.cat",
+      "time_label": "Tot el dia",
+      "price": "12 € l'hora de patinatge · tobogan de trineu 4 € (4 baixades)",
+      "description": "Del 22/12 al 6/1, de 10 a 21 h (24 i 31/12 fins a les 19 h; tancat el 25/12; 1 i 6/1 de 16 a 21 h; 5/1 de 10 a 14 h). Pista coberta de 800 m². Cal portar guants.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-figueres/272035",
+      "source_label": "surtdecasa.cat · Nadal a Figueres",
+      "id": "2026-12-23-17-30-gran-tio-de-nadal-figueres",
+      "title": "Gran Tió de Nadal",
+      "date": "2026-12-23",
+      "venue": "Plaça de l'Ajuntament",
+      "start_time": "17:30",
+      "price": "Gratuït",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-23-18-00-visita-guiada-llums-de-nadal-dalinians-figueres",
       "title": "Visita guiada: llums de Nadal dalinians",
       "date": "2026-12-23",
@@ -4217,6 +4476,20 @@
       "start_time": "18:00",
       "price": "3-6 € (gratis menors d'11 anys)",
       "description": "Recorregut d'1 h 30 pels 12 models de llums inspirats en les postals de Nadal de Dalí."
+    },
+    {
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
+      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
+      "id": "2026-12-24-11-30-fum-fum-jazz-palafrugell",
+      "title": "Concert FUM! FUM! JAZZ!",
+      "date": "2026-12-24",
+      "venue": "Plaça Nova",
+      "start_time": "11:30",
+      "price": "Gratuït",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     },
     {
       "id": "2026-12-24-19-30-missa-del-gall-pals",
@@ -4303,6 +4576,21 @@
       "checked_on": "2026-12-02",
       "start_time": "01:30",
       "description": "Nit de Nadal (24 a 25/12). Entrades a NoCashMarket.com"
+    },
+    {
+      "title": "67è Pessebre Vivent de Castell d'Aro",
+      "venue": "Nucli antic i Vall de la Coma",
+      "municipality": "Castell d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/67e-pessebre-vivent-de-castell-daro/271754",
+      "source_label": "surtdecasa.cat",
+      "start_time": "19:00",
+      "price": "6 € · 3 € (4-13 anys)",
+      "description": "El pessebre vivent més antic de Catalunya (des de 1959). Recorregut d'1,5 km aprox.",
+      "id": "2026-12-25-19-00-67e-pessebre-vivent-de-castell-d-aro",
+      "date": "2026-12-25",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     },
     {
       "id": "2026-12-25-22-00-concert-de-nadal-sunset-rhythm-kings-girona",
@@ -4423,6 +4711,35 @@
       "checked_on": "2026-12-04"
     },
     {
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
+      "source_label": "Llibret Nadal Roses 2026-27",
+      "id": "2026-12-26-18-30-els-pastorets-roses",
+      "title": "Els Pastorets",
+      "date": "2026-12-26",
+      "venue": "Teatre Municipal",
+      "start_time": "18:30",
+      "price": "10 € · 5 €",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "title": "67è Pessebre Vivent de Castell d'Aro",
+      "venue": "Nucli antic i Vall de la Coma",
+      "municipality": "Castell d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/67e-pessebre-vivent-de-castell-daro/271754",
+      "source_label": "surtdecasa.cat",
+      "start_time": "19:00",
+      "price": "6 € · 3 € (4-13 anys)",
+      "description": "El pessebre vivent més antic de Catalunya (des de 1959). Recorregut d'1,5 km aprox.",
+      "id": "2026-12-26-19-00-67e-pessebre-vivent-de-castell-d-aro",
+      "date": "2026-12-26",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-26-22-00-martin-laportilla-portrait-of-jaco-girona",
       "title": "Martín Laportilla: Portrait of Jaco",
       "date": "2026-12-26",
@@ -4465,6 +4782,37 @@
       "checked_on": "2026-12-04",
       "time_label": "Nit",
       "artists": "Mishima"
+    },
+    {
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
+      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
+      "id": "2026-12-27-13-00-the-rock-n-roll-brothers-palafrugell",
+      "title": "The Rock'n Roll Brothers en concert",
+      "date": "2026-12-27",
+      "venue": "Plaça Nova",
+      "start_time": "13:00",
+      "artists": [
+        "The Rock'n Roll Brothers"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2026-12-27-16-00-el-mar-dels-nens-parc-infantil-de-nadal-platja-d-aro",
+      "title": "El Mar dels Nens: parc infantil de Nadal",
+      "date": "2026-12-27",
+      "venue": "Palau d'Esports i Congressos",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-castell-d-aro-s-agaro-i-platja-d-aro.pdf",
+      "source_label": "Programa Nadal Castell-Platja d'Aro 2026-27",
+      "start_time": "16:00",
+      "end_time": "20:00",
+      "description": "Del 27 al 30 de desembre i del 2 al 4 de gener. De 16 a 17 h, franja silenciosa sense música i amb llum tènue.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     },
     {
       "id": "2026-12-27-18-00-3a-quina-musical-de-les-barrakudes-begur",
@@ -4534,6 +4882,35 @@
       "status": "confirmed",
       "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-figueres/272035",
       "source_label": "Surt de Casa · Nadal a Figueres",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
+      "source_label": "Llibret Nadal Roses 2026-27",
+      "id": "2026-12-27-18-30-els-pastorets-roses",
+      "title": "Els Pastorets",
+      "date": "2026-12-27",
+      "venue": "Teatre Municipal",
+      "start_time": "18:30",
+      "price": "10 € · 5 €",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "title": "67è Pessebre Vivent de Castell d'Aro",
+      "venue": "Nucli antic i Vall de la Coma",
+      "municipality": "Castell d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/67e-pessebre-vivent-de-castell-daro/271754",
+      "source_label": "surtdecasa.cat",
+      "start_time": "19:00",
+      "price": "6 € · 3 € (4-13 anys)",
+      "description": "El pessebre vivent més antic de Catalunya (des de 1959). Recorregut d'1,5 km aprox.",
+      "id": "2026-12-27-19-00-67e-pessebre-vivent-de-castell-d-aro",
+      "date": "2026-12-27",
+      "status": "confirmed",
       "checked_on": "2026-12-04"
     },
     {
@@ -4609,6 +4986,19 @@
       "description": "Recorregut d'1 h 30 pels 12 models de llums inspirats en les postals de Nadal de Dalí."
     },
     {
+      "id": "2026-12-31-11-30-festa-de-l-home-dels-nassos-torroella-de-montgri",
+      "title": "Festa de l'Home dels Nassos",
+      "date": "2026-12-31",
+      "venue": "Torroella de Montgrí",
+      "municipality": "Torroella de Montgrí",
+      "comarca": "Baix Empordà",
+      "start_time": "11:30",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/festa-de-lhome-dels-nassos-torroella-de-montgri/271749",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2026-12-31-21-00-cap-d-any-hotel-roger-de-flor-lloret",
       "title": "Cap d'Any: sopar de gala, cotilló, barra lliure i ball",
       "date": "2026-12-31",
@@ -4636,6 +5026,41 @@
       "checked_on": "2026-12-03",
       "start_time": "23:00",
       "artists": "Main room: Fogueo Lab · Second room: DJ N Terry"
+    },
+    {
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
+      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
+      "id": "2026-12-31-23-30-campanades-cap-d-any-dj-marc-dunjo-palafrugell",
+      "title": "Campanades de Cap d'Any amb DJ Marc Dunjó",
+      "date": "2026-12-31",
+      "venue": "Plaça de l'Església",
+      "start_time": "23:30",
+      "artists": [
+        "DJ Marc Dunjó"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2026-12-31-nit-cap-d-any-popular-roses",
+      "title": "Cap d'Any popular a Roses: campanades, focs i drons",
+      "date": "2026-12-31",
+      "venue": "Plaça Frederic Rahola",
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
+      "source_label": "Llibret Nadal Roses 2026-27",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit",
+      "description": "23:45 drons i campanades pirotècniques a la Platja de la Punta; de 00:30 a 05:30 festa de Cap d'Any a la plaça de Frederic Rahola amb Tapeo Sound System i DJ Adrià Giner. Gratuït.",
+      "start_time": "23:45",
+      "artists": [
+        "Tapeo Sound System",
+        "DJ Adrià Giner"
+      ]
     },
     {
       "id": "2026-12-31-nit-cap-d-any-whynot-sils",
@@ -4670,25 +5095,6 @@
       "checked_on": "2026-12-03"
     },
     {
-      "id": "2026-12-31-nit-cap-d-any-popular-roses",
-      "title": "Cap d'Any popular a Roses: campanades, focs i drons",
-      "date": "2026-12-31",
-      "venue": "Plaça Frederic Rahola",
-      "municipality": "Roses",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
-      "source_label": "Llibret Nadal Roses 2026-27",
-      "checked_on": "2026-12-04",
-      "time_label": "Nit",
-      "description": "23:45 drons i campanades pirotècniques a la Platja de la Punta; de 00:30 a 05:30 festa de Cap d'Any a la plaça de Frederic Rahola amb Tapeo Sound System i DJ Adrià Giner. Gratuït.",
-      "start_time": "23:45",
-      "artists": [
-        "Tapeo Sound System",
-        "DJ Adrià Giner"
-      ]
-    },
-    {
       "id": "2026-12-31-mitjanit-24-h-campanades-de-cap-d-any-pals",
       "title": "Campanades de Cap d'Any",
       "date": "2026-12-31",
@@ -4701,6 +5107,57 @@
       "checked_on": "2026-12-04",
       "time_label": "Mitjanit (24 h)",
       "description": "Hi haurà música i servei de bar."
+    },
+    {
+      "id": "2026-12-31-nit-cap-d-any-la-revo-club-tennis-girona",
+      "title": "Cap d'Any a La Revo: sopar de gala i festa DJ",
+      "date": "2026-12-31",
+      "venue": "Club Tennis Girona (La Revo)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.larevogirona.com/en/new-years-eve-girona-dinner-party/",
+      "source_label": "larevogirona.com",
+      "price": "115 €",
+      "artists": [
+        "DJ Vangelderen"
+      ],
+      "description": "Sopar de gala, raïm, cotilló i festa amb DJ fins a les 2 h.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit"
+    },
+    {
+      "id": "2026-12-31-nit-nochevieja-gran-casino-costa-brava-lloret-de-mar",
+      "title": "Nochevieja al Gran Casino Costa Brava",
+      "date": "2026-12-31",
+      "venue": "Gran Casino Costa Brava",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "source_url": "https://gccb.com/producto/nochevieja-2026/",
+      "source_label": "gccb.com",
+      "price": "Des de 99 €",
+      "description": "Sopar de gala, música en directe, raïm i ressopó.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2026-12-31-nit-cap-d-any-castell-de-perelada",
+      "title": "Cap d'Any al Castell de Perelada",
+      "date": "2026-12-31",
+      "venue": "Castell de Perelada",
+      "municipality": "Peralada",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/Dgay4B5klOq/",
+      "source_label": "@castellperelada",
+      "time_label": "Nit",
+      "artists": [
+        "Orquestra Maravella",
+        "Alex Dee"
+      ],
+      "description": "Sopar de Paco Pérez, música en directe i cotilló per rebre l'any. Cap d'Any de gala sense sortir de l'Empordà. Cal reservar taula."
     },
     {
       "id": "2027-01-01-00-30-cap-d-any-lloret-de-mar",
@@ -4815,6 +5272,45 @@
       "source_label": "@sttroplloret"
     },
     {
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
+      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
+      "id": "2027-01-01-07-00-primera-sortida-de-sol-del-2027-palafrugell",
+      "title": "Primera sortida de sol del 2027: sardanes i xocolata",
+      "date": "2027-01-01",
+      "venue": "Far de Sant Sebastià",
+      "start_time": "07:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
+      "source_label": "Llibret Nadal Roses 2026-27",
+      "id": "2027-01-01-12-00-primer-bany-de-l-any-roses",
+      "title": "Primer bany de l'any",
+      "date": "2027-01-01",
+      "venue": "Platja Nova",
+      "start_time": "12:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
+      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
+      "id": "2027-01-01-12-00-primer-bany-solidari-llafranc-palafrugell",
+      "title": "Primer bany solidari de l'any",
+      "date": "2027-01-01",
+      "venue": "Platja de Llafranc",
+      "start_time": "12:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2027-01-01-18-00-pessebre-vivent-de-pals-39a-edicio-pals",
       "title": "Pessebre Vivent de Pals (39a edició)",
       "date": "2027-01-01",
@@ -4828,6 +5324,40 @@
       "start_time": "18:00",
       "end_time": "20:00",
       "price": "Entrades a Codetickets"
+    },
+    {
+      "title": "67è Pessebre Vivent de Castell d'Aro",
+      "venue": "Nucli antic i Vall de la Coma",
+      "municipality": "Castell d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/67e-pessebre-vivent-de-castell-daro/271754",
+      "source_label": "surtdecasa.cat",
+      "start_time": "19:00",
+      "price": "6 € · 3 € (4-13 anys)",
+      "description": "El pessebre vivent més antic de Catalunya (des de 1959). Recorregut d'1,5 km aprox.",
+      "id": "2027-01-01-19-00-67e-pessebre-vivent-de-castell-d-aro",
+      "date": "2027-01-01",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2027-01-01-nit-cap-dany-millennium-sils",
+      "title": "Cap d'Any 2027 a Millennium",
+      "date": "2027-01-01",
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "source_url": "https://xceed.me/pt/girona/event/31-12-cap-dany-millennium-2027/251036",
+      "source_label": "Xceed",
+      "time_label": "Després de les campanades",
+      "description": "Nit del 31/12 a la sala principal (la sala WhyNot fa Cap d'Any 80s-90s-2000s). Entrades a Xceed.",
+      "start_time": "23:59",
+      "artists": [
+        "AARPA",
+        "Dani Pintado"
+      ]
     },
     {
       "id": "2027-01-01-despres-campanades-revetlla-cap-d-any-sala-las-vegas-sant-feliu-de-guixols",
@@ -4906,25 +5436,6 @@
       "checked_on": "2026-12-04"
     },
     {
-      "status": "confirmed",
-      "checked_on": "2026-12-04",
-      "id": "2027-01-01-nit-cap-dany-millennium-sils",
-      "title": "Cap d'Any 2027 a Millennium",
-      "date": "2027-01-01",
-      "venue": "Ultraclub Millennium",
-      "municipality": "Sils",
-      "comarca": "Selva",
-      "source_url": "https://xceed.me/pt/girona/event/31-12-cap-dany-millennium-2027/251036",
-      "source_label": "Xceed",
-      "time_label": "Després de les campanades",
-      "description": "Nit del 31/12 a la sala principal (la sala WhyNot fa Cap d'Any 80s-90s-2000s). Entrades a Xceed.",
-      "start_time": "23:59",
-      "artists": [
-        "AARPA",
-        "Dani Pintado"
-      ]
-    },
-    {
       "id": "2027-01-02-18-00-cayena-l-estartit",
       "title": "Cayena",
       "date": "2027-01-02",
@@ -4941,6 +5452,33 @@
       "description": "Concerts de Nadal al Barmood."
     },
     {
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
+      "source_label": "Llibret Nadal Roses 2026-27",
+      "id": "2027-01-02-18-00-bingo-musical-roses",
+      "title": "Bingo musical",
+      "date": "2027-01-02",
+      "venue": "Plaça de Frederic Rahola",
+      "start_time": "18:00",
+      "price": "15 €",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2027-01-02-19-00-quina-fest-la-banda-del-pati-castell-d-aro",
+      "title": "Quina Fest · La Banda del Pati",
+      "date": "2027-01-02",
+      "venue": "Sala Polivalent",
+      "municipality": "Castell d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-castell-d-aro-s-agaro-i-platja-d-aro.pdf",
+      "source_label": "Programa Nadal Castell-Platja d'Aro 2026-27",
+      "start_time": "19:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "2027-01-02-20-00-erio-concert-comiat-salt",
       "title": "Erio: concert de comiat",
       "date": "2027-01-02",
@@ -4953,6 +5491,20 @@
       "source_url": "https://www.instagram.com/p/DgfNUiGNy2Y/",
       "source_label": "@salalamirona",
       "checked_on": "2026-12-03"
+    },
+    {
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
+      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
+      "id": "2027-01-02-22-00-quina-festa-centre-fraternal-palafrugell",
+      "title": "Quina Festa del Centre Fraternal",
+      "date": "2027-01-02",
+      "venue": "INS Frederic Martí i Carreras",
+      "start_time": "22:00",
+      "price": "Anticipades a centrefraternal.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     },
     {
       "id": "2027-01-03-18-00-pessebre-vivent-de-pals-39a-edicio-pals",
@@ -4968,6 +5520,106 @@
       "start_time": "18:00",
       "end_time": "20:00",
       "price": "Entrades a Codetickets"
+    },
+    {
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-figueres/272035",
+      "source_label": "surtdecasa.cat · Nadal a Figueres",
+      "id": "2027-01-03-18-00-el-primer-nadal-dels-pastors-figueres",
+      "title": "El Primer Nadal dels Pastors",
+      "date": "2027-01-03",
+      "venue": "Teatre Municipal El Jardí",
+      "start_time": "18:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "venue": "Auditori de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.girona.cat/adminwebs/docs/2/0/2026-27_dossier_premsa_auditori_2026_canvis_10juny.pdf",
+      "source_label": "Auditori de Girona · temporada 2026/27",
+      "id": "2027-01-03-18-00-el-trencanous-ballet-de-barcelona-girona",
+      "title": "El Trencanous (Ballet de Barcelona)",
+      "date": "2027-01-03",
+      "start_time": "18:00",
+      "price": "25–32 €",
+      "description": "Sala Montsalvatge. Cicle Nadal a l'Auditori.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
+      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
+      "id": "2027-01-05-17-30-cavalcada-de-reis-palafrugell",
+      "title": "Cavalcada de Reis",
+      "date": "2027-01-05",
+      "venue": "Carrers de Palafrugell (final al TeMePé)",
+      "start_time": "17:30",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
+      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
+      "id": "2027-01-05-18-00-arribada-dels-reis-en-barca-llafranc-palafrugell",
+      "title": "Arribada dels Reis en barca + xocolatada",
+      "date": "2027-01-05",
+      "venue": "Port de Llafranc",
+      "start_time": "18:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-figueres/272035",
+      "source_label": "surtdecasa.cat · Nadal a Figueres",
+      "id": "2027-01-05-19-00-gran-cavalcada-de-reis-figueres",
+      "title": "Gran Cavalcada de Reis",
+      "date": "2027-01-05",
+      "venue": "Carrers de Figueres",
+      "start_time": "19:00",
+      "price": "Gratuït",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
+      "source_label": "Llibret Nadal Roses 2026-27",
+      "id": "2027-01-05-19-00-cavalcada-dels-reis-d-orient-roses",
+      "title": "Cavalcada dels Reis d'Orient",
+      "date": "2027-01-05",
+      "venue": "Avinguda de Rhode",
+      "start_time": "19:00",
+      "price": "Gratuït",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "venue": "Auditori de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.girona.cat/adminwebs/docs/2/0/2026-27_dossier_premsa_auditori_2026_canvis_10juny.pdf",
+      "source_label": "Auditori de Girona · temporada 2026/27",
+      "id": "2027-01-09-20-00-dani-nel-lo-40-anys-girona",
+      "title": "Dani Nel·lo: 40 anys als escenaris",
+      "date": "2027-01-09",
+      "start_time": "20:00",
+      "price": "22 €",
+      "artists": [
+        "Dani Nel·lo"
+      ],
+      "description": "Sala de Cambra.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     },
     {
       "id": "2027-01-30-tot-el-dia-fins-al-10-2-carnaval-de-platja-d-aro",
@@ -5014,640 +5666,6 @@
       "status": "confirmed",
       "checked_on": "2026-12-04",
       "time_label": "Nit"
-    },
-    {
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-figueres/272035",
-      "source_label": "surtdecasa.cat · Nadal a Figueres",
-      "id": "2026-12-14-tot-el-dia-fins-al-6-1-gran-pista-de-gel-natural-figueres",
-      "title": "Gran pista de gel natural",
-      "date": "2026-12-14",
-      "venue": "Plaça Josep Pla (davant del Teatre El Jardí)",
-      "time_label": "Tot el dia",
-      "description": "Del 14 de desembre al 6 de gener. Novetat del Nadal a Figueres.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-figueres/272035",
-      "source_label": "surtdecasa.cat · Nadal a Figueres",
-      "id": "2026-12-23-17-30-gran-tio-de-nadal-figueres",
-      "title": "Gran Tió de Nadal",
-      "date": "2026-12-23",
-      "venue": "Plaça de l'Ajuntament",
-      "start_time": "17:30",
-      "price": "Gratuït",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-figueres/272035",
-      "source_label": "surtdecasa.cat · Nadal a Figueres",
-      "id": "2027-01-03-18-00-el-primer-nadal-dels-pastors-figueres",
-      "title": "El Primer Nadal dels Pastors",
-      "date": "2027-01-03",
-      "venue": "Teatre Municipal El Jardí",
-      "start_time": "18:00",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-figueres/272035",
-      "source_label": "surtdecasa.cat · Nadal a Figueres",
-      "id": "2027-01-05-19-00-gran-cavalcada-de-reis-figueres",
-      "title": "Gran Cavalcada de Reis",
-      "date": "2027-01-05",
-      "venue": "Carrers de Figueres",
-      "start_time": "19:00",
-      "price": "Gratuït",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2026-12-22-tot-el-dia-fins-al-6-1-pista-de-gel-de-girona",
-      "title": "Pista de gel de Girona",
-      "date": "2026-12-22",
-      "venue": "Palau de Fires",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/pista-de-gel-de-girona/272004",
-      "source_label": "surtdecasa.cat",
-      "time_label": "Tot el dia",
-      "price": "12 € l'hora de patinatge · tobogan de trineu 4 € (4 baixades)",
-      "description": "Del 22/12 al 6/1, de 10 a 21 h (24 i 31/12 fins a les 19 h; tancat el 25/12; 1 i 6/1 de 16 a 21 h; 5/1 de 10 a 14 h). Pista coberta de 800 m². Cal portar guants.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "title": "67è Pessebre Vivent de Castell d'Aro",
-      "venue": "Nucli antic i Vall de la Coma",
-      "municipality": "Castell d'Aro",
-      "comarca": "Baix Empordà",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/67e-pessebre-vivent-de-castell-daro/271754",
-      "source_label": "surtdecasa.cat",
-      "start_time": "19:00",
-      "price": "6 € · 3 € (4-13 anys)",
-      "description": "El pessebre vivent més antic de Catalunya (des de 1959). Recorregut d'1,5 km aprox.",
-      "id": "2026-12-19-19-00-67e-pessebre-vivent-de-castell-d-aro",
-      "date": "2026-12-19",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "title": "67è Pessebre Vivent de Castell d'Aro",
-      "venue": "Nucli antic i Vall de la Coma",
-      "municipality": "Castell d'Aro",
-      "comarca": "Baix Empordà",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/67e-pessebre-vivent-de-castell-daro/271754",
-      "source_label": "surtdecasa.cat",
-      "start_time": "19:00",
-      "price": "6 € · 3 € (4-13 anys)",
-      "description": "El pessebre vivent més antic de Catalunya (des de 1959). Recorregut d'1,5 km aprox.",
-      "id": "2026-12-20-19-00-67e-pessebre-vivent-de-castell-d-aro",
-      "date": "2026-12-20",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "title": "67è Pessebre Vivent de Castell d'Aro",
-      "venue": "Nucli antic i Vall de la Coma",
-      "municipality": "Castell d'Aro",
-      "comarca": "Baix Empordà",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/67e-pessebre-vivent-de-castell-daro/271754",
-      "source_label": "surtdecasa.cat",
-      "start_time": "19:00",
-      "price": "6 € · 3 € (4-13 anys)",
-      "description": "El pessebre vivent més antic de Catalunya (des de 1959). Recorregut d'1,5 km aprox.",
-      "id": "2026-12-25-19-00-67e-pessebre-vivent-de-castell-d-aro",
-      "date": "2026-12-25",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "title": "67è Pessebre Vivent de Castell d'Aro",
-      "venue": "Nucli antic i Vall de la Coma",
-      "municipality": "Castell d'Aro",
-      "comarca": "Baix Empordà",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/67e-pessebre-vivent-de-castell-daro/271754",
-      "source_label": "surtdecasa.cat",
-      "start_time": "19:00",
-      "price": "6 € · 3 € (4-13 anys)",
-      "description": "El pessebre vivent més antic de Catalunya (des de 1959). Recorregut d'1,5 km aprox.",
-      "id": "2026-12-26-19-00-67e-pessebre-vivent-de-castell-d-aro",
-      "date": "2026-12-26",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "title": "67è Pessebre Vivent de Castell d'Aro",
-      "venue": "Nucli antic i Vall de la Coma",
-      "municipality": "Castell d'Aro",
-      "comarca": "Baix Empordà",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/67e-pessebre-vivent-de-castell-daro/271754",
-      "source_label": "surtdecasa.cat",
-      "start_time": "19:00",
-      "price": "6 € · 3 € (4-13 anys)",
-      "description": "El pessebre vivent més antic de Catalunya (des de 1959). Recorregut d'1,5 km aprox.",
-      "id": "2026-12-27-19-00-67e-pessebre-vivent-de-castell-d-aro",
-      "date": "2026-12-27",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "title": "67è Pessebre Vivent de Castell d'Aro",
-      "venue": "Nucli antic i Vall de la Coma",
-      "municipality": "Castell d'Aro",
-      "comarca": "Baix Empordà",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/67e-pessebre-vivent-de-castell-daro/271754",
-      "source_label": "surtdecasa.cat",
-      "start_time": "19:00",
-      "price": "6 € · 3 € (4-13 anys)",
-      "description": "El pessebre vivent més antic de Catalunya (des de 1959). Recorregut d'1,5 km aprox.",
-      "id": "2027-01-01-19-00-67e-pessebre-vivent-de-castell-d-aro",
-      "date": "2027-01-01",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2026-12-27-16-00-el-mar-dels-nens-parc-infantil-de-nadal-platja-d-aro",
-      "title": "El Mar dels Nens: parc infantil de Nadal",
-      "date": "2026-12-27",
-      "venue": "Palau d'Esports i Congressos",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-castell-d-aro-s-agaro-i-platja-d-aro.pdf",
-      "source_label": "Programa Nadal Castell-Platja d'Aro 2026-27",
-      "start_time": "16:00",
-      "end_time": "20:00",
-      "description": "Del 27 al 30 de desembre i del 2 al 4 de gener. De 16 a 17 h, franja silenciosa sense música i amb llum tènue.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2027-01-02-19-00-quina-fest-la-banda-del-pati-castell-d-aro",
-      "title": "Quina Fest · La Banda del Pati",
-      "date": "2027-01-02",
-      "venue": "Sala Polivalent",
-      "municipality": "Castell d'Aro",
-      "comarca": "Baix Empordà",
-      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-castell-d-aro-s-agaro-i-platja-d-aro.pdf",
-      "source_label": "Programa Nadal Castell-Platja d'Aro 2026-27",
-      "start_time": "19:00",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "venue": "Auditori de Girona",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "source_url": "https://www.girona.cat/adminwebs/docs/2/0/2026-27_dossier_premsa_auditori_2026_canvis_10juny.pdf",
-      "source_label": "Auditori de Girona · temporada 2026/27",
-      "id": "2027-01-03-18-00-el-trencanous-ballet-de-barcelona-girona",
-      "title": "El Trencanous (Ballet de Barcelona)",
-      "date": "2027-01-03",
-      "start_time": "18:00",
-      "price": "25–32 €",
-      "description": "Sala Montsalvatge. Cicle Nadal a l'Auditori.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "venue": "Auditori de Girona",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "source_url": "https://www.girona.cat/adminwebs/docs/2/0/2026-27_dossier_premsa_auditori_2026_canvis_10juny.pdf",
-      "source_label": "Auditori de Girona · temporada 2026/27",
-      "id": "2027-01-09-20-00-dani-nel-lo-40-anys-girona",
-      "title": "Dani Nel·lo: 40 anys als escenaris",
-      "date": "2027-01-09",
-      "start_time": "20:00",
-      "price": "22 €",
-      "artists": [
-        "Dani Nel·lo"
-      ],
-      "description": "Sala de Cambra.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Roses",
-      "comarca": "Alt Empordà",
-      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
-      "source_label": "Llibret Nadal Roses 2026-27",
-      "id": "2026-12-11-20-00-concert-benefic-de-nadal-roses",
-      "title": "Concert benèfic de Nadal",
-      "date": "2026-12-11",
-      "venue": "Teatre Municipal",
-      "start_time": "20:00",
-      "price": "25 €",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Roses",
-      "comarca": "Alt Empordà",
-      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
-      "source_label": "Llibret Nadal Roses 2026-27",
-      "id": "2026-12-18-21-30-concert-de-nadal-roses",
-      "title": "Concert de Nadal",
-      "date": "2026-12-18",
-      "venue": "Església de Santa Maria",
-      "start_time": "21:30",
-      "price": "Gratuït",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Roses",
-      "comarca": "Alt Empordà",
-      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
-      "source_label": "Llibret Nadal Roses 2026-27",
-      "id": "2026-12-22-16-00-salo-infantil-de-nadal-roses",
-      "title": "Saló Infantil de Nadal",
-      "date": "2026-12-22",
-      "venue": "Pista Polivalent",
-      "start_time": "16:00",
-      "end_time": "19:00",
-      "price": "4,5 €",
-      "description": "Cada dia del 22/12 al 4/1.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Roses",
-      "comarca": "Alt Empordà",
-      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
-      "source_label": "Llibret Nadal Roses 2026-27",
-      "id": "2027-01-01-12-00-primer-bany-de-l-any-roses",
-      "title": "Primer bany de l'any",
-      "date": "2027-01-01",
-      "venue": "Platja Nova",
-      "start_time": "12:00",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Roses",
-      "comarca": "Alt Empordà",
-      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
-      "source_label": "Llibret Nadal Roses 2026-27",
-      "id": "2027-01-02-18-00-bingo-musical-roses",
-      "title": "Bingo musical",
-      "date": "2027-01-02",
-      "venue": "Plaça de Frederic Rahola",
-      "start_time": "18:00",
-      "price": "15 €",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Roses",
-      "comarca": "Alt Empordà",
-      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
-      "source_label": "Llibret Nadal Roses 2026-27",
-      "id": "2027-01-05-19-00-cavalcada-dels-reis-d-orient-roses",
-      "title": "Cavalcada dels Reis d'Orient",
-      "date": "2027-01-05",
-      "venue": "Avinguda de Rhode",
-      "start_time": "19:00",
-      "price": "Gratuït",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2026-12-31-11-30-festa-de-l-home-dels-nassos-torroella-de-montgri",
-      "title": "Festa de l'Home dels Nassos",
-      "date": "2026-12-31",
-      "venue": "Torroella de Montgrí",
-      "municipality": "Torroella de Montgrí",
-      "comarca": "Baix Empordà",
-      "start_time": "11:30",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/festa-de-lhome-dels-nassos-torroella-de-montgri/271749",
-      "source_label": "surtdecasa.cat",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Roses",
-      "comarca": "Alt Empordà",
-      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
-      "source_label": "Llibret Nadal Roses 2026-27",
-      "id": "2026-12-20-18-30-els-pastorets-roses",
-      "title": "Els Pastorets",
-      "date": "2026-12-20",
-      "venue": "Teatre Municipal",
-      "start_time": "18:30",
-      "price": "10 € · 5 €",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Roses",
-      "comarca": "Alt Empordà",
-      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
-      "source_label": "Llibret Nadal Roses 2026-27",
-      "id": "2026-12-26-18-30-els-pastorets-roses",
-      "title": "Els Pastorets",
-      "date": "2026-12-26",
-      "venue": "Teatre Municipal",
-      "start_time": "18:30",
-      "price": "10 € · 5 €",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Roses",
-      "comarca": "Alt Empordà",
-      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
-      "source_label": "Llibret Nadal Roses 2026-27",
-      "id": "2026-12-27-18-30-els-pastorets-roses",
-      "title": "Els Pastorets",
-      "date": "2026-12-27",
-      "venue": "Teatre Municipal",
-      "start_time": "18:30",
-      "price": "10 € · 5 €",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
-      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
-      "id": "2026-12-12-19-00-gala-d-opera-de-nadal-palafrugell",
-      "title": "Christmas Night Opera Gala",
-      "date": "2026-12-12",
-      "venue": "TeMePé",
-      "start_time": "19:00",
-      "price": "15 € (socis i menors de 12 anys gratis)",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
-      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
-      "id": "2026-12-18-20-00-miquel-abras-palafrugell",
-      "title": "Miquel Abras en concert",
-      "date": "2026-12-18",
-      "venue": "TeMePé",
-      "start_time": "20:00",
-      "price": "15 €",
-      "artists": [
-        "Miquel Abras"
-      ],
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
-      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
-      "id": "2026-12-18-10-00-fira-d-artesania-de-nadal-palafrugell",
-      "title": "Fira d'artesania de Nadal (fins al 20/12)",
-      "date": "2026-12-18",
-      "venue": "Plaça Priorat de Santa Anna",
-      "start_time": "10:00",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
-      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
-      "id": "2026-12-19-18-00-iii-cursa-sant-silvestre-palafrugell",
-      "title": "III Cursa Sant Silvestre (5 km, solidària Creu Roja)",
-      "date": "2026-12-19",
-      "venue": "Plaça d'Ermengarda",
-      "start_time": "18:00",
-      "price": "10 € online · 12 € el mateix dia",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
-      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
-      "id": "2026-12-19-18-00-quines-nadalenques-centre-fraternal-palafrugell",
-      "title": "Quines Nadalenques del Centre Fraternal",
-      "date": "2026-12-19",
-      "venue": "INS Frederic Martí i Carreras",
-      "start_time": "18:00",
-      "description": "També 20, 25, 26, 27/12 i 1, 3, 6/1 a les 18 h.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
-      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
-      "id": "2026-12-20-12-00-neu-de-nadal-kali-teatre-palafrugell",
-      "title": "Neu de Nadal (Kali Teatre)",
-      "date": "2026-12-20",
-      "venue": "TeMePé",
-      "start_time": "12:00",
-      "price": "Gratuït amb reserva",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
-      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
-      "id": "2026-12-24-11-30-fum-fum-jazz-palafrugell",
-      "title": "Concert FUM! FUM! JAZZ!",
-      "date": "2026-12-24",
-      "venue": "Plaça Nova",
-      "start_time": "11:30",
-      "price": "Gratuït",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
-      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
-      "id": "2026-12-27-13-00-the-rock-n-roll-brothers-palafrugell",
-      "title": "The Rock'n Roll Brothers en concert",
-      "date": "2026-12-27",
-      "venue": "Plaça Nova",
-      "start_time": "13:00",
-      "artists": [
-        "The Rock'n Roll Brothers"
-      ],
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
-      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
-      "id": "2026-12-31-23-30-campanades-cap-d-any-dj-marc-dunjo-palafrugell",
-      "title": "Campanades de Cap d'Any amb DJ Marc Dunjó",
-      "date": "2026-12-31",
-      "venue": "Plaça de l'Església",
-      "start_time": "23:30",
-      "artists": [
-        "DJ Marc Dunjó"
-      ],
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
-      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
-      "id": "2027-01-01-07-00-primera-sortida-de-sol-del-2027-palafrugell",
-      "title": "Primera sortida de sol del 2027: sardanes i xocolata",
-      "date": "2027-01-01",
-      "venue": "Far de Sant Sebastià",
-      "start_time": "07:00",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
-      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
-      "id": "2027-01-01-12-00-primer-bany-solidari-llafranc-palafrugell",
-      "title": "Primer bany solidari de l'any",
-      "date": "2027-01-01",
-      "venue": "Platja de Llafranc",
-      "start_time": "12:00",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
-      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
-      "id": "2027-01-02-22-00-quina-festa-centre-fraternal-palafrugell",
-      "title": "Quina Festa del Centre Fraternal",
-      "date": "2027-01-02",
-      "venue": "INS Frederic Martí i Carreras",
-      "start_time": "22:00",
-      "price": "Anticipades a centrefraternal.cat",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
-      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
-      "id": "2027-01-05-17-30-cavalcada-de-reis-palafrugell",
-      "title": "Cavalcada de Reis",
-      "date": "2027-01-05",
-      "venue": "Carrers de Palafrugell (final al TeMePé)",
-      "start_time": "17:30",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
-      "source_label": "Nadal a Palafrugell 2026 (Ajuntament)",
-      "id": "2027-01-05-18-00-arribada-dels-reis-en-barca-llafranc-palafrugell",
-      "title": "Arribada dels Reis en barca + xocolatada",
-      "date": "2027-01-05",
-      "venue": "Port de Llafranc",
-      "start_time": "18:00",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2026-12-31-nit-cap-d-any-la-revo-club-tennis-girona",
-      "title": "Cap d'Any a La Revo: sopar de gala i festa DJ",
-      "date": "2026-12-31",
-      "venue": "Club Tennis Girona (La Revo)",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "source_url": "https://www.larevogirona.com/en/new-years-eve-girona-dinner-party/",
-      "source_label": "larevogirona.com",
-      "price": "115 €",
-      "artists": [
-        "DJ Vangelderen"
-      ],
-      "description": "Sopar de gala, raïm, cotilló i festa amb DJ fins a les 2 h.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04",
-      "time_label": "Nit"
-    },
-    {
-      "id": "2026-12-31-nit-nochevieja-gran-casino-costa-brava-lloret-de-mar",
-      "title": "Nochevieja al Gran Casino Costa Brava",
-      "date": "2026-12-31",
-      "venue": "Gran Casino Costa Brava",
-      "municipality": "Lloret de Mar",
-      "comarca": "Selva",
-      "source_url": "https://gccb.com/producto/nochevieja-2026/",
-      "source_label": "gccb.com",
-      "price": "Des de 99 €",
-      "description": "Sopar de gala, música en directe, raïm i ressopó.",
-      "status": "confirmed",
-      "checked_on": "2026-12-04",
-      "time_label": "Nit"
-    },
-    {
-      "venue": "Ultraclub Millennium",
-      "municipality": "Sils",
-      "comarca": "Selva",
-      "source_url": "https://xceed.me/es/girona/events",
-      "source_label": "Xceed",
-      "id": "2026-12-05-23-59-pijamada-by-juicy-millennium-sils",
-      "title": "Pijamada by Juicy",
-      "date": "2026-12-05",
-      "start_time": "23:59",
-      "artists": [
-        "AARPA"
-      ],
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "venue": "Ultraclub Millennium",
-      "municipality": "Sils",
-      "comarca": "Selva",
-      "source_url": "https://xceed.me/es/girona/events",
-      "source_label": "Xceed",
-      "id": "2026-12-07-22-00-20e-aniversari-madhouse-millennium-sils",
-      "title": "20è aniversari Madhouse",
-      "date": "2026-12-07",
-      "start_time": "22:00",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
-    },
-    {
-      "venue": "Ultraclub Millennium",
-      "municipality": "Sils",
-      "comarca": "Selva",
-      "source_url": "https://xceed.me/es/girona/events",
-      "source_label": "Xceed",
-      "id": "2026-12-19-23-59-m-twenty-one-la-ultima-del-ano-whynot-sils",
-      "title": "M. Twenty One · La última del año (Sala WhyNot)",
-      "date": "2026-12-19",
-      "start_time": "23:59",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
     }
   ]
 }
