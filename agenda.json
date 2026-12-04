@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T19:29:31Z",
+  "updated_at": "2026-12-04T19:31:58Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -1095,7 +1095,7 @@
     },
     {
       "id": "2026-12-05-18-00-el-palmeo-platja-d-aro",
-      "title": "El Palmeo",
+      "title": "El Palmeo · Festival Flamenco",
       "date": "2026-12-05",
       "venue": "Zsa Zsa",
       "municipality": "Platja d'Aro",
@@ -1103,11 +1103,17 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/p/DgDQ0yns4Tg/",
       "source_label": "@elpalmeofestival",
-      "checked_on": "2026-12-02",
-      "start_time": "18:00",
-      "artists": "Flamenc, rumba, afrohouse i techno",
-      "end_time": "23:45",
-      "price": "15 €"
+      "checked_on": "2026-12-04",
+      "start_time": "17:30",
+      "artists": [
+        "Cristina Pareja",
+        "Pepe Semilla",
+        "DJ Ángel",
+        "Alba Flores (bailaora)"
+      ],
+      "end_time": "23:00",
+      "price": "15 €",
+      "description": "Flamenc, techno i afro house."
     },
     {
       "id": "2026-12-05-18-00-plastics-vinils-girona",
