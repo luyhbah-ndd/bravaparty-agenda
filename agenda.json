@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T19:48:46Z",
+  "updated_at": "2026-12-04T19:51:06Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -3479,10 +3479,10 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/p/DgaeA-4tiGr/",
       "source_label": "@massorrer",
-      "checked_on": "2026-12-03",
+      "checked_on": "2026-12-04",
       "start_time": "17:00",
       "end_time": "02:30",
-      "artists": "Cantada per 31fam_ · hosted by Andreu Juanola",
+      "artists": "Cantada per 31FAM · hosted by Andreu Juanola · afterquina: Jor-B i Ruggy",
       "price": "Reserva de taula"
     },
     {
@@ -4655,6 +4655,23 @@
       "start_time": "23:00",
       "status": "confirmed",
       "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2026-12-05-nit-candela-by-velcro-dj-palafrugell",
+      "title": "Candela by Velcro DJ: indie & electro",
+      "date": "2026-12-05",
+      "venue": "Candela & Bar",
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/candelapalafrugell/",
+      "source_label": "@candelapalafrugell (story)",
+      "artists": [
+        "Velcro DJ"
+      ],
+      "description": "Amb La Liada Costa Brava.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit"
     }
   ]
 }
