@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T19:14:19Z",
+  "updated_at": "2026-12-04T19:14:56Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -4301,6 +4301,104 @@
       "status": "confirmed",
       "checked_on": "2026-12-04",
       "time_label": "Nit"
+    },
+    {
+      "municipality": "Vilobí d'Onyar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/p/Dgfx1VCCdez/",
+      "source_label": "@festesmajors",
+      "id": "2026-12-05-18-00-ball-infantil-festa-major-vilobi-d-onyar",
+      "title": "Festa Major: ball infantil amb Pau Morales i Santi Fontclara",
+      "date": "2026-12-05",
+      "venue": "Pavelló",
+      "start_time": "18:00",
+      "end_time": "19:00",
+      "artists": [
+        "Pau Morales",
+        "Santi Fontclara"
+      ],
+      "description": "Inflables i jocs des de les 16 h; butifarrada popular a partir de les 19 h.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Vilobí d'Onyar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/p/Dgfx1VCCdez/",
+      "source_label": "@festesmajors",
+      "id": "2026-12-06-17-00-ball-duet-dava-festa-major-vilobi-d-onyar",
+      "title": "Festa Major: ball amb Duet Dava",
+      "date": "2026-12-06",
+      "venue": "Vilobí d'Onyar",
+      "start_time": "17:00",
+      "artists": [
+        "Duet Dava"
+      ],
+      "description": "Al matí (des de les 9 h) concentració de cotxes clàssics.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Vilobí d'Onyar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/p/Dgfx1VCCdez/",
+      "source_label": "@festesmajors",
+      "id": "2026-12-07-21-00-sopar-popular-all-the-covers-band-vilobi-d-onyar",
+      "title": "Festa Major: sopar popular + All The Covers Band",
+      "date": "2026-12-07",
+      "venue": "Poliesportiu de Sant Dalmai",
+      "start_time": "21:00",
+      "artists": [
+        "All The Covers Band"
+      ],
+      "price": "Adult 23 € · infantil 12 €",
+      "description": "Sopar popular i després concert d'All The Covers Band (Albert Martínez i Xavi Viñas).",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Vilobí d'Onyar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/p/Dgfx1VCCdez/",
+      "source_label": "@festesmajors",
+      "id": "2026-12-08-10-30-cercavila-de-gegants-i-vermut-festa-major-vilobi-d-onyar",
+      "title": "Festa Major: cercavila de gegants i vermut final",
+      "date": "2026-12-08",
+      "venue": "Vilobí d'Onyar",
+      "start_time": "10:30",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2027-01-01-00-30-cap-d-any-2027-lux-girona",
+      "title": "Cap d'Any 2027 a Lux",
+      "date": "2027-01-01",
+      "venue": "Lux Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/p/Dgh6HPIsO-5/",
+      "source_label": "@luxgirona",
+      "start_time": "00:30",
+      "artists": [
+        "Driss Music"
+      ],
+      "description": "Nit del 31/12, de 00:30 fins a tancar. C/ Figuerola 50.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2027-01-30-tot-el-dia-fins-al-10-2-carnaval-de-platja-d-aro",
+      "title": "50è Carnaval de Platja d'Aro",
+      "date": "2027-01-30",
+      "venue": "Platja d'Aro",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/DghfCMpOAw2/",
+      "source_label": "@femplatjadaro",
+      "time_label": "Tot el dia",
+      "description": "Del 30 de gener al 10 de febrer.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     }
   ]
 }
