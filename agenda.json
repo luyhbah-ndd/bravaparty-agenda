@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T00:13:12Z",
+  "updated_at": "2026-12-04T00:25:32Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -1566,8 +1566,8 @@
       "time_label": "Nit"
     },
     {
-      "id": "2026-12-05-nit-entredoscuerdas-girona",
-      "title": "Entredoscuerdas",
+      "id": "2026-12-05-19-00-tapeo-rumbero-entredoscuerdas-girona",
+      "title": "Tapeo Rumbero amb Entredoscuerdas",
       "date": "2026-12-05",
       "venue": "Cerveseria del Barri Vell",
       "municipality": "Girona",
@@ -1575,8 +1575,11 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/cerveseria.barrivell/",
       "source_label": "@cerveseria.barrivell",
-      "checked_on": "2026-12-02",
-      "time_label": "Nit"
+      "checked_on": "2026-12-04",
+      "start_time": "19:00",
+      "artists": [
+        "Entredoscuerdas"
+      ]
     },
     {
       "id": "2026-12-05-nit-toni-torrico-cadaques",
@@ -2297,7 +2300,7 @@
     },
     {
       "id": "2026-12-07-nit-laboratorio-makina-empuriabrava",
-      "title": "Laboratorio Makina",
+      "title": "Laboratorio Makina · 1r aniversari",
       "date": "2026-12-07",
       "venue": "Sikim",
       "municipality": "Empuriabrava",
@@ -2307,7 +2310,7 @@
       "price": "Entrada gratis · +18",
       "source_url": "https://www.instagram.com/stories/sikim_empuriabrava/",
       "source_label": "@sikim_empuriabrava",
-      "checked_on": "2026-12-03"
+      "checked_on": "2026-12-04"
     },
     {
       "id": "2026-12-08-11-00-expo-100-municipis-castell-de-calonge",
@@ -3819,6 +3822,48 @@
       "checked_on": "2026-12-04",
       "time_label": "Nit",
       "description": "Campanades pirotècniques, espectacle de drons i festa popular a la plaça Frederic Rahola per rebre el 2027."
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2026-12-04-nit-ustedes-eligen-sixnine69-girona",
+      "title": "Ustedes Eligen (sorteig)",
+      "date": "2026-12-04",
+      "venue": "Discoteca SIXNINE69",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/sixnine69_club_girona/",
+      "source_label": "@sixnine69_club_girona (story)",
+      "time_label": "Nit",
+      "description": "Divendres amb sorteig: el públic vota el premi (patinet o tele de 65\")."
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2026-12-04-tot-el-dia-fins-al-6-12-open-studios-les-muses-l-escala",
+      "title": "Open Studios · Les Muses",
+      "date": "2026-12-04",
+      "venue": "Les Muses (diversos tallers)",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/lesmuses_lescala/",
+      "source_label": "@lesmuses_lescala (story)",
+      "time_label": "Tot el dia",
+      "description": "4, 5 i 6 de desembre: tallers d'artistes oberts dins del festival Les Muses."
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "id": "2026-12-05-tot-el-dia-mercat-solidari-de-nadal-peratallada",
+      "title": "Mercat Solidari de Nadal de Peratallada",
+      "date": "2026-12-05",
+      "venue": "L'arbreda",
+      "municipality": "Peratallada (Forallac)",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/DgcWdKyxiyH/",
+      "source_label": "@mercat_nadal_peratallada",
+      "time_label": "Tot el dia",
+      "description": "Mercat solidari amb taller infantil nadalenc tot el dia (COCU Associació Cultural)."
     }
   ]
 }
