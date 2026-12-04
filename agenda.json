@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T19:42:41Z",
+  "updated_at": "2026-12-04T19:48:07Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -4604,6 +4604,21 @@
       "status": "confirmed",
       "checked_on": "2026-12-04",
       "time_label": "Nit"
+    },
+    {
+      "id": "2027-01-01-00-30-revetlla-de-cap-d-any-replay-banyoles",
+      "title": "Revetlla de Cap d'Any a Replay",
+      "date": "2027-01-01",
+      "venue": "Replay Disco",
+      "municipality": "Banyoles",
+      "comarca": "Pla de l'Estany",
+      "source_url": "https://www.instagram.com/replaybanyoles/",
+      "source_label": "@replaybanyoles (story)",
+      "start_time": "00:30",
+      "price": "Anticipada 15 € a la sala (entrada + consumició + regal de Cap d'Any)",
+      "description": "Nit del 31/12.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     }
   ]
 }
