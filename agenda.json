@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T19:36:11Z",
+  "updated_at": "2026-12-04T19:37:01Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -540,7 +540,10 @@
       "source_label": "Cens BravaParty",
       "checked_on": "2026-12-02",
       "start_time": "23:30",
-      "price": "Gratis"
+      "price": "Entrada gratuïta · +18",
+      "artists": [
+        "Luis de Frutos"
+      ]
     },
     {
       "id": "2026-12-04-23-30-especial-sopars-d-empresa-figueres",
@@ -2046,8 +2049,12 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/bravaparty/",
       "source_label": "Cens BravaParty",
-      "checked_on": "2026-12-02",
-      "start_time": "19:00"
+      "checked_on": "2026-12-04",
+      "start_time": "19:00",
+      "artists": [
+        "DJ Javi FM"
+      ],
+      "price": "12 € (reserva per WhatsApp)"
     },
     {
       "id": "2026-12-06-19-00-quina-cabanes",
