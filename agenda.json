@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T20:57:29Z",
+  "updated_at": "2026-12-04T22:05:40Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -4905,7 +4905,12 @@
       "source_url": "https://xceed.me/pt/girona/event/31-12-cap-dany-millennium-2027/251036",
       "source_label": "Xceed",
       "time_label": "Després de les campanades",
-      "description": "Nit de Cap d'Any (31/12) al Millennium. Entrades a Xceed."
+      "description": "Nit del 31/12 a la sala principal (la sala WhyNot fa Cap d'Any 80s-90s-2000s). Entrades a Xceed.",
+      "start_time": "23:59",
+      "artists": [
+        "AARPA",
+        "Dani Pintado"
+      ]
     },
     {
       "id": "2027-01-02-18-00-cayena-l-estartit",
@@ -5556,6 +5561,39 @@
       "start_time": "18:00",
       "status": "confirmed",
       "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2026-12-31-nit-cap-d-any-la-revo-club-tennis-girona",
+      "title": "Cap d'Any a La Revo: sopar de gala i festa DJ",
+      "date": "2026-12-31",
+      "venue": "Club Tennis Girona (La Revo)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.larevogirona.com/en/new-years-eve-girona-dinner-party/",
+      "source_label": "larevogirona.com",
+      "price": "115 €",
+      "artists": [
+        "DJ Vangelderen"
+      ],
+      "description": "Sopar de gala, raïm, cotilló i festa amb DJ fins a les 2 h.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit"
+    },
+    {
+      "id": "2026-12-31-nit-nochevieja-gran-casino-costa-brava-lloret-de-mar",
+      "title": "Nochevieja al Gran Casino Costa Brava",
+      "date": "2026-12-31",
+      "venue": "Gran Casino Costa Brava",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "source_url": "https://gccb.com/producto/nochevieja-2026/",
+      "source_label": "gccb.com",
+      "price": "Des de 99 €",
+      "description": "Sopar de gala, música en directe, raïm i ressopó.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit"
     }
   ]
 }
