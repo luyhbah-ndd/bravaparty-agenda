@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T19:56:44Z",
+  "updated_at": "2026-12-04T20:31:18Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -4991,6 +4991,76 @@
       "status": "confirmed",
       "checked_on": "2026-12-04",
       "time_label": "Nit"
+    },
+    {
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-figueres/272035",
+      "source_label": "surtdecasa.cat · Nadal a Figueres",
+      "id": "2026-12-14-tot-el-dia-fins-al-6-1-gran-pista-de-gel-natural-figueres",
+      "title": "Gran pista de gel natural",
+      "date": "2026-12-14",
+      "venue": "Plaça Josep Pla (davant del Teatre El Jardí)",
+      "time_label": "Tot el dia",
+      "description": "Del 14 de desembre al 6 de gener. Novetat del Nadal a Figueres.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-figueres/272035",
+      "source_label": "surtdecasa.cat · Nadal a Figueres",
+      "id": "2026-12-23-17-30-gran-tio-de-nadal-figueres",
+      "title": "Gran Tió de Nadal",
+      "date": "2026-12-23",
+      "venue": "Plaça de l'Ajuntament",
+      "start_time": "17:30",
+      "price": "Gratuït",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-figueres/272035",
+      "source_label": "surtdecasa.cat · Nadal a Figueres",
+      "id": "2027-01-03-18-00-el-primer-nadal-dels-pastors-figueres",
+      "title": "El Primer Nadal dels Pastors",
+      "date": "2027-01-03",
+      "venue": "Teatre Municipal El Jardí",
+      "start_time": "18:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-figueres/272035",
+      "source_label": "surtdecasa.cat · Nadal a Figueres",
+      "id": "2027-01-05-19-00-gran-cavalcada-de-reis-figueres",
+      "title": "Gran Cavalcada de Reis",
+      "date": "2027-01-05",
+      "venue": "Carrers de Figueres",
+      "start_time": "19:00",
+      "price": "Gratuït",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2026-12-22-tot-el-dia-fins-al-6-1-pista-de-gel-de-girona",
+      "title": "Pista de gel de Girona",
+      "date": "2026-12-22",
+      "venue": "Palau de Fires",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/pista-de-gel-de-girona/272004",
+      "source_label": "surtdecasa.cat",
+      "time_label": "Tot el dia",
+      "price": "12 € l'hora de patinatge · tobogan de trineu 4 € (4 baixades)",
+      "description": "Del 22/12 al 6/1, de 10 a 21 h (24 i 31/12 fins a les 19 h; tancat el 25/12; 1 i 6/1 de 16 a 21 h; 5/1 de 10 a 14 h). Pista coberta de 800 m². Cal portar guants.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
     }
   ]
 }
