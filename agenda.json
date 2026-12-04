@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T19:29:00Z",
+  "updated_at": "2026-12-04T19:29:31Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -4492,6 +4492,33 @@
       "artists": [
         "Lluís Coloma & His Musical Troupe XL"
       ],
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "source_label": "@culturablanes",
+      "id": "2026-12-13-17-30-neu-de-nadal-kali-teatre-blanes",
+      "title": "Neu de Nadal (Kali Teatre): contes i pallassos",
+      "date": "2026-12-13",
+      "venue": "Teatre de Blanes",
+      "start_time": "17:30",
+      "price": "8 €",
+      "source_url": "https://www.instagram.com/p/DghoSL5RKfJ/",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "source_label": "@culturablanes",
+      "id": "2026-12-20-12-30-concert-de-nadal-banda-cobla-blanes",
+      "title": "Concert de Nadal de la Banda-Cobla del Col·legi Santa Maria",
+      "date": "2026-12-20",
+      "venue": "Davant de l'Ajuntament",
+      "start_time": "12:30",
+      "source_url": "https://www.instagram.com/p/DgiCg_XOrcr/",
       "status": "confirmed",
       "checked_on": "2026-12-04"
     }
