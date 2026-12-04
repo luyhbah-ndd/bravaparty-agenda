@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T19:48:07Z",
+  "updated_at": "2026-12-04T19:48:46Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -1518,8 +1518,12 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/bravaparty/",
       "source_label": "Cens BravaParty",
-      "checked_on": "2026-12-02",
-      "start_time": "23:00"
+      "checked_on": "2026-12-04",
+      "start_time": "23:00",
+      "end_time": "03:00",
+      "artists": [
+        "DJ Lea"
+      ]
     },
     {
       "id": "2026-12-05-nit-toni-torrico-cadaques",
@@ -4617,6 +4621,38 @@
       "start_time": "00:30",
       "price": "Anticipada 15 € a la sala (entrada + consumició + regal de Cap d'Any)",
       "description": "Nit del 31/12.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "venue": "L'Antic Pub Musical",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/pub_lantic/",
+      "source_label": "@pub_lantic (story)",
+      "end_time": "03:00",
+      "id": "2026-12-04-23-00-dj-b-marshall-l-antic-l-escala",
+      "title": "DJ B.Marshall",
+      "date": "2026-12-04",
+      "start_time": "23:00",
+      "artists": [
+        "DJ B.Marshall"
+      ],
+      "description": "C/ de la Torre 50.",
+      "status": "confirmed",
+      "checked_on": "2026-12-04"
+    },
+    {
+      "venue": "L'Antic Pub Musical",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/pub_lantic/",
+      "source_label": "@pub_lantic (story)",
+      "end_time": "03:00",
+      "id": "2026-12-06-23-00-tu-tries-la-musica-l-antic-l-escala",
+      "title": "Tu tries la música",
+      "date": "2026-12-06",
+      "start_time": "23:00",
       "status": "confirmed",
       "checked_on": "2026-12-04"
     }
