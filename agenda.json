@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-04T19:51:06Z",
+  "updated_at": "2026-12-04T19:56:44Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -2665,8 +2665,8 @@
       "venue": "Lux Girona",
       "municipality": "Girona",
       "comarca": "Gironès",
-      "source_url": "https://www.instagram.com/luxgirona/",
-      "source_label": "@luxgirona (story)",
+      "source_url": "https://www.instagram.com/p/DgidsVZjpLe/",
+      "source_label": "@luxuniversitari",
       "artists": [
         "DJ Driss",
         "DJ Mermix"
@@ -4706,8 +4706,8 @@
       "venue": "Replay Disco",
       "municipality": "Banyoles",
       "comarca": "Pla de l'Estany",
-      "source_url": "https://www.instagram.com/replaybanyoles/",
-      "source_label": "@replaybanyoles (story)",
+      "source_url": "https://www.instagram.com/p/DgiaN7doYlH/",
+      "source_label": "@replaybanyoles",
       "start_time": "00:30",
       "price": "Anticipada 15 € a la sala (entrada + consumició + regal de Cap d'Any)",
       "description": "Nit del 31/12.",
@@ -4954,6 +4954,23 @@
       "artists": [
         "Niña Coyote eta Chico Tornado"
       ],
+      "status": "confirmed",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit"
+    },
+    {
+      "id": "2026-12-17-nit-eze-lux-universitari-girona",
+      "title": "EZE a Lux Universitari",
+      "date": "2026-12-17",
+      "venue": "Lux Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/p/DgiZbYcRmXV/",
+      "source_label": "@luxuniversitari",
+      "artists": [
+        "EZE"
+      ],
+      "description": "Dijous universitari. C/ Figuerola 50. Reserves VIP: 670 05 54 80.",
       "status": "confirmed",
       "checked_on": "2026-12-04",
       "time_label": "Nit"
