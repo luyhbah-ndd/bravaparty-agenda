@@ -829,7 +829,7 @@
     },
     {
       "id": "2026-12-05-nit-babylon-group-girona",
-      "title": "Babylon Group",
+      "title": "Babylon Party House",
       "date": "2026-12-05",
       "venue": "El Club",
       "municipality": "Girona",
@@ -837,11 +837,12 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/stories/elclubgirona/",
       "source_label": "@elclubgirona",
-      "checked_on": "2026-12-02",
-      "artists": "Telastika, Alex VA, Kike Guardiola b2b Kalel",
-      "start_time": "00:00",
-      "end_time": "06:00",
-      "price": "Guest list fins a les 2 h"
+      "checked_on": "2026-12-05",
+      "artists": "Kalel b2b Kike Guardiola, Alex Va, Telästika, Alex Va b2b Telästika",
+      "start_time": "00:30",
+      "end_time": "05:45",
+      "price": "Guest list fins a les 2 h",
+      "description": "Horaris: 00:30 Kalel b2b Kike Guardiola · 02:00 Alex Va · 03:30 Telästika · 05:00 Alex Va b2b Telästika (fins a les 05:45)."
     },
     {
       "id": "2026-12-05-00-30-la-mona-salt",
