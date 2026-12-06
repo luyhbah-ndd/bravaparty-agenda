@@ -3587,6 +3587,20 @@
       ]
     },
     {
+      "id": "2026-12-12-18-00-expo-100-municipis-castell-de-calonge",
+      "title": "Exposició fotogràfica: els 100 municipis més petits de Catalunya",
+      "date": "2026-12-12",
+      "start_time": "18:00",
+      "end_time": "20:00",
+      "venue": "Castell de Calonge",
+      "municipality": "Calonge i Sant Antoni",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/DgcfELeg8ql/",
+      "source_label": "@ajcalongeisantantoni",
+      "status": "confirmed",
+      "checked_on": "2026-12-06"
+    },
+    {
       "id": "2026-12-12-19-00-nacion-funk-allstars-koko-jean-davis-girona",
       "title": "Nación Funk Allstars ft. Koko-Jean Davis: Soulful Christmas",
       "date": "2026-12-12",
@@ -3850,6 +3864,20 @@
       "start_time": "10:00",
       "end_time": "13:00",
       "description": "Cos, comunitat i territori. No cal experiència en dansa. Més info: espaialcos.com"
+    },
+    {
+      "id": "2026-12-13-11-00-expo-100-municipis-castell-de-calonge",
+      "title": "Exposició fotogràfica: els 100 municipis més petits de Catalunya",
+      "date": "2026-12-13",
+      "start_time": "11:00",
+      "end_time": "13:00",
+      "venue": "Castell de Calonge",
+      "municipality": "Calonge i Sant Antoni",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/DgcfELeg8ql/",
+      "source_label": "@ajcalongeisantantoni",
+      "status": "confirmed",
+      "checked_on": "2026-12-06"
     },
     {
       "id": "2026-12-13-17-00-pastorets-infantils-les-tradicions-del-nadal-pals",
