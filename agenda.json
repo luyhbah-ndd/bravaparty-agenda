@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-06T12:41:42Z",
+  "updated_at": "2026-12-06T23:50:41Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -7067,6 +7067,160 @@
       "description": "Rhythm & blues i acrobàcies. Entrades a blackmusicfestival.com.",
       "status": "confirmed",
       "checked_on": "2026-12-06"
+    },
+    {
+      "venue": "Kandinsky Lounge Club",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/DgnKlMaMDo7/",
+      "source_label": "@kandinskyloungeclub",
+      "time_label": "Nit",
+      "id": "2026-12-12-nit-dj-satox-kandinsky-figueres",
+      "title": "DJ Satox",
+      "date": "2026-12-12",
+      "artists": [
+        "DJ Satox"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "venue": "Kandinsky Lounge Club",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/DgnKlMaMDo7/",
+      "source_label": "@kandinskyloungeclub",
+      "time_label": "Nit",
+      "id": "2026-12-19-nit-dj-virus-adams-kevin-black-kandinsky-figueres",
+      "title": "DJ Virus & DJ Adams / DJ Kevin & DJ Black",
+      "date": "2026-12-19",
+      "artists": [
+        "DJ Virus",
+        "DJ Adams",
+        "DJ Kevin",
+        "DJ Black"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "venue": "Kandinsky Lounge Club",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/DgnKlMaMDo7/",
+      "source_label": "@kandinskyloungeclub",
+      "time_label": "Nit",
+      "id": "2026-12-24-nit-navidad-crossover-kandinsky-figueres",
+      "title": "Navidad Crossover",
+      "date": "2026-12-24",
+      "artists": [
+        "DJ Virus",
+        "DJ Adams"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "venue": "Kandinsky Lounge Club",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/DgnKlMaMDo7/",
+      "source_label": "@kandinskyloungeclub",
+      "time_label": "Nit",
+      "id": "2026-12-26-nit-fiesta-latina-kandinsky-figueres",
+      "title": "Fiesta Latina",
+      "date": "2026-12-26",
+      "artists": [
+        "DJ Lao",
+        "William López"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "venue": "Kandinsky Lounge Club",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/DgnKlMaMDo7/",
+      "source_label": "@kandinskyloungeclub",
+      "time_label": "Nit",
+      "id": "2026-12-31-nit-fin-de-ano-kandinsky-figueres",
+      "title": "Fin de Año a Kandinsky",
+      "date": "2026-12-31",
+      "status": "confirmed",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "id": "2026-12-13-18-00-cinema-placido-cassa-de-la-selva",
+      "title": "Cinema: «Plácido» (Berlanga)",
+      "date": "2026-12-13",
+      "start_time": "18:00",
+      "venue": "Sala Centre Recreatiu",
+      "municipality": "Cassà de la Selva",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/p/DgnkMPIm64L/",
+      "source_label": "@ajcassa",
+      "price": "Gratuït",
+      "status": "confirmed",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "id": "2026-12-31-nit-cap-d-any-toxik-parties-sala-del-cel-girona",
+      "title": "Cap d'Any Toxik Parties",
+      "date": "2026-12-31",
+      "time_label": "Nit",
+      "venue": "Sala del Cel + La Paca",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/p/DgnHsoZIUd2/",
+      "source_label": "@toxik_parties",
+      "artists": [
+        "Ixindamix (live)",
+        "Aaron Liberator",
+        "Koko Acid Lab",
+        "Kodi",
+        "Adri Synthetik",
+        "Mutua Frecuencia",
+        "Salva TKN",
+        "Pau Miau",
+        "Djamba & Elektro6",
+        "Noly.Bass.Lab",
+        "Alejo & Sofe"
+      ],
+      "description": "Dues sales fins que es faci de dia. Entrades anticipades a la web de Toxik.",
+      "status": "confirmed",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "id": "2026-12-31-nit-cap-d-any-sassy-social-club-lloret-de-mar",
+      "title": "Cap d'Any a Sassy Social Club",
+      "date": "2026-12-31",
+      "time_label": "Nit",
+      "venue": "Sassy Social Club",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/p/Dgng9W8RFeK/",
+      "source_label": "@sassysocialclub",
+      "description": "Després del raïm. Entrades i reserves VIP a l'enllaç de la bio.",
+      "status": "confirmed",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "id": "2027-05-08-20-00-larkin-poe-girona",
+      "title": "Larkin Poe (Black Music Festival)",
+      "date": "2027-05-08",
+      "start_time": "20:00",
+      "venue": "Auditori de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/p/Dgnjx6MzCdR/",
+      "source_label": "@blackmusicfest",
+      "artists": [
+        "Larkin Poe"
+      ],
+      "description": "Entrades a blackmusicfestival.com.",
+      "status": "confirmed",
+      "checked_on": "2026-12-07"
     }
   ]
 }
