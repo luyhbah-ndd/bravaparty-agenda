@@ -1306,6 +1306,21 @@
       "checked_on": "2026-12-04"
     },
     {
+      "id": "2026-12-05-18-00-visita-guiada-llums-de-nadal-dalinians-figueres",
+      "title": "Visita guiada: llums de Nadal dalinians",
+      "date": "2026-12-05",
+      "venue": "Casa Natal Dalí (centre històric)",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DgZgDopCGeK/",
+      "source_label": "@casanataldali",
+      "checked_on": "2026-12-05",
+      "start_time": "18:00",
+      "price": "3-6 € (gratis menors d'11 anys)",
+      "description": "Recorregut d'1 h 30 pels 12 models de llums inspirats en les postals de Nadal de Dalí."
+    },
+    {
       "id": "2026-12-05-18-30-vespreig-millenni-l-salt",
       "title": "Vespreig Millenni@l",
       "date": "2026-12-05",
@@ -2463,6 +2478,21 @@
       "checked_on": "2026-12-02"
     },
     {
+      "id": "2026-12-07-18-00-visita-guiada-llums-de-nadal-dalinians-figueres",
+      "title": "Visita guiada: llums de Nadal dalinians",
+      "date": "2026-12-07",
+      "venue": "Casa Natal Dalí (centre històric)",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DgZgDopCGeK/",
+      "source_label": "@casanataldali",
+      "checked_on": "2026-12-05",
+      "start_time": "18:00",
+      "price": "3-6 € (gratis menors d'11 anys)",
+      "description": "Recorregut d'1 h 30 pels 12 models de llums inspirats en les postals de Nadal de Dalí."
+    },
+    {
       "id": "2026-12-07-19-00-l-olivia-i-el-terratremol-invisible-la-bisbal-d-emporda",
       "title": "«L'Olívia i el terratrèmol invisible»",
       "date": "2026-12-07",
@@ -2630,6 +2660,22 @@
       "source_url": "https://www.instagram.com/p/DgiBVcnjXMm/",
       "source_label": "@capdecreusclub (Can Shelabi)",
       "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2026-12-07-23-30-dj-carrasco-la-sonora-figueres",
+      "title": "DJ Carrasco",
+      "date": "2026-12-07",
+      "start_time": "23:30",
+      "venue": "La Sonora",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "artists": "DJ Carrasco",
+      "price": "Gratis",
+      "description": "Nit de dilluns, vigília de la Puríssima. Ronda Sud, 17.",
+      "source_url": "https://www.instagram.com/p/Dgk3d9cBa8u/",
+      "source_label": "@lasonoradefigueres",
+      "checked_on": "2026-12-06"
     },
     {
       "id": "2026-12-07-nit-gib-s-obert-pel-pont-de-la-purissima-platja-d-aro",
@@ -5723,36 +5769,6 @@
       "status": "confirmed",
       "checked_on": "2026-12-04",
       "time_label": "Nit"
-    },
-    {
-      "id": "2026-12-05-18-00-visita-guiada-llums-de-nadal-dalinians-figueres",
-      "title": "Visita guiada: llums de Nadal dalinians",
-      "date": "2026-12-05",
-      "venue": "Casa Natal Dalí (centre històric)",
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DgZgDopCGeK/",
-      "source_label": "@casanataldali",
-      "checked_on": "2026-12-05",
-      "start_time": "18:00",
-      "price": "3-6 € (gratis menors d'11 anys)",
-      "description": "Recorregut d'1 h 30 pels 12 models de llums inspirats en les postals de Nadal de Dalí."
-    },
-    {
-      "id": "2026-12-07-18-00-visita-guiada-llums-de-nadal-dalinians-figueres",
-      "title": "Visita guiada: llums de Nadal dalinians",
-      "date": "2026-12-07",
-      "venue": "Casa Natal Dalí (centre històric)",
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DgZgDopCGeK/",
-      "source_label": "@casanataldali",
-      "checked_on": "2026-12-05",
-      "start_time": "18:00",
-      "price": "3-6 € (gratis menors d'11 anys)",
-      "description": "Recorregut d'1 h 30 pels 12 models de llums inspirats en les postals de Nadal de Dalí."
     }
   ]
 }
