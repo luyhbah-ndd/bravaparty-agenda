@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: bravaparty-dm-bot
+    runtime: node
+    rootDir: bot
+    branch: bot-dms
+    plan: starter # el pla gratuït s'adorm i ManyChat talla abans que es desperti
+    region: frankfurt
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: BOT_SECRET
+        generateValue: true
+      - key: CLAUDE_MODEL
+        value: claude-haiku-5-5
+      - key: SMTP_HOST
+        value: smtp.gmail.com
+      - key: SMTP_PORT
+        value: "465"
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: LEAD_EMAIL_TO
+        sync: false
