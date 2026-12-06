@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-05T09:20:41Z",
+  "updated_at": "2026-12-06T12:25:41Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -5769,6 +5769,21 @@
       "status": "confirmed",
       "checked_on": "2026-12-04",
       "time_label": "Nit"
+    },
+    {
+      "id": "2026-12-08-18-00-animes-del-pirineu-cassa-de-la-selva",
+      "title": "Concert de Nadal: «Ànimes del Pirineu» amb Lluïsos Cobla",
+      "date": "2026-12-08",
+      "start_time": "18:00",
+      "venue": "Sala Centre Recreatiu",
+      "municipality": "Cassà de la Selva",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/p/DgmmNi9G2GL/",
+      "source_label": "@ajcassa",
+      "price": "10 €",
+      "description": "Música i llegendes inèdites del Pirineu. Entrades a la Sala Galà o a Vivetix.",
+      "status": "confirmed",
+      "checked_on": "2026-12-06"
     }
   ]
 }
