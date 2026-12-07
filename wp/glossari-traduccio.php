@@ -14,7 +14,7 @@ function bravaparty_glossari_protegits() {
         // Comarques i zones
         'Gironès','Baix Empordà','Alt Empordà','Empordà','Selva','la Selva','Pla de l\'Estany','Garrotxa','Ripollès','Cerdanya','Costa Brava','Girona',
         // Alt Empordà
-        'Agullana','Albanyà','l\'Armentera','Avinyonet de Puigventós','Bàscara','Biure','Boadella','Borrassà','Cabanelles','Cabanes','Cadaqués','Cantallops','Capmany','Castelló d\'Empúries','Cistella','Colera','Darnius','l\'Escala','Espolla','el Far d\'Empordà','Figueres','Fortià','Garrigàs','Garriguella','la Jonquera','Lladó','Llançà','Llers','Maçanet de Cabrenys','Masarac','Mollet de Peralada','Navata','Ordis','Palau de Santa Eulàlia','Palau-saverdera','Pau','Pedret i Marzà','Peralada','Pont de Molins','Pontós','Portbou','el Port de la Selva','Rabós','Riumors','Roses','Sant Climent Sescebes','Sant Llorenç de la Muga','Sant Miquel de Fluvià','Sant Mori','Sant Pere Pescador','Santa Llogaia d\'Àlguema','Saus','Camallera','Llampaies','la Selva de Mar','Siurana','Terrades','Torroella de Fluvià','la Vajol','Ventalló','Vilabertran','Viladamat','Vilafant','Vilajuïga','Vilamacolum','Vilamalla','Vilamaniscle','Vilanant','Vila-sacra','Vilaür','Empuriabrava','Sant Martí d\'Empúries','Empúries',
+        'Agullana','Albanyà','l\'Armentera','Avinyonet de Puigventós','Bàscara','Biure','Boadella','Borrassà','Cabanelles','Cabanes','Cadaqués','Cantallops','Capmany','Castelló d\'Empúries','Cistella','Colera','Darnius','l\'Escala','Espolla','el Far d\'Empordà','Figueres','Fortià','Garrigàs','Garriguella','la Jonquera','Lladó','Llançà','Llers','Maçanet de Cabrenys','Masarac','Mollet de Peralada','Navata','Ordis','Palau de Santa Eulàlia','Palau-saverdera','Sant Llorenç','Pau','Pedret i Marzà','Peralada','Pont de Molins','Pontós','Portbou','el Port de la Selva','Rabós','Riumors','Roses','Sant Climent Sescebes','Sant Llorenç de la Muga','Sant Miquel de Fluvià','Sant Mori','Sant Pere Pescador','Santa Llogaia d\'Àlguema','Saus','Camallera','Llampaies','la Selva de Mar','Siurana','Terrades','Torroella de Fluvià','la Vajol','Ventalló','Vilabertran','Viladamat','Vilafant','Vilajuïga','Vilamacolum','Vilamalla','Vilamaniscle','Vilanant','Vila-sacra','Vilaür','Empuriabrava','Sant Martí d\'Empúries','Empúries',
         // Baix Empordà
         'Albons','Begur','Bellcaire d\'Empordà','la Bisbal d\'Empordà','Calonge i Sant Antoni','Calonge','Sant Antoni de Calonge','Castell-Platja d\'Aro','Platja d\'Aro','Castell d\'Aro','s\'Agaró','Colomers','Corçà','Cruïlles','Monells','Foixà','Fontanilles','Forallac','Peratallada','Vulpellac','Garrigoles','Gualta','Jafre','Mont-ras','Palafrugell','Calella de Palafrugell','Llafranc','Tamariu','Palamós','Sant Joan de Palamós','Palau-sator','Pals','Parlavà','la Pera','Regencós','Rupià','Sant Feliu de Guíxols','Santa Cristina d\'Aro','Romanyà de la Selva','Bell-lloc d\'Aro','Solius','Serra de Daró','la Tallada d\'Empordà','Torrent','Torroella de Montgrí','l\'Estartit','Ullà','Ullastret','Ultramort','Vall-llobrega','Verges','Vilopriu','Esclanyà','sa Riera','Aiguablava','sa Tuna','els Masos','Fornells',
         // Gironès
@@ -101,22 +101,28 @@ var prot={};G.p.forEach(function(w){w=w.trim();if(!w)return;prot[w]=1;var c=w.ch
  if(c!==c.toUpperCase())prot[c.toUpperCase()+w.slice(1)]=1;});
 var pk=Object.keys(prot).sort(function(a,b){return b.length-a.length;});
 var B='(?<![\\p{L}\\p{N}·])',A='(?![\\p{L}\\p{N}·])';
-var reP,reT;try{
- reP=new RegExp(B+'('+pk.map(esc).join('|')+')'+A,'gu');
+var reP,reP2,reT;var multi=pk.filter(function(w){return /[\s\-'’]/.test(w);}),single=pk.filter(function(w){return !/[\s\-'’]/.test(w);});try{
+ reP=new RegExp(B+'('+single.map(esc).join('|')+')'+A,'gu');
+ reP2=new RegExp(B+'('+multi.map(esc).join('|')+')'+A,'giu');
  reT=new RegExp(B+'('+Object.keys(G.t).map(esc).join('|')+')'+A,'giu');
 }catch(e){return;}
 var SKIP={SCRIPT:1,STYLE:1,NOSCRIPT:1,TEXTAREA:1,INPUT:1,SELECT:1,OPTION:1,CODE:1,PRE:1,FONT:1,svg:1,SVG:1,TITLE:1};
 function lang(){var m=document.cookie.match(/googtrans=\/[^\/]*\/([^;]+)/);var l=m?decodeURIComponent(m[1]):(document.documentElement.lang||'ca');return l.indexOf('zh')===0?'zh-CN':l.split('-')[0];}
 function cased(src,out){if(src===src.toUpperCase()&&src!==src.toLowerCase())return out.toUpperCase();if(src.charAt(0)!==src.charAt(0).toLowerCase())return out.charAt(0).toUpperCase()+out.slice(1);return out;}
-function termText(span,L){var k=span.getAttribute('data-bp-t'),o=span.getAttribute('data-bp-o'),d=G.t[k]||G.x[k];var v=(d&&L!=='ca'&&d[L])?d[L]:o;span.textContent=G.t[k]?cased(o,v):v;}
+function termText(span,L){var k=span.getAttribute('data-bp-t'),o=span.getAttribute('data-bp-o'),d=G.t[k]||G.x[k];var v=(d&&L!=='ca'&&d[L])?d[L]:o;span.textContent=(span.getAttribute('data-bp-l')||'')+(G.t[k]?cased(o,v):v)+(span.getAttribute('data-bp-r')||'');}
 function blocked(el){return !el||el.closest('.'+NT+',[translate="no"],#wpadminbar,[contenteditable="true"],.gt_switcher_wrapper,.gtranslate_wrapper');}
 function wrapNode(n){var s=n.nodeValue;if(!s||s.length<2||!/\p{L}/u.test(s))return;var par=n.parentNode;if(!par||SKIP[par.nodeName]||blocked(par))return;
- var hits=[];var m;reP.lastIndex=0;while((m=reP.exec(s)))hits.push([m.index,m[0].length,'p',m[0]]);
- reT.lastIndex=0;while((m=reT.exec(s))){var i=m.index,j=i+m[0].length;if(!hits.some(function(h){return i<h[0]+h[1]&&j>h[0];}))hits.push([i,m[0].length,'t',m[0]]);}
+ var hits=[];var m;function ov(i,j){return hits.some(function(h){return i<h[0]+h[1]&&j>h[0];});}
+ reP2.lastIndex=0;while((m=reP2.exec(s)))hits.push([m.index,m[0].length,'p',m[0]]);
+ reP.lastIndex=0;while((m=reP.exec(s))){if(!ov(m.index,m.index+m[0].length))hits.push([m.index,m[0].length,'p',m[0]]);}
+ reT.lastIndex=0;while((m=reT.exec(s))){var i=m.index,j=i+m[0].length;if(!ov(i,j))hits.push([i,m[0].length,'t',m[0]]);}
  if(!hits.length)return;hits.sort(function(a,b){return a[0]-b[0];});
+ /* els espais del voltant van dins el span: el traductor retalla els espais dels seus trossos */
+ var prev=0;hits.forEach(function(h){var a=h[0],b=h[0]+h[1];var lead='',tail='';while(a>prev&&/\s/.test(s.charAt(a-1))){a--;lead=s.charAt(a)+lead;}
+  while(b<s.length&&/\s/.test(s.charAt(b))){tail+=s.charAt(b);b++;}h[0]=a;h[1]=b-a;h[4]=lead;h[5]=tail;prev=b;});
  var f=document.createDocumentFragment(),pos=0,L=lang();
  hits.forEach(function(h){if(h[0]>pos)f.appendChild(document.createTextNode(s.slice(pos,h[0])));var sp=document.createElement('span');sp.className=NT;sp.setAttribute('translate','no');
-  if(h[2]==='t'){sp.setAttribute('data-bp-t',h[3].toLowerCase());sp.setAttribute('data-bp-o',h[3]);termText(sp,L);}else sp.textContent=h[3];
+  if(h[2]==='t'){sp.setAttribute('data-bp-t',h[3].toLowerCase());sp.setAttribute('data-bp-o',h[3]);sp.setAttribute('data-bp-l',h[4]);sp.setAttribute('data-bp-r',h[5]);termText(sp,L);}else sp.textContent=h[4]+h[3]+h[5];
   f.appendChild(sp);pos=h[0]+h[1];});
  if(pos<s.length)f.appendChild(document.createTextNode(s.slice(pos)));par.replaceChild(f,n);}
 function exact(el){if(!el||el.nodeType!==1||el.children.length||el.hasAttribute('data-bp-t'))return;var t=el.textContent.trim();if(!G.x[t]||el.closest('#wpadminbar'))return;
