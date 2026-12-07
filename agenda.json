@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-07T09:03:40Z",
+  "updated_at": "2026-12-07T13:13:36Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -7287,6 +7287,57 @@
         "Larkin Poe"
       ],
       "description": "Entrades a blackmusicfestival.com.",
+      "status": "confirmed",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "id": "2026-12-17-20-00-lucy-poesia-escenica-pals",
+      "title": "«Lucy», poesia escènica",
+      "date": "2026-12-17",
+      "start_time": "20:00",
+      "venue": "Centre Cívic",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/DgpS4hoB2Ax/",
+      "source_label": "@ajuntamentdepals",
+      "artists": [
+        "Ramon Bartrina",
+        "Coral Ríos",
+        "IVVES"
+      ],
+      "price": "Gratuït",
+      "description": "La vida de la Lucy, del món primigeni al present, amb mirada crítica. Organitza el Cercle Creatiu de Pals.",
+      "status": "confirmed",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "id": "2026-12-09-20-00-presentacio-temporada-figueres-cultura",
+      "title": "Presentació de la temporada gener-juny 2027 de Figueres Cultura",
+      "date": "2026-12-09",
+      "start_time": "20:00",
+      "venue": "Auditori dels Caputxins",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/DgpJ4e6ALsW/",
+      "source_label": "@ajfigueres",
+      "price": "Entrada lliure",
+      "description": "Amb acció performativa de Lluís Alabern i refrigeri.",
+      "status": "confirmed",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-nit-dj-buddy-different-pub-empuriabrava",
+      "title": "Dilluns de pont amb DJ Buddy",
+      "date": "2026-12-07",
+      "time_label": "Nit",
+      "venue": "Different Pub",
+      "municipality": "Empuriabrava",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/DgpNV9yqpxh/",
+      "source_label": "@differentempuriabrava",
+      "artists": [
+        "DJ Buddy"
+      ],
       "status": "confirmed",
       "checked_on": "2026-12-07"
     }
