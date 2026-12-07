@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-07T18:19:40Z",
+  "updated_at": "2026-12-07T23:01:07Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -7453,6 +7453,129 @@
       "checked_on": "2026-12-07",
       "start_time": "21:30",
       "description": "Tema propi o versió, guitarra, percussió, veu o poema. Organitza Carlos Kuatro."
+    },
+    {
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_label": "@charleysbar via @arionpda",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "id": "2026-12-07-nit-ultima-nit-del-pont-charleys-bar-platja-d-aro",
+      "title": "Última nit del pont",
+      "date": "2026-12-07",
+      "time_label": "Nit",
+      "venue": "Charley's Bar",
+      "status": "confirmed",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_label": "@skull_bar_rock via @arionpda",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "id": "2026-12-07-nit-super-dilluns-puríssima-skull-bar-platja-d-aro",
+      "title": "Super dilluns de la Puríssima",
+      "date": "2026-12-07",
+      "time_label": "Nit",
+      "venue": "Skull Rock Bar",
+      "status": "confirmed",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_label": "@tamtambar via @arionpda",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "id": "2026-12-07-nit-els-festuks-tamtam-dance-bar-platja-d-aro",
+      "title": "Els Festuks: reguetón hits i Aserejé",
+      "date": "2026-12-07",
+      "time_label": "Nit",
+      "venue": "TamTam Dance Bar",
+      "artists": [
+        "Els Festuks"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_label": "@secretplatjadaro via @arionpda",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "id": "2026-12-07-nit-purissima-anna-c-secret-platja-d-aro",
+      "title": "Puríssima: dilluns amb Anna C.",
+      "date": "2026-12-07",
+      "time_label": "Nit",
+      "venue": "Secret",
+      "artists": [
+        "Anna C."
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_label": "@zsazsadiscotheque via @arionpda",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "id": "2026-12-11-01-00-welcome-x-mas-zsa-zsa-platja-d-aro",
+      "title": "Welcome X-Mas",
+      "date": "2026-12-11",
+      "start_time": "01:00",
+      "venue": "Zsa Zsa",
+      "artists": [
+        "Alecs"
+      ],
+      "description": "Entrades i VIP a zsazsadiscotheque.com.",
+      "status": "confirmed",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_label": "@zsazsadiscotheque via @arionpda",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "id": "2026-12-12-nit-x-mas-with-you-zsa-zsa-platja-d-aro",
+      "title": "X-Mas with you",
+      "date": "2026-12-12",
+      "time_label": "Nit",
+      "venue": "Zsa Zsa",
+      "artists": [
+        "Pucho",
+        "Sanabria"
+      ],
+      "description": "Entrades i VIP a zsazsadiscotheque.com.",
+      "status": "confirmed",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_label": "@elgolfo_foodanddrinks via @arionpda",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "id": "2026-12-31-nit-cap-d-any-el-golfo-platja-d-aro",
+      "title": "Sopar de Cap d'Any amb festa i DJ",
+      "date": "2026-12-31",
+      "time_label": "Nit",
+      "venue": "El Golfo Food & Drinks",
+      "price": "100 €",
+      "description": "Menú de Cap d'Any amb maridatge; cafè, torrons, cotilló, raïm i festa amb DJ.",
+      "status": "confirmed",
+      "checked_on": "2026-12-08"
+    },
+    {
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_label": "@fusionplatjadaro via @arionpda",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "id": "2026-12-31-20-30-new-years-eve-dinner-fusion-platja-d-aro",
+      "title": "New Year's Eve Dinner",
+      "date": "2026-12-31",
+      "start_time": "20:30",
+      "venue": "Fusion World Kitchen",
+      "price": "70 €",
+      "description": "Només amb reserva: 602 422 637.",
+      "status": "confirmed",
+      "checked_on": "2026-12-08"
     }
   ]
 }
