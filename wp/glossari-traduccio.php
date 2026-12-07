@@ -75,7 +75,7 @@ function bravaparty_glossari_titols() {
     // Errors que el traductor fa al <title> (no es pot protegir amb notranslate).
     return apply_filters('bravaparty_glossari_titols', array(
         'es' => array('Gerona' => 'Girona', 'Playa de Aro' => 'Platja d\'Aro', 'Gironés' => 'Gironès', 'Cuáles' => 'Quinas', 'cuáles' => 'quinas', 'Quines' => 'Quinas', 'Mástiles' => 'Pals', 'Higueras' => 'Figueres', 'Castellón' => 'Castelló', 'Vírgenes' => 'Verges', 'y páginas' => 'y planes', 'llanuras' => 'planes', 'Pastorcillos' => 'Pastorets'),
-        'en' => array('Gerona' => 'Girona', 'Playa de Aro' => 'Platja d\'Aro'),
+        'en' => array('Gerona' => 'Girona', 'Playa de Aro' => 'Platja d\'Aro', 'Christmas Quines' => 'Christmas bingo', 'Quines' => 'Bingo', 'Quinas' => 'Bingo'),
     ));
 }
 
@@ -148,7 +148,7 @@ function markEs(root){var sel='article, .entry-content, .entry-title, .page-titl
 function applyEs(L){document.querySelectorAll('[data-bp-es="1"]').forEach(function(el){if(L==='es'){el.classList.add(NT);el.setAttribute('translate','no');el.setAttribute('data-bp-esnt','1');}
  else if(el.hasAttribute('data-bp-esnt')){el.classList.remove(NT);el.removeAttribute('translate');el.removeAttribute('data-bp-esnt');}});}
 function relang(){var L=lang();applyEs(L);document.querySelectorAll('[data-bp-t]').forEach(function(s){termText(s,L);});fixTitle();}
-var lastT='';function fixTitle(){var L=lang(),m=G.h[L];if(!m)return;var t=document.title,o=t;Object.keys(m).forEach(function(k){t=t.split(k).join(m[k]);});if(t!==o){lastT=t;document.title=t;}}
+var lastT='';function fixTitle(){if(!/translated-(ltr|rtl)/.test(document.documentElement.className))return;var L=lang(),m=G.h[L];if(!m)return;var t=document.title,o=t;Object.keys(m).forEach(function(k){t=t.split(k).join(m[k]);});if(t!==o){lastT=t;document.title=t;}}
 function start(){markEs(document.body);applyEs(lang());scan(document.body);relang();
  new MutationObserver(function(ms){ms.forEach(function(r){r.addedNodes.forEach(function(a){if(a.nodeType===1&&(a.nodeName==='FONT'||a.classList.contains(NT)))return;if(a.nodeType===1){markEs(a);applyEs(lang());}scan(a);});});}).observe(document.body,{childList:true,subtree:true});
  new MutationObserver(relang).observe(document.documentElement,{attributes:true,attributeFilter:['lang','class']});
