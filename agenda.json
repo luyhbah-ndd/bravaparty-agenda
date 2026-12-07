@@ -4626,7 +4626,7 @@
     },
     {
       "id": "2026-12-19-nit-dark-club-romero-millennium-sils",
-      "title": "Dark Club: RØMERØ (hard techno)",
+      "title": "Dark Club: RØMERØ + FLAKØ (hard techno)",
       "date": "2026-12-19",
       "venue": "Ultraclub Millennium",
       "municipality": "Sils",
@@ -4634,8 +4634,13 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/darkclubevents/",
       "source_label": "@darkclubevents",
-      "checked_on": "2026-12-02",
-      "time_label": "Nit"
+      "checked_on": "2026-12-07",
+      "time_label": "Nit",
+      "artists": [
+        "RØMERØ",
+        "FLAKØ"
+      ],
+      "price": "Entrades a l'enllaç de la bio de @darkclubevents"
     },
     {
       "id": "2026-12-19-nit-desmayo-xmas-platja-d-aro",
