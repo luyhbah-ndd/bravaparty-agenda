@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-07T13:13:36Z",
+  "updated_at": "2026-12-07T18:19:40Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -3226,16 +3226,17 @@
     },
     {
       "id": "2026-12-08-23-00-open-mic-cadaques",
-      "title": "Open mic",
+      "title": "Micro obert a Can Shelabi",
       "date": "2026-12-08",
       "venue": "Can Shelabi",
       "municipality": "Cadaqués",
       "comarca": "Alt Empordà",
       "status": "confirmed",
-      "source_url": "https://www.instagram.com/canshelabi/",
+      "source_url": "https://www.instagram.com/p/Dgp83UXuBvH/",
       "source_label": "@canshelabi",
       "checked_on": "2026-12-02",
-      "start_time": "23:00"
+      "start_time": "21:30",
+      "description": "Tema propi o versió, guitarra, percussió, veu o poema. Organitza Carlos Kuatro."
     },
     {
       "id": "2026-12-08-dia-mercadet-d-hivern-cabanelles",
@@ -4062,16 +4063,17 @@
     },
     {
       "id": "2026-12-15-23-00-open-mic-can-shelabi-cadaques",
-      "title": "Open mic",
+      "title": "Micro obert a Can Shelabi",
       "date": "2026-12-15",
       "venue": "Can Shelabi",
       "municipality": "Cadaqués",
       "comarca": "Alt Empordà",
       "status": "confirmed",
-      "source_url": "https://www.instagram.com/capdecreusclub/",
-      "source_label": "@capdecreusclub",
+      "source_url": "https://www.instagram.com/p/Dgp83UXuBvH/",
+      "source_label": "@canshelabi",
       "checked_on": "2026-12-02",
-      "start_time": "23:00"
+      "start_time": "21:30",
+      "description": "Tema propi o versió, guitarra, percussió, veu o poema. Organitza Carlos Kuatro."
     },
     {
       "id": "2026-12-16-19-00-concert-de-nadal-auditori-josep-irla-girona",
@@ -7370,6 +7372,34 @@
       ],
       "status": "confirmed",
       "checked_on": "2026-12-07"
+    },
+    {
+      "id": "2026-12-22-21-30-micro-obert-can-shelabi-cadaques",
+      "title": "Micro obert a Can Shelabi",
+      "date": "2026-12-22",
+      "venue": "Can Shelabi",
+      "municipality": "Cadaqués",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dgp83UXuBvH/",
+      "source_label": "@canshelabi",
+      "checked_on": "2026-12-07",
+      "start_time": "21:30",
+      "description": "Tema propi o versió, guitarra, percussió, veu o poema. Organitza Carlos Kuatro."
+    },
+    {
+      "id": "2026-12-29-21-30-micro-obert-can-shelabi-cadaques",
+      "title": "Micro obert a Can Shelabi",
+      "date": "2026-12-29",
+      "venue": "Can Shelabi",
+      "municipality": "Cadaqués",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dgp83UXuBvH/",
+      "source_label": "@canshelabi",
+      "checked_on": "2026-12-07",
+      "start_time": "21:30",
+      "description": "Tema propi o versió, guitarra, percussió, veu o poema. Organitza Carlos Kuatro."
     }
   ]
 }
