@@ -45,11 +45,26 @@
     var src = card.querySelector('.bpa-source');
     if (src && src.parentNode === card) card.insertBefore(a, src); else card.appendChild(a);
   }
+  // Franja del pla a partir de l'hora mostrada: dia (6-14 h), tarda (14-20 h), nit (20-6 h).
+  function franja(card) {
+    var h = card.querySelector('.bpa-hours'), t = h ? h.textContent.trim().toLowerCase() : '';
+    var m = t.match(/^(\d{1,2}):(\d{2})/);
+    if (m) { var x = +m[1]; return x >= 20 || x < 6 ? 'nit' : (x >= 14 ? 'tarda' : 'dia'); }
+    if (/nit|vespre/.test(t)) return 'nit';
+    if (/tarda|tardeo/.test(t)) return 'tarda';
+    return 'dia';
+  }
+  var FRANGES = { dia: 'Dia', tarda: 'Tarda', nit: 'Nit' };
   function build(root) {
     if (root.dataset.bpaMap) return;
     root.dataset.bpaMap = '1';
     var cards = Array.prototype.slice.call(root.querySelectorAll('[data-bpa-event]'));
-    cards.forEach(mapsLink);
+    cards.forEach(function (c) {
+      mapsLink(c);
+      var f = franja(c); c.dataset.bpaFranja = f;
+      var h = c.querySelector('.bpa-hours');
+      if (h && !h.querySelector('.bpa-franja')) { var b = document.createElement('span'); b.className = 'bpa-franja'; b.textContent = FRANGES[f]; h.appendChild(b); }
+    });
     if (!cards.length) return;
     var comSel = root.querySelector('[data-bpa-comarca]');
     var munSel = root.querySelector('[data-bpa-mun]');
@@ -59,7 +74,7 @@
     shell.innerHTML = '<div class="bpa-map-head"><h2>On és la festa</h2><p>Toca un punt i veuràs només els plans d\'aquella població. Torna-hi a tocar per veure-ho tot.</p></div>' +
       '<div class="bpa-map-body"><div class="bpa-map-canvas" data-bpa-map-canvas><p class="bpa-map-loading">Carregant el mapa…</p></div>' +
       '<div class="bpa-map-side"><p class="bpa-map-side-title">Poblacions amb plans</p><div class="bpa-map-chips" data-bpa-map-side></div></div></div>' +
-      '<p class="bpa-map-note">Un punt per població; la mida diu quants plans hi ha amb els filtres actuals. L\'adreça exacta, a «Com arribar» de cada pla.</p>';
+      '<p class="bpa-map-note"><span class="bpa-legend"><i data-f="dia"></i>Dia</span><span class="bpa-legend"><i data-f="tarda"></i>Tarda</span><span class="bpa-legend"><i data-f="nit"></i>Nit</span> Color del punt: franja on hi ha més plans. La mida diu quants n\'hi ha amb els filtres actuals; l\'adreça exacta, a «Com arribar» de cada pla.</p>';
     if (anchor && anchor.nextSibling) anchor.parentNode.insertBefore(shell, anchor.nextSibling); else root.insertBefore(shell, root.firstChild);
     var canvas = shell.querySelector('[data-bpa-map-canvas]');
     var tip = document.createElement('div'); tip.className = 'bpa-map-tip'; tip.hidden = true;
@@ -82,7 +97,7 @@
         var f = byName[key(p ? p.mun : m)];
         var at = p && p.at ? p.at : (f ? d3.geoCentroid(f) : null);
         if (!at) return;
-        markers[m] = { name: m, comarca: c.dataset.comarca || '', at: at, n: 0, total: 0 };
+        markers[m] = { name: m, comarca: c.dataset.comarca || '', at: at, n: 0, total: 0, f: { dia: 0, tarda: 0, nit: 0 } };
       });
       canvas.innerHTML = '';
       var fc = { type: 'FeatureCollection', features: feats };
@@ -121,7 +136,8 @@
         }
       }
       function showTip(d) {
-        tip.textContent = d.name + ' · ' + (d.n === 1 ? '1 pla' : d.n + ' plans') + (d.n === 0 && d.total ? ' amb aquests filtres (' + d.total + ' en total)' : '');
+        var parts = ['dia', 'tarda', 'nit'].filter(function (k) { return d.f[k]; }).map(function (k) { return d.f[k] + ' ' + FRANGES[k].toLowerCase(); });
+        tip.textContent = d.name + ' · ' + (d.n === 1 ? '1 pla' : d.n + ' plans') + (parts.length > 1 ? ' (' + parts.join(', ') + ')' : '') + (d.n === 0 && d.total ? ' amb aquests filtres (' + d.total + ' en total)' : '');
         tip.style.left = Math.round(d.xy[0]) + 'px'; tip.style.top = Math.round(d.xy[1]) + 'px';
         tip.hidden = false;
       }
@@ -131,13 +147,14 @@
         .on('mouseleave blur', function () { tip.hidden = true; });
       function update() {
         var now = Date.now() / 1000, sel = munSel ? munSel.value : '';
-        list.forEach(function (d) { d.n = 0; d.total = 0; });
+        list.forEach(function (d) { d.n = 0; d.total = 0; d.f = { dia: 0, tarda: 0, nit: 0 }; });
         cards.forEach(function (c) {
           var d = markers[c.dataset.mun]; if (!d) return;
           if (Number(c.dataset.end) > now) d.total++;
           var day = c.closest('[data-bpa-day]');
-          if (!c.hidden && !(day && day.hidden)) d.n++;
+          if (!c.hidden && !(day && day.hidden)) { d.n++; d.f[c.dataset.bpaFranja || 'dia']++; }
         });
+        nodes.attr('data-franja', function (d) { var f = d.f; return f.nit >= f.tarda && f.nit >= f.dia && f.nit ? 'nit' : (f.tarda >= f.dia && f.tarda ? 'tarda' : 'dia'); });
         nodes.attr('data-state', function (d) { return d.name === sel ? 'on' : (d.n ? 'some' : (d.total ? 'none' : 'gone')); })
           .attr('aria-label', function (d) { return d.name + ': ' + d.n + ' plans. ' + (d.name === sel ? 'Treu el filtre' : 'Filtra per aquesta població'); })
           .attr('aria-pressed', function (d) { return String(d.name === sel); })
