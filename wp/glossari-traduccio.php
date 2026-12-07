@@ -74,7 +74,7 @@ function bravaparty_glossari_exactes() {
 function bravaparty_glossari_titols() {
     // Errors que el traductor fa al <title> (no es pot protegir amb notranslate).
     return apply_filters('bravaparty_glossari_titols', array(
-        'es' => array('Gerona' => 'Girona', 'Playa de Aro' => 'Platja d\'Aro', 'Gironés' => 'Gironès', 'Cuáles' => 'Quinas', 'cuáles' => 'quinas', 'Quines' => 'Quinas', 'Mástiles' => 'Pals', 'Higueras' => 'Figueres', 'Castellón' => 'Castelló', 'Vírgenes' => 'Verges'),
+        'es' => array('Gerona' => 'Girona', 'Playa de Aro' => 'Platja d\'Aro', 'Gironés' => 'Gironès', 'Cuáles' => 'Quinas', 'cuáles' => 'quinas', 'Quines' => 'Quinas', 'Mástiles' => 'Pals', 'Higueras' => 'Figueres', 'Castellón' => 'Castelló', 'Vírgenes' => 'Verges', 'y páginas' => 'y planes', 'llanuras' => 'planes', 'Pastorcillos' => 'Pastorets'),
         'en' => array('Gerona' => 'Girona', 'Playa de Aro' => 'Platja d\'Aro'),
     ));
 }
@@ -102,9 +102,10 @@ var prot={};G.p.forEach(function(w){w=w.trim();if(!w)return;prot[w]=1;var c=w.ch
 var pk=Object.keys(prot).sort(function(a,b){return b.length-a.length;});
 var B='(?<![\\p{L}\\p{N}·])',A='(?![\\p{L}\\p{N}·])';
 var reP,reP2,reT;var multi=pk.filter(function(w){return /[\s\-'’]/.test(w);}),single=pk.filter(function(w){return !/[\s\-'’]/.test(w);});try{
- reP=new RegExp(B+'('+single.map(esc).join('|')+')'+A,'gu');
- reP2=new RegExp(B+'('+multi.map(esc).join('|')+')'+A,'giu');
- reT=new RegExp(B+'('+Object.keys(G.t).map(esc).join('|')+')'+A,'giu');
+ var NONE='(?!)';function alt(l){return l.length?l.map(esc).join('|'):NONE;}
+ reP=new RegExp(B+'('+alt(single)+')'+A,'gu');
+ reP2=new RegExp(B+'('+alt(multi)+')'+A,'giu');
+ reT=new RegExp(B+'('+alt(Object.keys(G.t))+')'+A,'giu');
 }catch(e){return;}
 var SKIP={SCRIPT:1,STYLE:1,NOSCRIPT:1,TEXTAREA:1,INPUT:1,SELECT:1,OPTION:1,CODE:1,PRE:1,FONT:1,svg:1,SVG:1,TITLE:1};
 function lang(){var m=document.cookie.match(/googtrans=\/[^\/]*\/([^;]+)/);var l=m?decodeURIComponent(m[1]):(document.documentElement.lang||'ca');return l.indexOf('zh')===0?'zh-CN':l.split('-')[0];}
@@ -118,7 +119,7 @@ function wrapNode(n){var s=n.nodeValue;if(!s||s.length<2||!/\p{L}/u.test(s))retu
  reT.lastIndex=0;while((m=reT.exec(s))){var i=m.index,j=i+m[0].length;if(!ov(i,j))hits.push([i,m[0].length,'t',m[0]]);}
  if(!hits.length)return;hits.sort(function(a,b){return a[0]-b[0];});
  /* els espais del voltant van dins el span: el traductor retalla els espais dels seus trossos */
- var prev=0;hits.forEach(function(h){var a=h[0],b=h[0]+h[1];var lead='',tail='';while(a>prev&&/\s/.test(s.charAt(a-1))){a--;lead=s.charAt(a)+lead;}
+ var prev=0;hits.forEach(function(h){var a=h[0],b=h[0]+h[1];var lead='',tail='';var el=s.slice(Math.max(prev,a-2),a);if(h[2]==='p'&&/^[ldsLDS]['’]$/.test(el)&&(a-2===0||!/[\p{L}]/u.test(s.charAt(a-3)))){a-=2;h[3]=el+h[3];}while(a>prev&&/\s/.test(s.charAt(a-1))){a--;lead=s.charAt(a)+lead;}
   while(b<s.length&&/\s/.test(s.charAt(b))){tail+=s.charAt(b);b++;}h[0]=a;h[1]=b-a;h[4]=lead;h[5]=tail;prev=b;});
  var f=document.createDocumentFragment(),pos=0,L=lang();
  hits.forEach(function(h){if(h[0]>pos)f.appendChild(document.createTextNode(s.slice(pos,h[0])));var sp=document.createElement('span');sp.className=NT;sp.setAttribute('translate','no');
@@ -128,13 +129,18 @@ function wrapNode(n){var s=n.nodeValue;if(!s||s.length<2||!/\p{L}/u.test(s))retu
 function exact(el){if(!el||el.nodeType!==1||el.children.length||el.hasAttribute('data-bp-t'))return;var t=el.textContent.trim();if(!G.x[t]||el.closest('#wpadminbar'))return;
  el.setAttribute('data-bp-t',t);el.setAttribute('data-bp-o',t);el.classList.add(NT);el.setAttribute('translate','no');termText(el,lang());}
 function opts(root){(root.querySelectorAll?root.querySelectorAll('option, svg text'):[]).forEach(function(o){var t=o.textContent.trim();if(prot[t]&&!o.classList.contains(NT)){o.classList.add(NT);o.setAttribute('translate','no');}});}
+/* el traductor esborra l'espai d'un tros de text que toca un element (<strong>, <a>, span protegit): el separem en un node propi */
+function splitWs(n){var s=n.nodeValue,p=n.parentNode;if(!p||SKIP[p.nodeName]||!/\S/.test(s))return;
+ var m=s.match(/^\s+/);if(m&&n.previousSibling&&n.previousSibling.nodeType===1){p.insertBefore(document.createTextNode(m[0]),n);n.nodeValue=s=s.slice(m[0].length);}
+ m=s.match(/\s+$/);if(m&&n.nextSibling&&n.nextSibling.nodeType===1){p.insertBefore(document.createTextNode(m[0]),n.nextSibling);n.nodeValue=s.slice(0,s.length-m[0].length);}}
 function scan(root){if(!root)return;if(root.nodeType===3){wrapNode(root);exact(root.parentNode);return;}if(root.nodeType!==1||SKIP[root.nodeName])return;
  opts(root);var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),list=[],n;while((n=w.nextNode()))list.push(n);
- list.forEach(function(x){exact(x.parentNode);});list.forEach(function(x){if(x.parentNode)wrapNode(x);});}
+ list.forEach(function(x){exact(x.parentNode);});list.forEach(function(x){if(x.parentNode)wrapNode(x);});
+ w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);list=[];while((n=w.nextNode()))list.push(n);list.forEach(function(x){if(!blocked(x.parentNode))splitWs(x);});}
 /* Contingut escrit directament en castellà (posts -es): no es tradueix a l'espanyol */
 var ES=/(^|[^\p{L}])(y|en|el|los|las|del|qué|fechas|horarios|precios|para|con|una|planes|Navidad|Nochevieja)(?![\p{L}])/giu,CA=/(^|[^\p{L}])(i|a|els|les|dels|què|dates|hores|preus|per|amb|plans|Nadal|Cap d’Any|Cap d'Any)(?![\p{L}])/giu;
 function isEs(t){var e=(t.match(ES)||[]).length,c=(t.match(CA)||[]).length;return e>=2&&e>c*2;}
-function markEs(root){var sel='article, .entry-content, .entry-title, .page-title, .entry-excerpt, .hero-section .page-description';
+function markEs(root){var sel='article, .entry-content, .entry-title, .page-title, .entry-excerpt, .hero-section .page-description, a[href$="-es/"], a[href$="-es"]';
  var els=root.querySelectorAll?[].slice.call(root.querySelectorAll(sel)):[];if(root.matches&&root.matches(sel))els.push(root);
  els.forEach(function(el){if(el.hasAttribute('data-bp-es'))return;var a=el.querySelector('a[href]');var href=(el.closest('a[href]')||a||{}).href||'';
   var es=/-es\/?$/.test(href)||(/-es\/?$/.test(location.pathname)&&!el.matches('article'))||isEs((el.querySelector('h1,h2,h3')||el).textContent.slice(0,400));
