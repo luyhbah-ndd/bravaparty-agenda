@@ -189,11 +189,17 @@ const server = http.createServer(async (req, res) => {
     return send(res, 400, { error: "bad json" });
   }
 
-  const id = String(data.subscriber_id || data.user_id || "");
-  const text = String(data.text || "").trim().slice(0, 2000);
+  // Accepta el JSON propi o el "Full Contact Data" de ManyChat
+  const cf = data.custom_fields || {};
+  if (data.handoff === undefined && cf.bot_handoff !== undefined) data.handoff = cf.bot_handoff;
+  const id = String(data.subscriber_id || data.user_id || data.id || "");
+  const text = String(data.text || data.last_input_text || "").trim().slice(0, 2000);
   if (!id || !text) return send(res, 400, { error: "subscriber_id i text són obligatoris" });
 
-  const user = { name: data.name || "", username: (data.username || "").replace(/^@/, "") };
+  const user = {
+    name: data.name || [data.first_name, data.last_name].filter(Boolean).join(" ") || "",
+    username: String(data.username || data.ig_username || "").replace(/^@/, ""),
+  };
   const convo = getConvo(id);
   convo.at = Date.now();
 
