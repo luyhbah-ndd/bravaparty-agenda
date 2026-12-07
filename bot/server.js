@@ -197,8 +197,9 @@ const server = http.createServer(async (req, res) => {
   const convo = getConvo(id);
   convo.at = Date.now();
 
-  // Si ja s'ha passat a en Lluís, el bot calla.
-  if (convo.handoff) return send(res, 200, { reply: "", handoff: true });
+  // Si ja s'ha passat a en Lluís (aquí o al camp bot_handoff de ManyChat), el bot calla.
+  const mcHandoff = data.handoff === true || /^(true|yes|1|sí|si)$/i.test(String(data.handoff || "").trim());
+  if (convo.handoff || mcHandoff) return send(res, 200, { reply: "", handoff: true });
 
   try {
     const { reply, handoff } = await answer(convo, text, user);
