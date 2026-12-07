@@ -194,7 +194,9 @@ const server = http.createServer(async (req, res) => {
   if (data.handoff === undefined && cf.bot_handoff !== undefined) data.handoff = cf.bot_handoff;
   const id = String(data.subscriber_id || data.user_id || data.id || "");
   const text = String(data.text || data.last_input_text || "").trim().slice(0, 2000);
-  if (!id || !text) return send(res, 400, { error: "subscriber_id i text són obligatoris" });
+  if (!id) return send(res, 400, { error: "falta subscriber_id" });
+  // Sense text (p. ex. un sticker, un àudio o la prova de ManyChat): no contestem
+  if (!text) return send(res, 200, { reply: "", handoff: false });
 
   const user = {
     name: data.name || [data.first_name, data.last_name].filter(Boolean).join(" ") || "",
