@@ -75,7 +75,7 @@ function bravaparty_glossari_titols() {
     // Errors que el traductor fa al <title> (no es pot protegir amb notranslate).
     return apply_filters('bravaparty_glossari_titols', array(
         'es' => array('Gerona' => 'Girona', 'Playa de Aro' => 'Platja d\'Aro', 'Gironés' => 'Gironès', 'Cuáles' => 'Quinas', 'cuáles' => 'quinas', 'Quines' => 'Quinas', 'Mástiles' => 'Pals', 'Higueras' => 'Figueres', 'Castellón' => 'Castelló', 'Vírgenes' => 'Verges', 'y páginas' => 'y planes', 'llanuras' => 'planes', 'Pastorcillos' => 'Pastorets'),
-        'en' => array('Gerona' => 'Girona', 'Playa de Aro' => 'Platja d\'Aro', 'Christmas Quines' => 'Christmas bingo', 'Quines' => 'Bingo', 'Quinas' => 'Bingo'),
+        'en' => array('Gerona' => 'Girona', 'Playa de Aro' => 'Platja d\'Aro', 'Christmas Quines' => 'Christmas bingo', 'Christmas Eve 2026–27' => 'Christmas bingo 2026–27', 'Christmas Eve 2026-27' => 'Christmas bingo 2026-27', 'Quines' => 'Bingo', 'Quinas' => 'Bingo'),
     ));
 }
 
