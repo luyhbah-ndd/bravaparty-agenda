@@ -3531,15 +3531,16 @@
       "municipality": "Girona",
       "comarca": "Gironès",
       "status": "confirmed",
-      "source_url": "https://www.instagram.com/lolagirona/p/DgqEMTTItTv/",
+      "source_url": "https://www.instagram.com/lolagirona/p/DgqMokRIFN3/",
       "source_label": "@lolagirona",
       "checked_on": "2026-12-07",
       "id": "2026-12-11-nit-lydia-torrejon-lola-cafe-girona",
-      "title": "Lydia Torrejón (música en viu)",
+      "title": "Lydia Torrejón i Santi Fontclara (música en viu)",
       "date": "2026-12-11",
       "time_label": "Nit (00:00)",
       "artists": [
-        "Lydia Torrejón"
+        "Lydia Torrejón",
+        "Santi Fontclara"
       ],
       "description": "Divendres a mitjanit."
     },
@@ -3775,21 +3776,21 @@
     },
     {
       "status": "confirmed",
-      "checked_on": "2026-12-04",
+      "checked_on": "2026-12-07",
       "id": "2026-12-12-21-30-javijavier-jeune-senior-weekend-atzavara-sant-feliu-de-guixols",
       "title": "JaviJavier & Jeune Senior Weekend",
       "date": "2026-12-12",
       "venue": "Atzavara Club (TZVR)",
       "municipality": "Sant Feliu de Guíxols",
       "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/tzvrclub/",
-      "source_label": "@tzvrclub (story)",
+      "source_url": "https://www.instagram.com/tzvrclub/p/DgqMBOkEZxN/",
+      "source_label": "@tzvrclub",
       "start_time": "21:30",
       "artists": [
         "JaviJavier",
         "Jeune Senior Weekend"
       ],
-      "price": "Donatiu 10 €",
+      "price": "Donatiu 10 € (només efectiu)",
       "description": "Portes 21:00, inici 21:30."
     },
     {
