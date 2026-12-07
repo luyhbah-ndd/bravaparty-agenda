@@ -4,8 +4,7 @@
 (function () {
   'use strict';
   var me = document.currentScript || document.querySelector('script[src*="bravaparty-explora/assets/agenda"]');
-  if (!me || !me.src) return;
-  var ASSETS = me.src.replace(/[^\/]*(\?.*)?$/, '');
+  var ASSETS = me && /bravaparty-explora\/assets\//.test(me.src || '') ? me.src.replace(/[^\/]*(\?.*)?$/, '') : location.origin + '/wp-content/plugins/bravaparty-explora/assets/';
   var GEO = ASSETS.replace(/assets\/$/, 'data/municipis.geojson');
   var COMARQUES = ['Alt Empordà', 'Baix Empordà', 'Gironès', 'Selva', "Pla de l'Estany"];
   // Localitats que no són municipi propi: punt exacte (lon, lat) i municipi del mapa.
@@ -41,12 +40,15 @@
     a.className = 'bpa-directions';
     a.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
     a.target = '_blank'; a.rel = 'noopener';
-    a.innerHTML = 'Com arribar <span aria-hidden="true">↗</span>';
+    a.innerHTML = T.go + ' <span aria-hidden="true">↗</span>';
     var src = card.querySelector('.bpa-source');
     if (src && src.parentNode === card) card.insertBefore(a, src); else card.appendChild(a);
   }
   // Franja del pla a partir de l'hora mostrada: dia (6-14 h), tarda (14-20 h), nit (20-6 h).
   function franja(card) {
+    var pt = card.dataset.part;
+    if (pt === 'nit' || pt === 'tarda') return pt;
+    if (pt === 'mati') return 'dia';
     var h = card.querySelector('.bpa-hours'), t = h ? h.textContent.trim().toLowerCase() : '';
     var m = t.match(/^(\d{1,2}):(\d{2})/);
     if (m) { var x = +m[1]; return x >= 20 || x < 6 ? 'nit' : (x >= 14 ? 'tarda' : 'dia'); }
@@ -54,7 +56,10 @@
     if (/tarda|tardeo/.test(t)) return 'tarda';
     return 'dia';
   }
-  var FRANGES = { dia: 'Dia', tarda: 'Tarda', nit: 'Nit' };
+  var EN = /^en/i.test(document.documentElement.lang || '');
+  var T = EN ? { dia: 'Day', tarda: 'Afternoon', nit: 'Night', go: 'Directions', h2: 'Where the party is', lead: 'Tap a dot to see only that town\'s plans. Tap it again to see everything.', loading: 'Loading map…', side: 'Towns with plans', none: 'No plans with these filters.', note: 'Dot colour: time of day with most plans. Size: how many plans match your filters. Exact address: “Directions” on each plan.', one: 'plan', many: 'plans', withf: ' with these filters', total: ' in total', aria: 'Map of plans by town', clear: 'Clear filter', pick: 'Filter by this town' }
+    : { dia: 'Dia', tarda: 'Tarda', nit: 'Nit', go: 'Com arribar', h2: 'On és la festa', lead: 'Toca un punt i veuràs només els plans d\'aquella població. Torna-hi a tocar per veure-ho tot.', loading: 'Carregant el mapa…', side: 'Poblacions amb plans', none: 'Cap pla amb aquests filtres.', note: 'Color del punt: franja on hi ha més plans. La mida diu quants n\'hi ha amb els filtres actuals; l\'adreça exacta, a «Com arribar» de cada pla.', one: 'pla', many: 'plans', withf: ' amb aquests filtres', total: ' en total', aria: 'Mapa de plans per població', clear: 'Treu el filtre', pick: 'Filtra per aquesta població' };
+  var FRANGES = { dia: T.dia, tarda: T.tarda, nit: T.nit };
   function build(root) {
     if (root.dataset.bpaMap) return;
     root.dataset.bpaMap = '1';
@@ -71,10 +76,10 @@
     var anchor = root.querySelector('[data-bpa-filters]') || root.querySelector('.bpa-hero');
     var shell = document.createElement('div');
     shell.className = 'bpa-map';
-    shell.innerHTML = '<div class="bpa-map-head"><h2>On és la festa</h2><p>Toca un punt i veuràs només els plans d\'aquella població. Torna-hi a tocar per veure-ho tot.</p></div>' +
-      '<div class="bpa-map-body"><div class="bpa-map-canvas" data-bpa-map-canvas><p class="bpa-map-loading">Carregant el mapa…</p></div>' +
-      '<div class="bpa-map-side"><p class="bpa-map-side-title">Poblacions amb plans</p><div class="bpa-map-chips" data-bpa-map-side></div></div></div>' +
-      '<p class="bpa-map-note"><span class="bpa-legend"><i data-f="dia"></i>Dia</span><span class="bpa-legend"><i data-f="tarda"></i>Tarda</span><span class="bpa-legend"><i data-f="nit"></i>Nit</span> Color del punt: franja on hi ha més plans. La mida diu quants n\'hi ha amb els filtres actuals; l\'adreça exacta, a «Com arribar» de cada pla.</p>';
+    shell.innerHTML = '<div class="bpa-map-head"><h2>' + T.h2 + '</h2><p>' + T.lead + '</p></div>' +
+      '<div class="bpa-map-body"><div class="bpa-map-canvas" data-bpa-map-canvas><p class="bpa-map-loading">' + T.loading + '</p></div>' +
+      '<div class="bpa-map-side"><p class="bpa-map-side-title">' + T.side + '</p><div class="bpa-map-chips" data-bpa-map-side></div></div></div>' +
+      '<p class="bpa-map-note"><span class="bpa-legend"><i data-f="dia"></i>' + T.dia + '</span><span class="bpa-legend"><i data-f="tarda"></i>' + T.tarda + '</span><span class="bpa-legend"><i data-f="nit"></i>' + T.nit + '</span> ' + T.note + '</p>';
     if (anchor && anchor.nextSibling) anchor.parentNode.insertBefore(shell, anchor.nextSibling); else root.insertBefore(shell, root.firstChild);
     var canvas = shell.querySelector('[data-bpa-map-canvas]');
     var tip = document.createElement('div'); tip.className = 'bpa-map-tip'; tip.hidden = true;
@@ -101,7 +106,7 @@
       });
       canvas.innerHTML = '';
       var fc = { type: 'FeatureCollection', features: feats };
-      var svg = d3.select(canvas).append('svg').attr('role', 'group').attr('aria-label', 'Mapa de plans per població');
+      var svg = d3.select(canvas).append('svg').attr('role', 'group').attr('aria-label', T.aria);
       var gm = svg.append('g'), g = svg.append('g');
       var list = Object.keys(markers).map(function (k) { return markers[k]; });
       var nodes = g.selectAll('g').data(list).join('g').attr('class', 'bpa-pin').attr('tabindex', 0).attr('role', 'button');
@@ -137,7 +142,7 @@
       }
       function showTip(d) {
         var parts = ['dia', 'tarda', 'nit'].filter(function (k) { return d.f[k]; }).map(function (k) { return d.f[k] + ' ' + FRANGES[k].toLowerCase(); });
-        tip.textContent = d.name + ' · ' + (d.n === 1 ? '1 pla' : d.n + ' plans') + (parts.length > 1 ? ' (' + parts.join(', ') + ')' : '') + (d.n === 0 && d.total ? ' amb aquests filtres (' + d.total + ' en total)' : '');
+        tip.textContent = d.name + ' · ' + (d.n === 1 ? '1 ' + T.one : d.n + ' ' + T.many) + (parts.length > 1 ? ' (' + parts.join(', ') + ')' : '') + (d.n === 0 && d.total ? T.withf + ' (' + d.total + T.total + ')' : '');
         tip.style.left = Math.round(d.xy[0]) + 'px'; tip.style.top = Math.round(d.xy[1]) + 'px';
         tip.hidden = false;
       }
@@ -156,7 +161,7 @@
         });
         nodes.attr('data-franja', function (d) { var f = d.f; return f.nit >= f.tarda && f.nit >= f.dia && f.nit ? 'nit' : (f.tarda >= f.dia && f.tarda ? 'tarda' : 'dia'); });
         nodes.attr('data-state', function (d) { return d.name === sel ? 'on' : (d.n ? 'some' : (d.total ? 'none' : 'gone')); })
-          .attr('aria-label', function (d) { return d.name + ': ' + d.n + ' plans. ' + (d.name === sel ? 'Treu el filtre' : 'Filtra per aquesta població'); })
+          .attr('aria-label', function (d) { return d.name + ': ' + d.n + ' ' + T.many + '. ' + (d.name === sel ? T.clear : T.pick); })
           .attr('aria-pressed', function (d) { return String(d.name === sel); })
           .sort(function (a, b) { return (a.name === sel) - (b.name === sel) || a.n - b.n; });
         nodes.select('circle').attr('r', function (d) { return (d.n ? Math.min(28, 10 + Math.sqrt(d.n) * 3.2) : 5) * scale; });
@@ -173,7 +178,7 @@
             btn.addEventListener('click', function () { choose(d); });
             side.appendChild(btn);
           });
-          if (!top.length) side.innerHTML = '<p class="bpa-map-empty">Cap pla amb aquests filtres.</p>';
+          if (!top.length) side.innerHTML = '<p class="bpa-map-empty">' + T.none + '</p>';
         }
       }
       var rt = null;
