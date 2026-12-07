@@ -3309,6 +3309,19 @@
       "description": "Entrades a sunsetjazzclub.com"
     },
     {
+      "venue": "Lola Cafè",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/lolagirona/p/DgqEMTTItTv/",
+      "source_label": "@lolagirona",
+      "checked_on": "2026-12-07",
+      "id": "2026-12-10-22-30-karaoke-lola-cafe-girona",
+      "title": "Nit de karaoke",
+      "date": "2026-12-10",
+      "start_time": "22:30"
+    },
+    {
       "id": "2026-12-10-nit-jam-session-leila-claud-can-shelabi-cadaques",
       "title": "Jam session (organitza Leila Claud)",
       "date": "2026-12-10",
@@ -3512,6 +3525,23 @@
       "source_label": "@elclubgirona",
       "checked_on": "2026-12-04",
       "artists": "Loxive, Lobitotek"
+    },
+    {
+      "venue": "Lola Cafè",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/lolagirona/p/DgqEMTTItTv/",
+      "source_label": "@lolagirona",
+      "checked_on": "2026-12-07",
+      "id": "2026-12-11-nit-lydia-torrejon-lola-cafe-girona",
+      "title": "Lydia Torrejón (música en viu)",
+      "date": "2026-12-11",
+      "time_label": "Nit (00:00)",
+      "artists": [
+        "Lydia Torrejón"
+      ],
+      "description": "Divendres a mitjanit."
     },
     {
       "id": "2026-12-12-00-30-la-mona-fluor-salt",
@@ -3933,6 +3963,23 @@
       "source_url": "https://www.instagram.com/arena_blanes/p/DgpNe45oan_/",
       "source_label": "@arena_blanes",
       "checked_on": "2026-12-07"
+    },
+    {
+      "venue": "Lola Cafè",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/lolagirona/p/DgqEMTTItTv/",
+      "source_label": "@lolagirona",
+      "checked_on": "2026-12-07",
+      "id": "2026-12-12-nit-guillem-carmona-lola-cafe-girona",
+      "title": "Guillem Carmona (música en viu)",
+      "date": "2026-12-12",
+      "time_label": "Nit (00:00)",
+      "artists": [
+        "Guillem Carmona"
+      ],
+      "description": "Dissabte a mitjanit."
     },
     {
       "id": "2026-12-13-10-00-en-carn-propia-laboratori-de-dansa-pals",
