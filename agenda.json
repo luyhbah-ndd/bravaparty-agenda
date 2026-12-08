@@ -3335,6 +3335,26 @@
       "time_label": "Nit"
     },
     {
+      "id": "2026-12-10-nit-la-fraternitat-origen-girona",
+      "title": "La Fraternitat: nit universitària",
+      "date": "2026-12-10",
+      "time_label": "Nit (00:00)",
+      "end_time": "06:00",
+      "venue": "Origen",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Isma Carrasco",
+        "Hugo Carmona"
+      ],
+      "description": "Reggaeton i música urbana. De 00:00 a 06:00.",
+      "price": "Entrades a la bio de @origen.girona",
+      "source_url": "https://www.instagram.com/origen.girona/reel/Dgs0vISNV1_/",
+      "source_label": "@origen.girona",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
       "id": "2026-12-11-00-30-la-nostra-club-salt",
       "title": "la nostrA CLUB: trap, reggaeton i urbà català",
       "date": "2026-12-11",
@@ -3468,6 +3488,25 @@
       ],
       "description": "Divendres. Entrades a ultraclubmillennium.com",
       "start_time": "23:00"
+    },
+    {
+      "id": "2026-12-11-23-00-original-groove-origen-girona",
+      "title": "Original Groove",
+      "date": "2026-12-11",
+      "start_time": "23:00",
+      "end_time": "06:00",
+      "venue": "Origen",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Special Groovy"
+      ],
+      "description": "Afrobeats, R&B, dancehall i rap dels 90.",
+      "price": "Entrades a la bio de @origen.girona",
+      "source_url": "https://www.instagram.com/origen.girona/reel/Dgs0vISNV1_/",
+      "source_label": "@origen.girona",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
     },
     {
       "id": "2026-12-11-nit-krasi-girona",
@@ -3868,6 +3907,24 @@
       "description": "Organitza la Colla Els Merlots."
     },
     {
+      "id": "2026-12-12-23-30-rumba-y-son-federal-cafe-figueres",
+      "title": "Rumba y Son en concert + DJ Jordi",
+      "date": "2026-12-12",
+      "start_time": "23:30",
+      "venue": "El Federal Cafè – Sala Epik",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "Rumba y Son",
+        "DJ Jordi"
+      ],
+      "description": "Rumba catalana en directe. Obertura de portes 23:30. C/ Alemanya, 18.",
+      "source_url": "https://www.instagram.com/el_federal_cafe_figueres/p/DgtHUCRKpBY/",
+      "source_label": "@el_federal_cafe_figueres",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
       "id": "2026-12-12-nit-toni-cayena-girona",
       "title": "Toni Cayena",
       "date": "2026-12-12",
@@ -3997,6 +4054,27 @@
         "Guillem Carmona"
       ],
       "description": "Dissabte a mitjanit."
+    },
+    {
+      "id": "2026-12-12-nit-vega-tech-house-origen-girona",
+      "title": "Vega: tech house",
+      "date": "2026-12-12",
+      "time_label": "Nit (00:00)",
+      "end_time": "06:00",
+      "venue": "Origen",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Enzo (en directe)",
+        "Cozar",
+        "Ale DJ"
+      ],
+      "description": "De 00:00 a 06:00.",
+      "price": "Entrades a la bio de @origen.girona",
+      "source_url": "https://www.instagram.com/origen.girona/reel/Dgs0vISNV1_/",
+      "source_label": "@origen.girona",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
     },
     {
       "id": "2026-12-13-10-00-en-carn-propia-laboratori-de-dansa-pals",
@@ -5148,6 +5226,28 @@
       "time_label": "Nit"
     },
     {
+      "id": "2026-12-25-nit-nadal-solidari-millennium-sils",
+      "title": "Nadal Solidari: festival solidari",
+      "date": "2026-12-25",
+      "time_label": "Nit",
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "artists": [
+        "Obek",
+        "Aarpa",
+        "Noah",
+        "Aniol Nájera",
+        "Daniel Pintado"
+      ],
+      "price": "Gratis amb llista + 1 aliment (arròs, pasta o conserves)",
+      "description": "Nit de Nadal solidària: entrada gratuïta apuntant-se a la llista i portant un aliment no perible.",
+      "source_url": "https://www.instagram.com/ultraclubmillennium/reel/Dgsm2iKABDl/",
+      "source_label": "@ultraclubmillennium",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
       "id": "2026-12-26-17-00-exposicio-poesies-del-paisatge-huma-pals",
       "title": "Exposició «Poesies del paisatge humà»",
       "date": "2026-12-26",
@@ -5714,6 +5814,20 @@
         "Alex Dee"
       ],
       "description": "Sopar de Paco Pérez, música en directe i cotilló per rebre l'any. Cap d'Any de gala sense sortir de l'Empordà. Cal reservar taula."
+    },
+    {
+      "id": "2026-12-31-nit-cap-d-any-zsa-zsa",
+      "title": "Cap d'Any a Zsa Zsa",
+      "date": "2026-12-31",
+      "time_label": "Nit",
+      "venue": "Zsa Zsa",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "Entrades i reserves VIP a zsazsadiscotheque.com",
+      "source_url": "https://www.instagram.com/zsazsadiscotheque/",
+      "source_label": "@zsazsadiscotheque",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
     },
     {
       "id": "2027-01-01-00-30-cap-d-any-lloret-de-mar",
