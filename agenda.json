@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-08T09:50:00Z",
+  "updated_at": "2026-12-08T14:50:00Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -3576,6 +3576,22 @@
       "description": "Trobada nadalenca del comerç local, associacions, veïns i visitants: venda de productes, tallers familiars i música."
     },
     {
+      "id": "2026-12-12-11-00-taller-joieria-brunch-vijoia-girona",
+      "title": "Taller de joieria + brunch (Vijoia): crea el teu choker",
+      "date": "2026-12-12",
+      "start_time": "11:00",
+      "end_time": "13:00",
+      "venue": "Sense Nom · C/ de la Força, 9",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "price": "33 € (brunch inclòs, opció dolça o salada)",
+      "description": "Reserva prèvia per DM a @vijoia.atelier.",
+      "source_url": "https://www.instagram.com/vijoia.atelier/",
+      "source_label": "@vijoia.atelier",
+      "status": "confirmed",
+      "checked_on": "2026-12-08"
+    },
+    {
       "id": "2026-12-12-12-00-tast-de-vins-kmo-palamos",
       "title": "Tast de vins KMO",
       "date": "2026-12-12",
@@ -4010,6 +4026,22 @@
       "source_label": "@ajcalongeisantantoni",
       "status": "confirmed",
       "checked_on": "2026-12-06"
+    },
+    {
+      "id": "2026-12-13-11-00-taller-joieria-vermut-vijoia-girona",
+      "title": "Taller de joieria + vermut (Vijoia): crea les teves arracades",
+      "date": "2026-12-13",
+      "start_time": "11:00",
+      "end_time": "13:00",
+      "venue": "La Terra",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "price": "30 € (beguda inclosa: vi, refresc, vermut o aperol)",
+      "description": "Reserva prèvia per DM a @vijoia.atelier.",
+      "source_url": "https://www.instagram.com/vijoia.atelier/",
+      "source_label": "@vijoia.atelier",
+      "status": "confirmed",
+      "checked_on": "2026-12-08"
     },
     {
       "id": "2026-12-13-17-00-pastorets-infantils-les-tradicions-del-nadal-pals",
