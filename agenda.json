@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-08T09:02:12Z",
+  "updated_at": "2026-12-08T09:50:00Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -5220,6 +5220,21 @@
       "checked_on": "2026-12-04"
     },
     {
+      "id": "2026-12-26-19-00-pessebre-vivent-de-calonge",
+      "title": "Pessebre Vivent de Calonge (25 anys)",
+      "date": "2026-12-26",
+      "start_time": "19:00",
+      "venue": "Nucli antic i Castell de Calonge",
+      "municipality": "Calonge i Sant Antoni",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.festacatalunya.cat/festes/festes-pessebres-vivents-i-monumentals/pessebre-vivent-de-calonge",
+      "source_label": "festacatalunya.cat",
+      "checked_on": "2026-12-08",
+      "price": "Entrada amb tiquet (control d'aforament), a taquilla o a entrades.pessebresvivents.cat",
+      "description": "Uns 30 quadres i 100 figurants pel nucli antic, entorn del Castell i els jardins, fins a la plaça d'armes. Exposició dels 25 anys dins del castell."
+    },
+    {
       "id": "2026-12-26-22-00-martin-laportilla-portrait-of-jaco-girona",
       "title": "Martín Laportilla: Portrait of Jaco",
       "date": "2026-12-26",
@@ -5406,6 +5421,21 @@
       "date": "2026-12-27",
       "status": "confirmed",
       "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2026-12-27-19-00-pessebre-vivent-de-calonge",
+      "title": "Pessebre Vivent de Calonge (25 anys)",
+      "date": "2026-12-27",
+      "start_time": "19:00",
+      "venue": "Nucli antic i Castell de Calonge",
+      "municipality": "Calonge i Sant Antoni",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.festacatalunya.cat/festes/festes-pessebres-vivents-i-monumentals/pessebre-vivent-de-calonge",
+      "source_label": "festacatalunya.cat",
+      "checked_on": "2026-12-08",
+      "price": "Entrada amb tiquet (control d'aforament), a taquilla o a entrades.pessebresvivents.cat",
+      "description": "Uns 30 quadres i 100 figurants pel nucli antic, entorn del Castell i els jardins, fins a la plaça d'armes. Exposició dels 25 anys dins del castell."
     },
     {
       "id": "2026-12-27-11-14-h-i-17-20-h-exposicio-poesies-del-paisatge-huma-pals",
