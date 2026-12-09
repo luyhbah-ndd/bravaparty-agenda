@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-09T09:21:56Z",
+  "updated_at": "2026-12-09T09:26:45Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -8863,6 +8863,41 @@
       "artists": [
         "Coral Castellonina"
       ],
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "Mala Vida",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/DguOy3FI7ru/",
+      "source_label": "@malavida_platjadaro",
+      "id": "2026-12-11-23-30-toni-cayena-tito-planas-mala-vida-platja-d-aro",
+      "title": "Toni Cayena en concert + DJ Tito Planas",
+      "date": "2026-12-11",
+      "start_time": "23:30",
+      "artists": [
+        "Toni Cayena",
+        "DJ Tito Planas"
+      ],
+      "description": "Xmas edition. Concert a les 23:30, sessió de Tito Planas a les 00:45. Portes 22:00, entrada gratuïta, +21. C/ Església 54.",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "Mala Vida",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/DguOy3FI7ru/",
+      "source_label": "@malavida_platjadaro",
+      "id": "2026-12-12-23-00-dj-marc-dunjo-mala-vida-platja-d-aro",
+      "title": "DJ Marc Dunjo",
+      "date": "2026-12-12",
+      "start_time": "23:00",
+      "artists": [
+        "DJ Marc Dunjo"
+      ],
+      "description": "Xmas edition. Portes 22:00, entrada gratuïta, +21. Reserves zona privé per WhatsApp.",
+      "status": "confirmed",
       "checked_on": "2026-12-09"
     }
   ]
