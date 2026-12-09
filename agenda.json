@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-09T00:19:39Z",
+  "updated_at": "2026-12-09T00:20:09Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -8426,6 +8426,24 @@
       "comarca": "Baix Empordà",
       "source_url": "https://www.instagram.com/stories/arionpda/",
       "source_label": "@zsazsadiscotheque via @arionpda",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2027-01-01-00-00-cap-d-any-mala-vida-platja-d-aro",
+      "title": "La nit màgica de Cap d'Any amb Deejay Pau Viaro",
+      "date": "2027-01-01",
+      "start_time": "00:00",
+      "venue": "Mala Vida",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Deejay Pau Viaro"
+      ],
+      "price": "Entrada lliure (consumició obligatòria)",
+      "description": "Nit del 31. Obren a les 00:00. +25. Reserva de taules privé per WhatsApp 621 040 488.",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "source_label": "@malavida_platjadaro via @arionpda",
       "status": "confirmed",
       "checked_on": "2026-12-09"
     }
