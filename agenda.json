@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-09T09:26:45Z",
+  "updated_at": "2026-12-09T12:02:57Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -8450,6 +8450,23 @@
       "source_label": "@colladegrills",
       "description": "Raïm, DJ tota la nit i alguna sorpresa. Organitza l'Ajuntament amb la Colla de Grills.",
       "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2026-12-31-00-30-cap-d-any-la-lluna-begur",
+      "title": "Cap d'Any a La Lluna amb DJ Tavi Mills",
+      "date": "2026-12-31",
+      "start_time": "00:30",
+      "venue": "La Lluna",
+      "municipality": "Begur",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "artists": [
+        "DJ Tavi Mills"
+      ],
+      "description": "Festa de Cap d'Any després de les campanades. Obren a partir de les 00:30 (matinada de l'1 de gener).",
+      "source_url": "https://www.instagram.com/lallunabegur/",
+      "source_label": "@lallunabegur",
       "checked_on": "2026-12-09"
     },
     {
