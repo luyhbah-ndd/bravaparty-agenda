@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-09T12:02:57Z",
+  "updated_at": "2026-12-09T17:38:06Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -8915,6 +8915,24 @@
       ],
       "description": "Xmas edition. Portes 22:00, entrada gratuïta, +21. Reserves zona privé per WhatsApp.",
       "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2026-12-31-23-30-campanades-llanca-2027-llanca",
+      "title": "Campanades Llançà 2027",
+      "date": "2026-12-31",
+      "start_time": "23:30",
+      "venue": "Plaça Major",
+      "municipality": "Llançà",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "Aitor Palazuelo",
+        "AzedoDJ"
+      ],
+      "description": "Cap d'Any a la plaça: campanades i festa amb Aitor Palazuelo i AzedoDJ. Organitzen Vermuteria LU i Ajuntament de Llançà.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/vermuterialu/",
+      "source_label": "@vermuterialu",
       "checked_on": "2026-12-09"
     }
   ]
