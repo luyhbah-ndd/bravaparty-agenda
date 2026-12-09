@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-09T21:17:04Z",
+  "updated_at": "2026-12-09T22:41:51Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -6562,6 +6562,22 @@
       "checked_on": "2026-12-02",
       "start_time": "01:30",
       "description": "Nit de Nadal (24 a 25/12). Entrades a NoCashMarket.com"
+    },
+    {
+      "id": "2026-12-25-17-00-sundown-christmas-edition-girona",
+      "title": "Sundown Music Fest: Christmas Edition",
+      "date": "2026-12-25",
+      "start_time": "17:00",
+      "time_label": "17:00 - till late",
+      "venue": "Jardins Gala",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "artists": "Lia Nova, Krasi, Telästika; Terrace: Beatsker",
+      "description": "Festa de Nadal de tarda-nit amb house i electrònica. Entrades anticipades a jardinsgalarestaurant.com.",
+      "source_url": "https://www.instagram.com/p/DgvQzNsh4mt/",
+      "source_label": "@sundown_musicfest i @jardinsgala",
+      "checked_on": "2026-12-09"
     },
     {
       "id": "2026-12-25-18-30-pessebre-vivent-macanet-de-la-selva",
