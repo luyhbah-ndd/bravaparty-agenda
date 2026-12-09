@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-09T09:03:29Z",
+  "updated_at": "2026-12-09T09:21:56Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -8818,6 +8818,52 @@
       "checked_on": "2026-12-09",
       "start_time": "18:00",
       "description": "C. Girona, av. Fortalesa, Via Romana, c. Major, c. Raval i c. Ravalet"
+    },
+    {
+      "municipality": "Castelló d'Empúries",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/Dgt6TdZx86C/",
+      "source_label": "@aj_castellodempuries",
+      "status": "confirmed",
+      "id": "2026-12-13-12-30-marato-ball-en-linia-vermut-castello-d-empuries",
+      "title": "La Marató: balls en línia i vermut solidari",
+      "date": "2026-12-13",
+      "start_time": "12:30",
+      "venue": "Plaça Joan Alsina",
+      "description": "11.30 h exhibició de dansa (L'Espais en Dansa), 12.30 h balls en línia i 13 h vermut solidari de La Marató 3Cat (aportació mínima 3 €).",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "municipality": "Castelló d'Empúries",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/Dgt6TdZx86C/",
+      "source_label": "@aj_castellodempuries",
+      "status": "confirmed",
+      "id": "2026-12-13-14-00-dinar-mare-de-deu-esperanca-ball-castello-d-empuries",
+      "title": "Dinar de la Mare de Déu de l'Esperança i ball",
+      "date": "2026-12-13",
+      "start_time": "14:00",
+      "venue": "Sala Polivalent",
+      "artists": [
+        "Andreu"
+      ],
+      "checked_on": "2026-12-09"
+    },
+    {
+      "municipality": "Castelló d'Empúries",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/Dgt6TdZx86C/",
+      "source_label": "@aj_castellodempuries",
+      "status": "confirmed",
+      "id": "2026-12-13-17-00-concert-nadal-coral-castellonina-castello-d-empuries",
+      "title": "Concert de Nadal de la Coral Castellonina",
+      "date": "2026-12-13",
+      "start_time": "17:00",
+      "venue": "Capella del Convent de Santa Clara",
+      "artists": [
+        "Coral Castellonina"
+      ],
+      "checked_on": "2026-12-09"
     }
   ]
 }
