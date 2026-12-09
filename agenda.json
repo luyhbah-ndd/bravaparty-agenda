@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-09T19:30:00Z",
+  "updated_at": "2026-12-09T18:14:37Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -1448,7 +1448,7 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/cerveseria.barrivell/",
       "source_label": "@cerveseria.barrivell",
-      "checked_on": "2026-12-04",
+      "checked_on": "2026-12-09",
       "start_time": "19:00",
       "artists": [
         "Entredoscuerdas"
@@ -3512,7 +3512,7 @@
     },
     {
       "id": "2026-12-11-nit-krasi-girona",
-      "title": "Krasi",
+      "title": "Groovy Fridays: Krasi",
       "date": "2026-12-11",
       "venue": "Cerveseria del Barri Vell",
       "municipality": "Girona",
@@ -3520,8 +3520,12 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/cerveseria.barrivell/",
       "source_label": "@cerveseria.barrivell",
-      "checked_on": "2026-12-02",
-      "time_label": "Nit"
+      "checked_on": "2026-12-09",
+      "start_time": "22:00",
+      "artists": [
+        "Krasi"
+      ],
+      "description": "Música, terrassa, tapes i birra al Barri Vell."
     },
     {
       "id": "2026-12-11-nit-revival-party-sala-mariscal-l-estartit",
@@ -3928,7 +3932,7 @@
     },
     {
       "id": "2026-12-12-nit-toni-cayena-girona",
-      "title": "Toni Cayena",
+      "title": "Tapeo Rumbero: Toni Cayena",
       "date": "2026-12-12",
       "venue": "Cerveseria del Barri Vell",
       "municipality": "Girona",
@@ -3936,8 +3940,12 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/cerveseria.barrivell/",
       "source_label": "@cerveseria.barrivell",
-      "checked_on": "2026-12-02",
-      "time_label": "Nit"
+      "checked_on": "2026-12-09",
+      "start_time": "20:00",
+      "artists": [
+        "Toni Cayena"
+      ],
+      "description": "Rumba en directe amb tapes i birra al Barri Vell."
     },
     {
       "id": "2026-12-12-nit-toxik-parties-girona",
@@ -4467,7 +4475,7 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/cerveseria.barrivell/",
       "source_label": "@cerveseria.barrivell",
-      "checked_on": "2026-12-02",
+      "checked_on": "2026-12-09",
       "time_label": "Nit"
     },
     {
@@ -4727,7 +4735,7 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/cerveseria.barrivell/",
       "source_label": "@cerveseria.barrivell",
-      "checked_on": "2026-12-02",
+      "checked_on": "2026-12-09",
       "time_label": "Nit"
     },
     {
@@ -5119,7 +5127,7 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/cerveseria.barrivell/",
       "source_label": "@cerveseria.barrivell",
-      "checked_on": "2026-12-02",
+      "checked_on": "2026-12-09",
       "time_label": "Nit"
     },
     {
@@ -5207,7 +5215,7 @@
       "source_url": "https://www.instagram.com/cerveseria.barrivell/",
       "source_label": "@cerveseria.barrivell",
       "status": "confirmed",
-      "checked_on": "2026-12-02"
+      "checked_on": "2026-12-09"
     },
     {
       "id": "2026-12-25-nit-krasi-friends-el-club-girona",
