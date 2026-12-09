@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-09T00:42:27Z",
+  "updated_at": "2026-12-09T06:48:49Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -4172,10 +4172,12 @@
       "municipality": "Girona",
       "comarca": "Gironès",
       "status": "confirmed",
-      "source_url": "https://auditori.girona.cat/cat/programacio.php",
-      "source_label": "Auditori de Girona",
-      "checked_on": "2026-12-04",
-      "start_time": "18:00"
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/el-messies-participatiu/271512",
+      "source_label": "surtdecasa.cat",
+      "checked_on": "2026-12-09",
+      "start_time": "18:00",
+      "price": "28 €",
+      "artists": "Orquestra Barroca Catalana (dir. Marc Díaz); solistes Marta Esteban, Diana Martin, Martí Doñate i Joan Miquel Muñoz; Cor Cererols i cors participants"
     },
     {
       "id": "2026-12-13-dia-fira-de-nadal-santa-cristina-d-aro",
@@ -4602,10 +4604,12 @@
       "municipality": "Girona",
       "comarca": "Gironès",
       "status": "confirmed",
-      "source_url": "https://auditori.girona.cat/cat/programacio.php",
-      "source_label": "Auditori de Girona",
-      "checked_on": "2026-12-04",
-      "start_time": "19:00"
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/concert-del-cor-geriona/271514",
+      "source_label": "surtdecasa.cat",
+      "checked_on": "2026-12-09",
+      "start_time": "19:00",
+      "price": "20 € / 15 €",
+      "description": "«Les veus del temps»: Geriona Juvenil i Cor Geriona (dir. Imma Pascual), Cor Geriona Infantil (dir. Maria Ferriol) i Marc Piqué (piano)."
     },
     {
       "title": "67è Pessebre Vivent de Castell d'Aro",
@@ -4904,10 +4908,12 @@
       "municipality": "Girona",
       "comarca": "Gironès",
       "status": "confirmed",
-      "source_url": "https://auditori.girona.cat/cat/programacio.php",
-      "source_label": "Auditori de Girona",
-      "checked_on": "2026-12-04",
-      "start_time": "18:00"
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/concert-de-la-ludwig-band/271516",
+      "source_label": "surtdecasa.cat",
+      "checked_on": "2026-12-09",
+      "start_time": "18:00",
+      "price": "25 €",
+      "description": "Gira per teatres, format íntim i assegut. Entrades a auditoridegirona.koobin.cat."
     },
     {
       "municipality": "Roses",
@@ -8503,6 +8509,111 @@
       "id": "2027-01-02-19-00-quina-picant-gotham-lloret-de-mar",
       "status": "confirmed",
       "checked_on": "2026-12-09"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-09",
+      "id": "2026-12-12-18-30-quina-afa-escola-goncal-comellas-avinyonet-de-puigventos",
+      "title": "Quina de l'AFA de l'Escola Gonçal Comellas",
+      "date": "2026-12-12",
+      "start_time": "18:30",
+      "venue": "Centre Cultural Mas Pau",
+      "municipality": "Avinyonet de Puigventós",
+      "comarca": "Alt Empordà",
+      "price": "15 €",
+      "description": "Places limitades, reserva per correu a afa@afagcomellas.cat. Servei de bar. Inclou una quina benèfica per La Marató.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quina-de-lafa-de-lescola-goncal-comellas/272461",
+      "source_label": "surtdecasa.cat"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-09",
+      "id": "2026-12-12-16-00-6a-festa-del-tio-girona",
+      "title": "6a Festa del Tió de Girona",
+      "date": "2026-12-12",
+      "start_time": "16:00",
+      "end_time": "19:00",
+      "venue": "Jardins de les Pedreres",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "description": "16 h tallers; 16:30 fer cagar el tió; 17 h xocolatada popular; 17:30 espectacle infantil de Jaume Barris. Organitza l'Ajuntament de Girona.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/6a-festa-del-tio-girona/272356",
+      "source_label": "surtdecasa.cat"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-09",
+      "id": "2026-12-13-18-00-eduard-canimas-la-cosmica-del-caos-girona",
+      "title": "Eduard Canimas: «La còsmica del caos»",
+      "date": "2026-12-13",
+      "start_time": "18:00",
+      "venue": "Centre Cultural La Mercè",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": "Eduard Canimas",
+      "price": "Des de 20 €",
+      "description": "Festival NEU!. Taquilla.com també llista una sessió a les 19 h. Poques entrades disponibles.",
+      "source_url": "https://www.taquilla.com/entradas/eduard-canimas",
+      "source_label": "taquilla.com"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-09",
+      "id": "2026-12-18-23-00-nit-de-concerts-festa-major-d-hivern-cadaques",
+      "title": "Festa Major d'hivern: nit de concerts",
+      "date": "2026-12-18",
+      "start_time": "23:00",
+      "venue": "Festa Major d'hivern",
+      "municipality": "Cadaqués",
+      "comarca": "Alt Empordà",
+      "artists": "Suu, Mama Dousha, Lia Jensen",
+      "description": "Festa Major d'hivern de Cadaqués (18-20/12). El mateix dia, 17 h ball de Festa Major. Organitza l'Ajuntament de Cadaqués.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/festa-major-dhivern-de-cadaques/270733",
+      "source_label": "surtdecasa.cat"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-09",
+      "id": "2026-12-19-18-00-quina-de-festa-major-casino-cadaques",
+      "title": "Quina de Festa Major d'hivern",
+      "date": "2026-12-19",
+      "start_time": "18:00",
+      "venue": "Casino de Cadaqués",
+      "municipality": "Cadaqués",
+      "comarca": "Alt Empordà",
+      "description": "Festa Major d'hivern de Cadaqués. Al matí, 12 h sardanes amb la Cobla Foment del Montgrí.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/festa-major-dhivern-de-cadaques/270733",
+      "source_label": "surtdecasa.cat"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-09",
+      "id": "2026-12-19-23-00-xii-quina-erotica-serra-de-daro",
+      "title": "XII Quina Eròtica de Serra de Daró",
+      "date": "2026-12-19",
+      "start_time": "23:00",
+      "venue": "Pavelló municipal",
+      "municipality": "Serra de Daró",
+      "comarca": "Baix Empordà",
+      "price": "23 € (entrades a Codetickets)",
+      "description": "+18. Organitza l'Associació Cultural Serraiscienca.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/xii-quina-erotica-de-serra-de-daro/272560",
+      "source_label": "surtdecasa.cat"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-09",
+      "id": "2026-12-20-10-00-fira-dolca-la-bisbal-d-emporda",
+      "title": "Fira dolça de la Bisbal",
+      "date": "2026-12-20",
+      "start_time": "10:00",
+      "venue": "Carrer Ample",
+      "municipality": "La Bisbal d'Empordà",
+      "comarca": "Baix Empordà",
+      "price": "Gratuït",
+      "description": "10 h venda de pastissos; 11 h taller de garlandes de Nadal; 12 h ballada de sardanes.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/fira-dolca-de-la-bisbal/272577",
+      "source_label": "surtdecasa.cat"
     }
   ]
 }
