@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-09T00:41:33Z",
+  "updated_at": "2026-12-09T00:42:27Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -8447,6 +8447,60 @@
       "description": "Nit del 31. Obren a les 00:00. +25. Reserva de taules privé per WhatsApp 621 040 488.",
       "source_url": "https://www.instagram.com/stories/arionpda/",
       "source_label": "@malavida_platjadaro via @arionpda",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "title": "La Quina Picant de Gotham",
+      "venue": "Gotham Club",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "start_time": "19:00",
+      "artists": [
+        "Josep Grima",
+        "DJ Stuntman"
+      ],
+      "source_url": "https://www.instagram.com/p/DfxoGmDo_eD/",
+      "source_label": "@gotham_lloret",
+      "description": "Quina amb humor i premis a cada línia. Portes 18:15. Entrada: 3 cartrons + Superquina; part de la recaptació per a entitats de Lloret.",
+      "date": "2026-12-20",
+      "id": "2026-12-20-19-00-quina-picant-gotham-lloret-de-mar",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "title": "La Quina Picant de Gotham",
+      "venue": "Gotham Club",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "start_time": "19:00",
+      "artists": [
+        "Josep Grima",
+        "DJ Stuntman"
+      ],
+      "source_url": "https://www.instagram.com/p/DfxoGmDo_eD/",
+      "source_label": "@gotham_lloret",
+      "description": "Quina amb humor i premis a cada línia. Portes 18:15. Entrada: 3 cartrons + Superquina; part de la recaptació per a entitats de Lloret.",
+      "date": "2026-12-27",
+      "id": "2026-12-27-19-00-quina-picant-gotham-lloret-de-mar",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "title": "La Quina Picant de Gotham",
+      "venue": "Gotham Club",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "start_time": "19:00",
+      "artists": [
+        "Josep Grima",
+        "DJ Stuntman"
+      ],
+      "source_url": "https://www.instagram.com/p/DfxoGmDo_eD/",
+      "source_label": "@gotham_lloret",
+      "description": "Quina amb humor i premis a cada línia. Portes 18:15. Entrada: 3 cartrons + Superquina; part de la recaptació per a entitats de Lloret.",
+      "date": "2027-01-02",
+      "id": "2027-01-02-19-00-quina-picant-gotham-lloret-de-mar",
       "status": "confirmed",
       "checked_on": "2026-12-09"
     }
