@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-09T18:14:37Z",
+  "updated_at": "2026-12-09T18:17:10Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -4784,7 +4784,8 @@
       "checked_on": "2026-12-09",
       "start_time": "01:00",
       "end_time": "06:00",
-      "description": "Entrades a zsazsadiscotheque.com."
+      "description": "Entrades a zsazsadiscotheque.com.",
+      "price": "Anticipades des de 12 €; VIP a zsazsadiscotheque.com"
     },
     {
       "id": "2026-12-19-dia-mercat-de-nadal-palamos",
@@ -7917,9 +7918,10 @@
       ],
       "description": "Entrades anticipades (fase 2) i VIP a zsazsadiscotheque.com.",
       "status": "confirmed",
-      "checked_on": "2026-12-08",
+      "checked_on": "2026-12-09",
       "start_time": "01:00",
-      "end_time": "06:00"
+      "end_time": "06:00",
+      "price": "Anticipades des de 12 €; VIP a zsazsadiscotheque.com"
     },
     {
       "id": "2026-12-13-10-00-fireta-solidaria-de-les-escoles-palafrugell",
@@ -8423,7 +8425,7 @@
     },
     {
       "id": "2026-12-18-nit-festa-dels-petats-zsa-zsa-platja-d-aro",
-      "title": "Primera festa dels Petats",
+      "title": "Red Xmas + Primera festa dels Petats",
       "date": "2026-12-18",
       "time_label": "Nit",
       "venue": "Zsa Zsa",
@@ -8432,7 +8434,11 @@
       "source_url": "https://www.instagram.com/p/Dgqj75kI_Md/",
       "source_label": "@collaelspetats",
       "status": "confirmed",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "start_time": "01:00",
+      "end_time": "06:00",
+      "price": "Anticipades des de 12 €",
+      "description": "Nit Red Xmas a Zsa Zsa (zsazsadiscotheque.com)."
     },
     {
       "id": "2026-12-20-12-00-recital-de-nadal-de-poesia-cassa-de-la-selva",
@@ -8589,9 +8595,9 @@
         "Josep Grima",
         "DJ Stuntman"
       ],
-      "source_url": "https://www.instagram.com/p/DfxoGmDo_eD/",
-      "source_label": "@gotham_lloret",
-      "description": "Quina amb humor i premis a cada línia. Portes 18:15. Entrada: 3 cartrons + Superquina; part de la recaptació per a entitats de Lloret.",
+      "source_url": "https://gothamlloret.com/",
+      "source_label": "gothamlloret.com",
+      "description": "Quina amb humor i premis a cada línia, amb Mr. Grima i DJ Stuntman. Portes 18:15. Entrades a gothamlloret.com (+18). Part de la recaptació per a entitats de Lloret.",
       "date": "2026-12-20",
       "id": "2026-12-20-19-00-quina-picant-gotham-lloret-de-mar",
       "status": "confirmed",
@@ -8607,9 +8613,9 @@
         "Josep Grima",
         "DJ Stuntman"
       ],
-      "source_url": "https://www.instagram.com/p/DfxoGmDo_eD/",
-      "source_label": "@gotham_lloret",
-      "description": "Quina amb humor i premis a cada línia. Portes 18:15. Entrada: 3 cartrons + Superquina; part de la recaptació per a entitats de Lloret.",
+      "source_url": "https://gothamlloret.com/",
+      "source_label": "gothamlloret.com",
+      "description": "Quina amb humor i premis a cada línia, amb Mr. Grima i DJ Stuntman. Portes 18:15. Entrades a gothamlloret.com (+18). Part de la recaptació per a entitats de Lloret.",
       "date": "2026-12-27",
       "id": "2026-12-27-19-00-quina-picant-gotham-lloret-de-mar",
       "status": "confirmed",
@@ -8625,9 +8631,9 @@
         "Josep Grima",
         "DJ Stuntman"
       ],
-      "source_url": "https://www.instagram.com/p/DfxoGmDo_eD/",
-      "source_label": "@gotham_lloret",
-      "description": "Quina amb humor i premis a cada línia. Portes 18:15. Entrada: 3 cartrons + Superquina; part de la recaptació per a entitats de Lloret.",
+      "source_url": "https://gothamlloret.com/",
+      "source_label": "gothamlloret.com",
+      "description": "Quina amb humor i premis a cada línia, amb Mr. Grima i DJ Stuntman. Portes 18:15. Entrades a gothamlloret.com (+18). Part de la recaptació per a entitats de Lloret.",
       "date": "2027-01-02",
       "id": "2027-01-02-19-00-quina-picant-gotham-lloret-de-mar",
       "status": "confirmed",
@@ -8851,15 +8857,15 @@
     {
       "municipality": "Castelló d'Empúries",
       "comarca": "Alt Empordà",
-      "source_url": "https://www.instagram.com/p/Dgt6TdZx86C/",
-      "source_label": "@aj_castellodempuries",
+      "source_url": "https://www.castello.cat/castello-dempuries-se-suma-a-la-marato-de-3cat-2026-amb-una-jornada-plena-dactivitats-solidaries/",
+      "source_label": "castello.cat",
       "status": "confirmed",
       "id": "2026-12-13-12-30-marato-ball-en-linia-vermut-castello-d-empuries",
-      "title": "La Marató: balls en línia i vermut solidari",
+      "title": "La Marató: dansa, balls en línia i vermut solidari",
       "date": "2026-12-13",
-      "start_time": "12:30",
+      "start_time": "11:30",
       "venue": "Plaça Joan Alsina",
-      "description": "11.30 h exhibició de dansa (L'Espais en Dansa), 12.30 h balls en línia i 13 h vermut solidari de La Marató 3Cat (aportació mínima 3 €).",
+      "description": "11:30 exhibició de L'Espai en Dansa, 12:00 balls en línia (grup de Carme Xatart), 12:30 vermut solidari amb DJ Bushakuka (aportació mínima 3 €, íntegra per a La Marató).",
       "checked_on": "2026-12-09"
     },
     {
@@ -8881,8 +8887,8 @@
     {
       "municipality": "Castelló d'Empúries",
       "comarca": "Alt Empordà",
-      "source_url": "https://www.instagram.com/p/Dgt6TdZx86C/",
-      "source_label": "@aj_castellodempuries",
+      "source_url": "https://www.castello.cat/castello-dempuries-se-suma-a-la-marato-de-3cat-2026-amb-una-jornada-plena-dactivitats-solidaries/",
+      "source_label": "castello.cat",
       "status": "confirmed",
       "id": "2026-12-13-17-00-concert-nadal-coral-castellonina-castello-d-empuries",
       "title": "Concert de Nadal de la Coral Castellonina",
@@ -8892,7 +8898,9 @@
       "artists": [
         "Coral Castellonina"
       ],
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-09",
+      "description": "Direcció de Clàudia Coral, piano de Carles Teixidor. Aportació voluntària per a La Marató.",
+      "price": "Aportació voluntària"
     },
     {
       "venue": "Mala Vida",
@@ -9006,6 +9014,60 @@
       "source_url": "https://www.santgregori.cat/ca/ajuntament/actualitat/taller-de-torrons-artesans/",
       "source_label": "santgregori.cat",
       "checked_on": "2026-12-05"
+    },
+    {
+      "venue": "Zsa Zsa",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "start_time": "01:00",
+      "end_time": "06:00",
+      "price": "Anticipades des de 12 €; VIP a zsazsadiscotheque.com",
+      "id": "2026-12-24-01-00-nit-de-nadal-zsa-zsa-platja-d-aro",
+      "title": "Nit de Nadal a Zsa Zsa",
+      "date": "2026-12-24",
+      "source_url": "https://zsazsadiscotheque.com/esdeveniments/nit-de-nadal/",
+      "source_label": "zsazsadiscotheque.com",
+      "description": "Entrada prioritària amb anticipada fins a les 01:30.",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "Zsa Zsa",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "start_time": "01:00",
+      "end_time": "06:00",
+      "price": "Anticipades des de 12 €; VIP a zsazsadiscotheque.com",
+      "id": "2026-12-25-01-00-nadal-zsa-zsa-platja-d-aro",
+      "title": "Nadal a Zsa Zsa",
+      "date": "2026-12-25",
+      "source_url": "https://zsazsadiscotheque.com/esdeveniments/nadal/",
+      "source_label": "zsazsadiscotheque.com",
+      "description": "Entrada prioritària amb anticipada fins a les 01:30.",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2026-12-31-22-00-campanades-radio-flaixbac-platja-d-aro",
+      "title": "Campanades amb Ràdio Flaixbac",
+      "date": "2026-12-31",
+      "start_time": "22:00",
+      "end_time": "01:00",
+      "venue": "Plaça de l'Ajuntament",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Carles Pérez",
+        "Marc Frigola",
+        "Andrea Romera",
+        "El Gran Germán"
+      ],
+      "description": "Programa en directe per a tot Catalunya: bingo musical, reptes i jocs. A mitjanit, campanades amb cotilló, raïm i obsequi per als 200 primers.",
+      "price": "Gratuït",
+      "source_url": "https://www.visitplatjadaro.com/es/actividades-de-interes/297/las-campanadas-de-radio-flaixbac",
+      "source_label": "visitplatjadaro.com",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
     }
   ]
 }
