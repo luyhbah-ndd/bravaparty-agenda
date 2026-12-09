@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-09T18:17:10Z",
+  "updated_at": "2026-12-09T18:30:11Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -3833,7 +3833,7 @@
       "source_url": "https://lamirona.cat/2026/12/12/la-sotana-ypnosi/",
       "source_label": "lamirona.cat",
       "status": "confirmed",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-09"
     },
     {
       "status": "confirmed",
@@ -4825,9 +4825,10 @@
       "status": "confirmed",
       "source_url": "https://lamirona.cat/",
       "source_label": "lamirona.cat",
-      "checked_on": "2026-12-04",
+      "checked_on": "2026-12-09",
       "time_label": "Nit",
-      "description": "Entrades exhaurides segons la web de la sala."
+      "description": "Entrades exhaurides segons la web de la sala.",
+      "price": "Entrades exhaurides"
     },
     {
       "id": "2026-12-19-nit-la-mona-ngel-vs-dimoni-salt",
@@ -9066,6 +9067,207 @@
       "price": "Gratuït",
       "source_url": "https://www.visitplatjadaro.com/es/actividades-de-interes/297/las-campanadas-de-radio-flaixbac",
       "source_label": "visitplatjadaro.com",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "time_label": "Nit",
+      "source_url": "https://www.lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "id": "2026-12-26-nit-la-mona-de-nadal-salt",
+      "title": "La Mona de Nadal",
+      "date": "2026-12-26",
+      "artists": [
+        "DJ Genkie",
+        "DJ Astra"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "time_label": "Nit",
+      "source_url": "https://www.lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "id": "2027-01-08-nit-born-to-band-tribut-a-bruce-springsteen-salt",
+      "title": "Born to Band, tribut a Bruce Springsteen",
+      "date": "2027-01-08",
+      "artists": [
+        "Born to Band"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "time_label": "Nit",
+      "source_url": "https://www.lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "id": "2027-01-09-nit-ignasi-barris-oli-de-cop-salt",
+      "title": "Ignasi Barris + Oli de Cop",
+      "date": "2027-01-09",
+      "artists": [
+        "Ignasi Barris",
+        "Oli de Cop"
+      ],
+      "description": "Cicle Periscopi.",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "time_label": "Nit",
+      "source_url": "https://www.lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "id": "2027-01-15-nit-la-primera-gresca-salt",
+      "title": "La Primera Gresca",
+      "date": "2027-01-15",
+      "artists": [
+        "Fetus",
+        "Santa Mandra",
+        "Pascual i els Desnatats",
+        "El Foment"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "time_label": "Nit",
+      "source_url": "https://www.lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "id": "2027-01-16-nit-gran-nit-del-neu-festival-salt",
+      "title": "Gran Nit del NEU! Festival",
+      "date": "2027-01-16",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "time_label": "Nit",
+      "source_url": "https://www.lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "id": "2027-01-22-nit-el-ultimo-tributo-tribut-a-el-ultimo-de-la-fila-salt",
+      "title": "El Último Tributo, tribut a El Último de la Fila",
+      "date": "2027-01-22",
+      "artists": [
+        "El Último Tributo"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "time_label": "Nit",
+      "source_url": "https://www.lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "id": "2027-01-29-nit-radikal-fest-salt",
+      "title": "Radikal Fest",
+      "date": "2027-01-29",
+      "artists": [
+        "Soziedad Alkoholika",
+        "Kaos Urbano",
+        "Kop",
+        "Último Rekurso"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "time_label": "Nit",
+      "source_url": "https://www.lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "id": "2027-01-30-nit-el-chojin-salt",
+      "title": "El Chojin",
+      "date": "2027-01-30",
+      "artists": [
+        "El Chojin"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "time_label": "Nit",
+      "source_url": "https://www.lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "id": "2027-02-06-nit-pedra-tribut-a-extremoduro-salt",
+      "title": "Pedrá, tribut a Extremoduro",
+      "date": "2027-02-06",
+      "artists": [
+        "Pedrá"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "time_label": "Nit",
+      "source_url": "https://www.lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "id": "2027-02-12-nit-xarim-presenta-punt-de-creu-salt",
+      "title": "Xarim presenta Punt de creu",
+      "date": "2027-02-12",
+      "artists": [
+        "Xarim"
+      ],
+      "description": "Black Music Festival.",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "time_label": "Nit",
+      "source_url": "https://www.lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "id": "2027-02-13-nit-louis-cato-salt",
+      "title": "Louis Cato",
+      "date": "2027-02-13",
+      "artists": [
+        "Louis Cato"
+      ],
+      "description": "Black Music Festival.",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "time_label": "Nit",
+      "source_url": "https://www.lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "id": "2027-02-27-nit-robert-finley-salt",
+      "title": "Robert Finley",
+      "date": "2027-02-27",
+      "artists": [
+        "Robert Finley"
+      ],
+      "description": "Black Music Festival.",
       "status": "confirmed",
       "checked_on": "2026-12-09"
     }
