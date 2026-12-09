@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-08T14:50:00Z",
+  "updated_at": "2026-12-09T00:18:20Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -8254,6 +8254,98 @@
       "checked_on": "2026-12-08",
       "start_time": "10:30",
       "description": "10.30–13 h i 17–19.30 h"
+    },
+    {
+      "id": "2026-12-18-23-00-10-anys-grand-cafe-latino-lloret-de-mar",
+      "title": "10 anys de Grand Café Latino: reguetón antic",
+      "date": "2026-12-18",
+      "start_time": "23:00",
+      "end_time": "03:00",
+      "venue": "Grand Café Latino",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/p/DgsYyPKKg4g/",
+      "source_label": "@grandcafelatino",
+      "description": "Festa d'aniversari amb el millor reguetón de sempre. Més detalls durant la setmana.",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2027-01-01-00-00-cap-d-any-mas-sorrer-gualta",
+      "title": "Cap d'Any al Mas Sorrer",
+      "date": "2027-01-01",
+      "start_time": "00:00",
+      "end_time": "04:00",
+      "venue": "Mas Sorrer",
+      "municipality": "Gualta",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Koa",
+        "Xirgo"
+      ],
+      "price": "25 € (beguda inclosa)",
+      "source_url": "https://www.instagram.com/p/DgsfXRzjWb6/",
+      "source_label": "@massorrer",
+      "description": "Nit del 31 de desembre. Entrades a l'app.",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2026-12-11-23-00-les-il-legals-la-ruina-palamos",
+      "title": "Les Il·legals: «Las lobas no duermen»",
+      "date": "2026-12-11",
+      "start_time": "23:00",
+      "venue": "La Ruina",
+      "municipality": "Palamós",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/DgrzuTAKsEn/",
+      "source_label": "@les_il.legals",
+      "description": "Festa fins que el cos digui prou, a la plaça de Sant Pere.",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2026-12-18-nit-festa-dels-petats-zsa-zsa-platja-d-aro",
+      "title": "Primera festa dels Petats",
+      "date": "2026-12-18",
+      "time_label": "Nit",
+      "venue": "Zsa Zsa",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/Dgqj75kI_Md/",
+      "source_label": "@collaelspetats",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2026-12-20-12-00-recital-de-nadal-de-poesia-cassa-de-la-selva",
+      "title": "Recital de Nadal de poesia",
+      "date": "2026-12-20",
+      "start_time": "12:00",
+      "venue": "Sala Galà - Auditori",
+      "municipality": "Cassà de la Selva",
+      "comarca": "Gironès",
+      "price": "Gratuït",
+      "source_url": "https://www.instagram.com/p/Dgr2ru8G1x-/",
+      "source_label": "@ajcassa",
+      "description": "A càrrec de Marxants de Paraules.",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2026-12-31-23-30-festa-cap-d-any-espai-ridaura-santa-cristina-d-aro",
+      "title": "Festa de Cap d'Any amb DJ",
+      "date": "2026-12-31",
+      "start_time": "23:30",
+      "venue": "Espai Ridaura",
+      "municipality": "Santa Cristina d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "Entrada gratuïta",
+      "source_url": "https://www.instagram.com/p/Dgr2b8GI3ni/",
+      "source_label": "@colladegrills",
+      "description": "Raïm, DJ tota la nit i alguna sorpresa. Organitza l'Ajuntament amb la Colla de Grills.",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
     }
   ]
 }
