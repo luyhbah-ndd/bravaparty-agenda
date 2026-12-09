@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-09T00:20:09Z",
+  "updated_at": "2026-12-09T00:41:33Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -4765,7 +4765,10 @@
       "artists": "Ruggy, Alecs, Sanabras",
       "source_url": "https://www.instagram.com/p/DgdJvsKEdJl/",
       "source_label": "@desmayo_fest",
-      "checked_on": "2026-12-02"
+      "checked_on": "2026-12-09",
+      "start_time": "01:00",
+      "end_time": "06:00",
+      "description": "Entrades a zsazsadiscotheque.com."
     },
     {
       "id": "2026-12-19-dia-mercat-de-nadal-palamos",
