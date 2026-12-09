@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-09T06:48:49Z",
+  "updated_at": "2026-12-09T09:03:29Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -7779,6 +7779,100 @@
       "time_label": "Horari de la Fundació (fins al 9/1)"
     },
     {
+      "id": "2026-12-09-00-00-mercat-de-nadal-figueres",
+      "title": "Mercat de Nadal",
+      "date": "2026-12-09",
+      "venue": "La Rambla",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/mercat-de-nadal-de-figueres/271943",
+      "source_label": "surtdecasa.cat",
+      "checked_on": "2026-12-09",
+      "time_label": "11–14 h i 16.30–20.30 h (fins al 24/12)"
+    },
+    {
+      "id": "2026-12-09-00-00-mercat-de-nadal-girona",
+      "title": "Mercat de Nadal",
+      "date": "2026-12-09",
+      "venue": "Plaça de la Independència",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/mercat-de-nadal-girona/272358",
+      "source_label": "surtdecasa.cat",
+      "checked_on": "2026-12-09",
+      "time_label": "Cada dia 10.30–21 h · tancat 25 i 26/12 i 1/1 (fins al 5/1)",
+      "price": "Gratuït"
+    },
+    {
+      "id": "2026-12-09-00-00-fira-de-nadal-casetes-i-tobogan-gegant-lloret-de-mar",
+      "title": "Fira de Nadal (casetes i tobogan gegant)",
+      "date": "2026-12-09",
+      "venue": "Passeig Jacint Verdaguer",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://www.lloret.cat/sites/nadal/",
+      "source_label": "lloret.cat",
+      "checked_on": "2026-12-09",
+      "time_label": "Casetes 10.30–21.30 h (obertes 27–29/11, 4–8, 11–13, 18–20 i 22–27/12 i 1–10/1) · tobogan des de l'1/12 (fins al 10/1)",
+      "price": "Tobogan 5 € (3 baixades)"
+    },
+    {
+      "id": "2026-12-09-00-00-pista-de-gel-davant-del-mar-lloret-de-mar",
+      "title": "Pista de gel davant del mar",
+      "date": "2026-12-09",
+      "venue": "Passeig Jacint Verdaguer",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://www.lloret.cat/sites/nadal/",
+      "source_label": "lloret.cat",
+      "checked_on": "2026-12-09",
+      "time_label": "11–22 h · 24 i 31/12 11–19 h · 25/12, 1 i 6/1 17–22 h · 5/1 11–18 h (fins al 10/1)",
+      "price": "8 € / 30 min"
+    },
+    {
+      "id": "2026-12-09-00-00-xxiii-mostra-de-pessebres-i-diorames-mont-ras",
+      "title": "XXIII Mostra de Pessebres i Diorames",
+      "date": "2026-12-09",
+      "venue": "Sala Polivalent de l'Ajuntament",
+      "municipality": "Mont-ras",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://mont-ras.cat/viu-el-nadal-a-mont-ras-3/",
+      "source_label": "mont-ras.cat",
+      "checked_on": "2026-12-09",
+      "time_label": "D'11 a 13 h i de 17 a 20 h; del 8 al 24/1, només caps de setmana (fins al 24/1)"
+    },
+    {
+      "id": "2026-12-09-00-00-pessebre-municipal-de-joan-carles-osuna-hostalric",
+      "title": "Pessebre municipal (de Joan Carles Osuna)",
+      "date": "2026-12-09",
+      "venue": "Centre Cultural Serafí Pitarra",
+      "municipality": "Hostalric",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
+      "source_label": "femturisme.cat",
+      "checked_on": "2026-12-09",
+      "time_label": "Horari del centre (fins al 7/1)"
+    },
+    {
+      "id": "2026-12-09-00-00-exposicio-de-pessebres-de-lluis-lloveras-hostalric",
+      "title": "Exposició de pessebres de Lluís Lloveras",
+      "date": "2026-12-09",
+      "venue": "Oficina de Turisme d'Hostalric",
+      "municipality": "Hostalric",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
+      "source_label": "femturisme.cat",
+      "checked_on": "2026-12-09",
+      "time_label": "Tancat 24, 25, 26 i 31/12 i 1 i 6/1 (fins al 7/1)"
+    },
+    {
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
       "source_label": "@zsazsadiscotheque via @arionpda",
@@ -8557,6 +8651,20 @@
       "source_label": "taquilla.com"
     },
     {
+      "id": "2026-12-13-10-00-3a-fira-de-nadal-hostalric",
+      "title": "3a Fira de Nadal",
+      "date": "2026-12-13",
+      "venue": "Plaça dels Bous",
+      "municipality": "Hostalric",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
+      "source_label": "femturisme.cat",
+      "checked_on": "2026-12-09",
+      "start_time": "10:00",
+      "description": "Fins a les 19 h · art, artesania, gastronomia i música"
+    },
+    {
       "status": "confirmed",
       "checked_on": "2026-12-09",
       "id": "2026-12-18-23-00-nit-de-concerts-festa-major-d-hivern-cadaques",
@@ -8601,6 +8709,19 @@
       "source_label": "surtdecasa.cat"
     },
     {
+      "id": "2026-12-19-11-30-pallassos-i-cancons-i-cagada-del-tio-hostalric",
+      "title": "«Pallassos i Cançons» i cagada del Tió",
+      "date": "2026-12-19",
+      "venue": "Plaça M. Teresa de Gelcen",
+      "municipality": "Hostalric",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
+      "source_label": "femturisme.cat",
+      "checked_on": "2026-12-09",
+      "start_time": "11:30"
+    },
+    {
       "status": "confirmed",
       "checked_on": "2026-12-09",
       "id": "2026-12-20-10-00-fira-dolca-la-bisbal-d-emporda",
@@ -8614,6 +8735,89 @@
       "description": "10 h venda de pastissos; 11 h taller de garlandes de Nadal; 12 h ballada de sardanes.",
       "source_url": "https://surtdecasa.cat/emporda/agenda/2026/fira-dolca-de-la-bisbal/272577",
       "source_label": "surtdecasa.cat"
+    },
+    {
+      "id": "2026-12-26-10-30-recepcio-del-patge-reial-i-taller-de-fan-hostalric",
+      "title": "Recepció del patge reial i taller de fanalets",
+      "date": "2026-12-26",
+      "venue": "Plaça de l'escola",
+      "municipality": "Hostalric",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
+      "source_label": "femturisme.cat",
+      "checked_on": "2026-12-09",
+      "start_time": "10:30",
+      "description": "Fins a les 13.30 h"
+    },
+    {
+      "id": "2026-12-28-16-00-parc-infantil-de-nadal-fins-a-12-anys-hostalric",
+      "title": "Parc infantil de Nadal (fins a 12 anys)",
+      "date": "2026-12-28",
+      "venue": "Pavelló 1 de la ZEM",
+      "municipality": "Hostalric",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
+      "source_label": "femturisme.cat",
+      "checked_on": "2026-12-09",
+      "start_time": "16:00",
+      "description": "Fins a les 20 h"
+    },
+    {
+      "id": "2026-12-29-16-00-parc-infantil-de-nadal-fins-a-12-anys-hostalric",
+      "title": "Parc infantil de Nadal (fins a 12 anys)",
+      "date": "2026-12-29",
+      "venue": "Pavelló 1 de la ZEM",
+      "municipality": "Hostalric",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
+      "source_label": "femturisme.cat",
+      "checked_on": "2026-12-09",
+      "start_time": "16:00",
+      "description": "Fins a les 20 h"
+    },
+    {
+      "id": "2027-01-01-17-00-posta-de-sol-de-cap-d-any-al-castell-amb-hostalric",
+      "title": "Posta de sol de Cap d'Any al castell, amb sardanes i xocolatada",
+      "date": "2027-01-01",
+      "venue": "Castell d'Hostalric (Dent de Serra, accés Portal de Carros)",
+      "municipality": "Hostalric",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
+      "source_label": "femturisme.cat",
+      "checked_on": "2026-12-09",
+      "start_time": "17:00"
+    },
+    {
+      "id": "2027-01-03-17-00-tarda-magica-dels-reis-d-orient-hostalric",
+      "title": "Tarda màgica dels Reis d'Orient",
+      "date": "2027-01-03",
+      "venue": "Plaça M. Teresa de Gelcen",
+      "municipality": "Hostalric",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
+      "source_label": "femturisme.cat",
+      "checked_on": "2026-12-09",
+      "start_time": "17:00",
+      "description": "Fins a les 20 h"
+    },
+    {
+      "id": "2027-01-05-18-00-cavalcada-de-reis-centenari-de-la-primer-hostalric",
+      "title": "Cavalcada de Reis (centenari de la primera, del 1927)",
+      "date": "2027-01-05",
+      "venue": "Carrers de la vila",
+      "municipality": "Hostalric",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
+      "source_label": "femturisme.cat",
+      "checked_on": "2026-12-09",
+      "start_time": "18:00",
+      "description": "C. Girona, av. Fortalesa, Via Romana, c. Major, c. Raval i c. Ravalet"
     }
   ]
 }
