@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-09T00:18:20Z",
+  "updated_at": "2026-12-09T00:19:39Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -7798,11 +7798,13 @@
       "venue": "Zsa Zsa",
       "artists": [
         "Pucho",
-        "Sanabria"
+        "Sanabras"
       ],
-      "description": "Entrades i VIP a zsazsadiscotheque.com.",
+      "description": "Entrades anticipades (fase 2) i VIP a zsazsadiscotheque.com.",
       "status": "confirmed",
-      "checked_on": "2026-12-08"
+      "checked_on": "2026-12-08",
+      "start_time": "01:00",
+      "end_time": "06:00"
     },
     {
       "id": "2026-12-13-10-00-fireta-solidaria-de-les-escoles-palafrugell",
@@ -8344,6 +8346,86 @@
       "source_url": "https://www.instagram.com/p/Dgr2b8GI3ni/",
       "source_label": "@colladegrills",
       "description": "Raïm, DJ tota la nit i alguna sorpresa. Organitza l'Ajuntament amb la Colla de Grills.",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "Mala Vida",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "source_label": "@malavida_platjadaro via @arionpda",
+      "id": "2026-12-24-nit-nadals-de-mala-vida-pau-viaro-platja-d-aro",
+      "title": "Els Nadals de Mala Vida: Deejay Pau Viaro",
+      "date": "2026-12-24",
+      "time_label": "Nit",
+      "artists": [
+        "Deejay Pau Viaro"
+      ],
+      "description": "Sessió de tarda a les 18 h i de nit a les 22 h.",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "Mala Vida",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "source_label": "@malavida_platjadaro via @arionpda",
+      "id": "2026-12-25-nit-nadals-de-mala-vida-tito-pianas-platja-d-aro",
+      "title": "Els Nadals de Mala Vida: Deejay Tito Pianas",
+      "date": "2026-12-25",
+      "time_label": "Nit",
+      "artists": [
+        "Deejay Tito Pianas"
+      ],
+      "description": "Sessió de tarda a les 18 h i de nit a les 22 h.",
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "Mala Vida",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "source_label": "@malavida_platjadaro via @arionpda",
+      "id": "2026-12-26-18-00-tardeo-remix-mala-vida-platja-d-aro",
+      "title": "Tardeo Remix: Mike Platinas vs. Tito Pianas",
+      "date": "2026-12-26",
+      "start_time": "18:00",
+      "artists": [
+        "Mike Platinas",
+        "Tito Pianas"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "Mala Vida",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "source_label": "@malavida_platjadaro via @arionpda",
+      "id": "2026-12-26-22-00-marc-dunjo-mala-vida-platja-d-aro",
+      "title": "Sessió de nit amb Deejay Marc Dunjo",
+      "date": "2026-12-26",
+      "start_time": "22:00",
+      "artists": [
+        "Deejay Marc Dunjo"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2026-12-26-nit-soldout-costabrava-x-zsa-zsa-platja-d-aro",
+      "title": "Soldout Costa Brava x Zsa Zsa",
+      "date": "2026-12-26",
+      "time_label": "Nit",
+      "venue": "Zsa Zsa",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "source_label": "@zsazsadiscotheque via @arionpda",
       "status": "confirmed",
       "checked_on": "2026-12-09"
     }
