@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-09T17:38:06Z",
+  "updated_at": "2026-12-09T19:30:00Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -3419,10 +3419,12 @@
       "municipality": "Girona",
       "comarca": "Gironès",
       "status": "confirmed",
-      "source_url": "https://www.songkick.com/es/metro-areas/56332-spain-girona",
-      "source_label": "Songkick",
-      "checked_on": "2026-12-04",
-      "start_time": "20:00"
+      "source_url": "https://www.laplaneta.cat/ca/programacio/c/1554-pareidolies-orchestra-fireluche.html",
+      "source_label": "laplaneta.cat",
+      "checked_on": "2026-12-07",
+      "start_time": "20:00",
+      "price": "Des de 15 € (venda a DICE)",
+      "description": "Festival NEU! (cicle Pareidolies)."
     },
     {
       "municipality": "Roses",
@@ -3486,7 +3488,7 @@
         "Yailin La Más Viral",
         "AARPA"
       ],
-      "description": "Divendres. Entrades a ultraclubmillennium.com",
+      "description": "Divendres. Inici de l'acte a les 23 h. Entrades a Xceed. Bus d'anada i tornada des de Figueres (23 h) i Girona (pl. Poeta Marquina, 23:40), subjecte a demanda; no inclou l'entrada.",
       "start_time": "23:00"
     },
     {
@@ -3822,12 +3824,12 @@
       "municipality": "Salt",
       "comarca": "Gironès",
       "artists": "La Sotana (en directe), Ypnosi",
-      "price": "Anticipada 21 €",
+      "price": "Entrades exhaurides",
       "description": "Portes a les 20:30 h.",
       "source_url": "https://lamirona.cat/2026/12/12/la-sotana-ypnosi/",
       "source_label": "lamirona.cat",
       "status": "confirmed",
-      "checked_on": "2026-12-02"
+      "checked_on": "2026-12-07"
     },
     {
       "status": "confirmed",
@@ -3945,12 +3947,14 @@
       "municipality": "Girona",
       "comarca": "Gironès",
       "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DgYC0T6x0B9/",
-      "source_label": "@lapacagirona",
-      "checked_on": "2026-12-02",
-      "time_label": "Nit",
+      "source_url": "https://www.toxikparties.com/event/phat-otiz-apocalypz-12-desembre/",
+      "source_label": "toxikparties.com",
+      "checked_on": "2026-12-07",
+      "time_label": "Nit (00:00)",
       "artists": "Phat Otiz, Apocalipz, Lobitotek, Pau Miau vs Elektro6, Electrotek",
-      "description": "Festa ajornada per la pluja. +18. Anticipades a toxikparties.com."
+      "description": "Festa reprogramada per a la nit del dissabte 12 al diumenge 13 de desembre. Programa 00-06 h. +18. Hora de portes i preu pendents.",
+      "start_time": "00:00",
+      "end_time": "06:00"
     },
     {
       "id": "2026-12-12-nit-motosierras-can-shelabi-cadaques",
@@ -8934,6 +8938,66 @@
       "source_url": "https://www.instagram.com/vermuterialu/",
       "source_label": "@vermuterialu",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2026-12-12-12-00-paco-pecado-la-volta-girona",
+      "title": "Paco Pecado (La Volta #59, Festival NEU!)",
+      "date": "2026-12-12",
+      "start_time": "12:00",
+      "venue": "Plaça de l'Assumpció (Sant Narcís)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": "Paco Pecado",
+      "price": "Gratuït",
+      "status": "confirmed",
+      "source_url": "https://app.girona.cat/agenda/i/1796541032age55579/paco-pecado",
+      "source_label": "app.girona.cat · neuhome.org",
+      "checked_on": "2026-12-07"
+    },
+    {
+      "id": "2026-12-12-16-00-fira-de-nadal-sant-gregori",
+      "title": "Fira de Nadal de Sant Gregori",
+      "date": "2026-12-12",
+      "start_time": "16:00",
+      "end_time": "20:00",
+      "venue": "Plaça de l'Ajuntament i Centre Cívic",
+      "municipality": "Sant Gregori",
+      "comarca": "Gironès",
+      "price": "Entrada lliure · xocolatada solidària 2 €",
+      "description": "Coral a les 17 h, xocolatada solidària a les 18 h i «El camí de Nadal» (La Bleda) a les 18:30 a l'escenari de la plaça.",
+      "status": "confirmed",
+      "source_url": "https://www.santgregori.cat/ca/ajuntament/actualitat/fira-de-nadal-2026/",
+      "source_label": "santgregori.cat",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "2026-12-13-17-30-subhasta-solidaria-la-marato-sant-gregori",
+      "title": "Subhasta solidària d'obres d'art per La Marató",
+      "date": "2026-12-13",
+      "start_time": "17:30",
+      "venue": "Centre Cívic",
+      "municipality": "Sant Gregori",
+      "comarca": "Gironès",
+      "description": "Organitza l'Ateneu de la Vall de Llémena.",
+      "status": "confirmed",
+      "source_url": "https://www.santgregori.cat/ca/ajuntament/actualitat/sant-gregori-amb-la-marato/",
+      "source_label": "santgregori.cat",
+      "checked_on": "2026-12-05"
+    },
+    {
+      "id": "2026-12-15-17-30-taller-de-torrons-sant-gregori",
+      "title": "Taller de torrons artesans",
+      "date": "2026-12-15",
+      "start_time": "17:30",
+      "venue": "Cal Bolet",
+      "municipality": "Sant Gregori",
+      "comarca": "Gironès",
+      "price": "40 € (20 € amb Targeta Cultura o Carnet Jove)",
+      "description": "Places limitades; inscripció prèvia.",
+      "status": "confirmed",
+      "source_url": "https://www.santgregori.cat/ca/ajuntament/actualitat/taller-de-torrons-artesans/",
+      "source_label": "santgregori.cat",
+      "checked_on": "2026-12-05"
     }
   ]
 }
