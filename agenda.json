@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-10T09:00:55Z",
+  "updated_at": "2026-12-10T17:25:46Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -4109,6 +4109,21 @@
       "description": "Divendres a mitjanit."
     },
     {
+      "id": "2026-12-11-17-00-fira-delicium-dolcos-de-convents-i-mones-besalu",
+      "title": "Fira Delícium: dolços de convents i monestirs (1a edició)",
+      "date": "2026-12-11",
+      "venue": "Plaça dels Claustres",
+      "municipality": "Besalú",
+      "comarca": "Garrotxa",
+      "status": "confirmed",
+      "source_url": "https://firadelicium.com/",
+      "source_label": "firadelicium.com",
+      "checked_on": "2026-12-10",
+      "start_time": "17:00",
+      "price": "Entrada gratuïta",
+      "description": "Fins a les 20 h. Torrons, polvorons, rovells de Santa Clara, teules, massapans, vins i licors de deu comunitats religioses"
+    },
+    {
       "id": "2026-12-12-nit-toxik-parties-girona",
       "title": "LaPaca x Toxik Parties",
       "date": "2026-12-12",
@@ -4779,6 +4794,51 @@
       "checked_on": "2026-12-07"
     },
     {
+      "id": "2026-12-12-10-00-fira-delicium-dolcos-de-convents-i-mones-besalu",
+      "title": "Fira Delícium: dolços de convents i monestirs (1a edició)",
+      "date": "2026-12-12",
+      "venue": "Plaça dels Claustres",
+      "municipality": "Besalú",
+      "comarca": "Garrotxa",
+      "status": "confirmed",
+      "source_url": "https://firadelicium.com/",
+      "source_label": "firadelicium.com",
+      "checked_on": "2026-12-10",
+      "start_time": "10:00",
+      "price": "Entrada gratuïta",
+      "description": "Fins a les 19 h. Torrons, polvorons, rovells de Santa Clara, teules, massapans, vins i licors de deu comunitats religioses"
+    },
+    {
+      "id": "2026-12-12-12-00-conferencia-viatge-al-voltant-d-un-capit-besalu",
+      "title": "Conferència «Viatge al voltant d'un capitell» (Fira Delícium)",
+      "date": "2026-12-12",
+      "venue": "Sala Gòtica de la Cúria Reial",
+      "municipality": "Besalú",
+      "comarca": "Garrotxa",
+      "status": "confirmed",
+      "source_url": "https://gironanoticies.com/besalu-estrena-delicium-la-primera-fira-de-catalunya-dedicada-als-dolcos-de-convents-i-monestirs/",
+      "source_label": "gironanoticies.com",
+      "checked_on": "2026-12-10",
+      "start_time": "12:00",
+      "price": "Gratuït",
+      "description": "A càrrec del Dr. Gerardo Boto. Accés lliure"
+    },
+    {
+      "id": "2026-12-12-16-00-concert-del-trio-blanc-i-negre-fira-deli-besalu",
+      "title": "Concert del Trio Blanc i Negre (Fira Delícium)",
+      "date": "2026-12-12",
+      "venue": "Plaça dels Claustres",
+      "municipality": "Besalú",
+      "comarca": "Garrotxa",
+      "status": "confirmed",
+      "source_url": "https://gironanoticies.com/besalu-estrena-delicium-la-primera-fira-de-catalunya-dedicada-als-dolcos-de-convents-i-monestirs/",
+      "source_label": "gironanoticies.com",
+      "checked_on": "2026-12-10",
+      "start_time": "16:00",
+      "price": "Gratuït",
+      "description": "Tres antics escolans de Montserrat. Accés lliure"
+    },
+    {
       "id": "2026-12-13-10-00-en-carn-propia-laboratori-de-dansa-pals",
       "title": "«En carn pròpia»: laboratori de dansa",
       "date": "2026-12-13",
@@ -5071,6 +5131,21 @@
       "source_label": "instagram.com",
       "checked_on": "2026-12-10",
       "start_time": "17:00"
+    },
+    {
+      "id": "2026-12-13-10-00-fira-delicium-dolcos-de-convents-i-mones-besalu",
+      "title": "Fira Delícium: dolços de convents i monestirs (1a edició)",
+      "date": "2026-12-13",
+      "venue": "Plaça dels Claustres",
+      "municipality": "Besalú",
+      "comarca": "Garrotxa",
+      "status": "confirmed",
+      "source_url": "https://firadelicium.com/",
+      "source_label": "firadelicium.com",
+      "checked_on": "2026-12-10",
+      "start_time": "10:00",
+      "price": "Entrada gratuïta",
+      "description": "Fins a les 19 h. Torrons, polvorons, rovells de Santa Clara, teules, massapans, vins i licors de deu comunitats religioses"
     },
     {
       "id": "2026-12-14-20-00-pianofortissimo-glenn-gould-hereafter-projeccio-girona",
