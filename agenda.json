@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-09T22:41:51Z",
+  "updated_at": "2026-12-10T09:00:55Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -3676,6 +3676,113 @@
       "checked_on": "2026-12-09"
     },
     {
+      "id": "2026-12-10-00-00-mercat-de-nadal-figueres",
+      "title": "Mercat de Nadal",
+      "date": "2026-12-10",
+      "venue": "La Rambla",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/mercat-de-nadal-de-figueres/271943",
+      "source_label": "surtdecasa.cat",
+      "checked_on": "2026-12-10",
+      "time_label": "11–14 h i 16.30–20.30 h (fins al 24/12)"
+    },
+    {
+      "id": "2026-12-10-00-00-mercat-de-nadal-girona",
+      "title": "Mercat de Nadal",
+      "date": "2026-12-10",
+      "venue": "Plaça de la Independència",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/mercat-de-nadal-girona/272358",
+      "source_label": "surtdecasa.cat",
+      "checked_on": "2026-12-10",
+      "time_label": "Cada dia 10.30–21 h · tancat 25 i 26/12 i 1/1 (fins al 5/1)",
+      "price": "Gratuït"
+    },
+    {
+      "id": "2026-12-10-00-00-fira-de-nadal-casetes-i-tobogan-gegant-lloret-de-mar",
+      "title": "Fira de Nadal (casetes i tobogan gegant)",
+      "date": "2026-12-10",
+      "venue": "Passeig Jacint Verdaguer",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://www.lloret.cat/sites/nadal/",
+      "source_label": "lloret.cat",
+      "checked_on": "2026-12-10",
+      "time_label": "Casetes 10.30–21.30 h (obertes 27–29/11, 4–8, 11–13, 18–20 i 22–27/12 i 1–10/1) · tobogan des de l'1/12 (fins al 10/1)",
+      "price": "Tobogan 5 € (3 baixades)"
+    },
+    {
+      "id": "2026-12-10-00-00-pista-de-gel-davant-del-mar-lloret-de-mar",
+      "title": "Pista de gel davant del mar",
+      "date": "2026-12-10",
+      "venue": "Passeig Jacint Verdaguer",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://www.lloret.cat/sites/nadal/",
+      "source_label": "lloret.cat",
+      "checked_on": "2026-12-10",
+      "time_label": "11–22 h · 24 i 31/12 11–19 h · 25/12, 1 i 6/1 17–22 h · 5/1 11–18 h (fins al 10/1)",
+      "price": "8 € / 30 min"
+    },
+    {
+      "id": "2026-12-10-00-00-xxiii-mostra-de-pessebres-i-diorames-mont-ras",
+      "title": "XXIII Mostra de Pessebres i Diorames",
+      "date": "2026-12-10",
+      "venue": "Sala Polivalent de l'Ajuntament",
+      "municipality": "Mont-ras",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://mont-ras.cat/viu-el-nadal-a-mont-ras-3/",
+      "source_label": "mont-ras.cat",
+      "checked_on": "2026-12-10",
+      "time_label": "D'11 a 13 h i de 17 a 20 h; del 8 al 24/1, només caps de setmana (fins al 24/1)"
+    },
+    {
+      "id": "2026-12-10-00-00-pessebre-a-la-fundacio-josep-pla-palafrugell",
+      "title": "Pessebre a la Fundació Josep Pla",
+      "date": "2026-12-10",
+      "venue": "Fundació Josep Pla",
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://nadal.palafrugell.cat/agenda.html",
+      "source_label": "nadal.palafrugell.cat",
+      "checked_on": "2026-12-10",
+      "time_label": "Horari de la Fundació (fins al 9/1)"
+    },
+    {
+      "id": "2026-12-10-00-00-pessebre-municipal-de-joan-carles-osuna-hostalric",
+      "title": "Pessebre municipal (de Joan Carles Osuna)",
+      "date": "2026-12-10",
+      "venue": "Centre Cultural Serafí Pitarra",
+      "municipality": "Hostalric",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
+      "source_label": "femturisme.cat",
+      "checked_on": "2026-12-10",
+      "time_label": "Horari del centre (fins al 7/1)"
+    },
+    {
+      "id": "2026-12-10-00-00-exposicio-de-pessebres-de-lluis-lloveras-hostalric",
+      "title": "Exposició de pessebres de Lluís Lloveras",
+      "date": "2026-12-10",
+      "venue": "Oficina de Turisme d'Hostalric",
+      "municipality": "Hostalric",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
+      "source_label": "femturisme.cat",
+      "checked_on": "2026-12-10",
+      "time_label": "Tancat 24, 25, 26 i 31/12 i 1 i 6/1 (fins al 7/1)"
+    },
+    {
       "id": "2026-12-11-00-30-la-nostra-club-salt",
       "title": "la nostrA CLUB: trap, reggaeton i urbà català",
       "date": "2026-12-11",
@@ -4951,6 +5058,19 @@
       "checked_on": "2026-12-03",
       "time_label": "Dia",
       "description": "Tallers, espectacles familiars, música en directe i Pare Noel. Vermut amb Llucià Ferrer (cal inscripció: vermut@grupflaix.cat)."
+    },
+    {
+      "id": "2026-12-13-17-00-concert-de-nadal-de-la-coral-castellonin-castello-d-empuries",
+      "title": "Concert de Nadal de la Coral Castellonina",
+      "date": "2026-12-13",
+      "venue": "Capella del Convent de Santa Clara",
+      "municipality": "Castelló d'Empúries",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dgt6TdZx86C/",
+      "source_label": "instagram.com",
+      "checked_on": "2026-12-10",
+      "start_time": "17:00"
     },
     {
       "id": "2026-12-14-20-00-pianofortissimo-glenn-gould-hereafter-projeccio-girona",
@@ -8082,6 +8202,19 @@
       "description": "Menú de Cap d'Any amb maridatge; cafè, torrons, cotilló, raïm i festa amb DJ.",
       "status": "confirmed",
       "checked_on": "2026-12-08"
+    },
+    {
+      "id": "2026-12-31-23-30-campanades-de-cap-d-any-llanca",
+      "title": "Campanades de Cap d'Any",
+      "date": "2026-12-31",
+      "venue": "Plaça Major",
+      "municipality": "Llançà",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/vermuterialu/",
+      "source_label": "instagram.com",
+      "checked_on": "2026-12-10",
+      "start_time": "23:30"
     },
     {
       "id": "2027-01-01-00-00-cap-d-any-mas-sorrer-gualta",
