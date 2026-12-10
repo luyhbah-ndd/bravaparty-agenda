@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-10T19:20:56Z",
+  "updated_at": "2026-12-10T19:22:36Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -3945,15 +3945,15 @@
     },
     {
       "id": "2026-12-11-nit-krasi-girona",
-      "title": "Groovy Fridays: Krasi",
+      "title": "Groovy Fridays · Krasi",
       "date": "2026-12-11",
       "venue": "Cerveseria del Barri Vell",
       "municipality": "Girona",
       "comarca": "Gironès",
       "status": "confirmed",
-      "source_url": "https://www.instagram.com/cerveseria.barrivell/",
+      "source_url": "https://www.instagram.com/p/DgvL68wC0ON/",
       "source_label": "@cerveseria.barrivell",
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-10",
       "start_time": "22:00",
       "artists": [
         "Krasi"
@@ -4539,15 +4539,15 @@
     },
     {
       "id": "2026-12-12-nit-toni-cayena-girona",
-      "title": "Tapeo Rumbero: Toni Cayena",
+      "title": "Tapeo Rumbero · Toni Cayena",
       "date": "2026-12-12",
       "venue": "Cerveseria del Barri Vell",
       "municipality": "Girona",
       "comarca": "Gironès",
       "status": "confirmed",
-      "source_url": "https://www.instagram.com/cerveseria.barrivell/",
+      "source_url": "https://www.instagram.com/p/DgvL68wC0ON/",
       "source_label": "@cerveseria.barrivell",
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-10",
       "start_time": "20:00",
       "artists": [
         "Toni Cayena"
@@ -6714,16 +6714,23 @@
     },
     {
       "id": "2026-12-24-nit-regi-friends-girona",
-      "title": "Regi & Friends",
+      "title": "Regi & Friends · Xmas time a La Cerve",
       "date": "2026-12-24",
       "venue": "Cerveseria del Barri Vell",
       "municipality": "Girona",
       "comarca": "Gironès",
       "status": "confirmed",
-      "source_url": "https://www.instagram.com/cerveseria.barrivell/",
+      "source_url": "https://www.instagram.com/stories/cerveseria.barrivell/",
       "source_label": "@cerveseria.barrivell",
-      "checked_on": "2026-12-09",
-      "time_label": "Nit"
+      "checked_on": "2026-12-10",
+      "time_label": "Nit",
+      "start_time": "23:30",
+      "artists": [
+        "Regi",
+        "Pol Saura",
+        "Oliu"
+      ],
+      "description": "Housete per Nadal, des de les 23:30 fins tard."
     },
     {
       "id": "2026-12-24-nit-972-kinki-will-yu-lee-roto-el-club-girona",
