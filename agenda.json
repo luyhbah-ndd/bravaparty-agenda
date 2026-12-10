@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-10T19:40:00Z",
+  "updated_at": "2026-12-10T19:45:00Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -3815,6 +3815,23 @@
       "checked_on": "2026-12-08"
     },
     {
+      "id": "2026-12-11-01-00-unpopular-opinion-sassy-lloret",
+      "title": "Unpopular Opinion",
+      "date": "2026-12-11",
+      "description": "Nit de divendres al Sassy, a partir de la 01:00.",
+      "venue": "Sassy Social Club",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "start_time": "01:00",
+      "end_time": null,
+      "price": "Entrades a l'enllaç de la bio",
+      "source_url": "https://www.instagram.com/p/Dgx5tmCkdfg/",
+      "source_label": "@sassysocialclub",
+      "artists": [],
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
       "id": "2026-12-11-09-30-v-mercat-de-nadal-vidreres",
       "title": "V Mercat de Nadal",
       "date": "2026-12-11",
@@ -4207,6 +4224,23 @@
       "price": "Anticipades des de 12 €; VIP a zsazsadiscotheque.com"
     },
     {
+      "id": "2026-12-12-01-00-guaya-sassy-lloret",
+      "title": "Guaya",
+      "date": "2026-12-12",
+      "description": "Nit de dissabte al Sassy, a partir de la 01:00.",
+      "venue": "Sassy Social Club",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "start_time": "01:00",
+      "end_time": null,
+      "price": "Entrades a l'enllaç de la bio",
+      "source_url": "https://www.instagram.com/p/Dgx5tmCkdfg/",
+      "source_label": "@sassysocialclub",
+      "artists": [],
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
       "id": "2026-12-12-10-00-mercat-de-nadal-llanca",
       "title": "Mercat de Nadal",
       "date": "2026-12-12",
@@ -4324,6 +4358,25 @@
       "source_url": "https://app.girona.cat/agenda/i/1796541032age55579/paco-pecado",
       "source_label": "app.girona.cat · neuhome.org",
       "checked_on": "2026-12-07"
+    },
+    {
+      "id": "2026-12-12-12-00-norfeu-cafe-casino-figueres",
+      "title": "Norfeu: versions",
+      "date": "2026-12-12",
+      "start_time": "12:00",
+      "end_time": null,
+      "artists": [
+        "Norfeu"
+      ],
+      "description": "Vermut amb música en directe: versions al Cafè del Casino (C/ Ample, 17).",
+      "venue": "El Cafè del Casino",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "price": null,
+      "source_url": "https://www.instagram.com/p/DguwE_GsF6h/",
+      "source_label": "@cafecasino_figueres",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
     },
     {
       "id": "2026-12-12-16-00-en-carn-propia-laboratori-de-dansa-pals",
@@ -4618,6 +4671,25 @@
       "checked_on": "2026-12-03",
       "start_time": "22:00",
       "description": "Entrades a sunsetjazzclub.com"
+    },
+    {
+      "id": "2026-12-12-22-30-germanes-massanet-cafe-casino-figueres",
+      "title": "Germanes Massanet",
+      "date": "2026-12-12",
+      "start_time": "22:30",
+      "end_time": null,
+      "artists": [
+        "Germanes Massanet"
+      ],
+      "description": "Hard bop, boogaloo, jazz i blues del bo en directe, dissabte a la nit.",
+      "venue": "El Cafè del Casino",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "price": null,
+      "source_url": "https://www.instagram.com/p/DguwE_GsF6h/",
+      "source_label": "@cafecasino_figueres",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
     },
     {
       "id": "2026-12-12-23-00-planta-baixa-l-escala",
@@ -5372,6 +5444,25 @@
       "checked_on": "2026-12-07"
     },
     {
+      "id": "2026-12-17-20-30-equinox-jazz-trio-cafe-casino-figueres",
+      "title": "Equinox Jazz Trio",
+      "date": "2026-12-17",
+      "start_time": "20:30",
+      "end_time": null,
+      "artists": [
+        "Equinox Jazz Trio"
+      ],
+      "description": "Trio de jazz en directe: hard bop i boogaloo per a una nit de dijous.",
+      "venue": "El Cafè del Casino",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "price": null,
+      "source_url": "https://www.instagram.com/p/DguwE_GsF6h/",
+      "source_label": "@cafecasino_figueres",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
       "id": "2026-12-17-22-00-pianofortissimo-carles-marigo-girona",
       "title": "Pianofortissimo: Carles Marigó",
       "date": "2026-12-17",
@@ -5991,6 +6082,25 @@
       "checked_on": "2026-12-03",
       "start_time": "22:00",
       "description": "Entrades a sunsetjazzclub.com"
+    },
+    {
+      "id": "2026-12-19-22-00-lower-mine-cafe-casino-figueres",
+      "title": "Löwer Mine: versions acústiques",
+      "date": "2026-12-19",
+      "start_time": "22:00",
+      "end_time": null,
+      "artists": [
+        "Löwer Mine"
+      ],
+      "description": "Versions acústiques de pop i rock en directe.",
+      "venue": "El Cafè del Casino",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "price": null,
+      "source_url": "https://www.instagram.com/p/DguwE_GsF6h/",
+      "source_label": "@cafecasino_figueres",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
     },
     {
       "status": "confirmed",
