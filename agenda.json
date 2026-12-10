@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-10T19:47:56Z",
+  "updated_at": "2026-12-10T19:58:00Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -3874,6 +3874,23 @@
       "start_time": "18:00"
     },
     {
+      "id": "2026-12-11-18-00-visitants-coneixences-i-constellacions-girona",
+      "title": "Visitants. Coneixences i constel·lacions",
+      "date": "2026-12-11",
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Museu d'Art de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [],
+      "price": null,
+      "description": "Proposta destacada de l'agenda cultural de Girona d'aquesta setmana.",
+      "source_url": "https://www.instagram.com/p/DgurkKhjemH/",
+      "source_label": "@gironacultura",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
       "id": "2026-12-11-19-00-nexus-piano-duo-girona",
       "title": "Nexus Piano Duo",
       "date": "2026-12-11",
@@ -4315,6 +4332,23 @@
       "checked_on": "2026-12-08"
     },
     {
+      "id": "2026-12-12-11-30-la-meva-mare-es-una-gorilla-girona",
+      "title": "La meva mare és una goril·la",
+      "date": "2026-12-12",
+      "start_time": "11:30",
+      "end_time": null,
+      "venue": "Biblioteca Carles Rahola",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [],
+      "price": null,
+      "description": "Proposta familiar de dissabte al matí a la biblioteca.",
+      "source_url": "https://www.instagram.com/p/DgurkKhjemH/",
+      "source_label": "@gironacultura",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
       "id": "2026-12-12-12-00-tast-de-vins-kmo-palamos",
       "title": "Tast de vins KMO",
       "date": "2026-12-12",
@@ -4375,6 +4409,23 @@
       "price": null,
       "source_url": "https://www.instagram.com/p/DguwE_GsF6h/",
       "source_label": "@cafecasino_figueres",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2026-12-12-12-00-la-damm-er-girona",
+      "title": "La Damm-er",
+      "date": "2026-12-12",
+      "start_time": "12:00",
+      "end_time": null,
+      "venue": "Plaça de Salvador Dalí",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [],
+      "price": null,
+      "description": "Proposta de dissabte a migdia a la plaça Salvador Dalí, dins l'agenda destacada de Girona.",
+      "source_url": "https://www.instagram.com/p/DgurkKhjemH/",
+      "source_label": "@gironacultura",
       "status": "confirmed",
       "checked_on": "2026-12-10"
     },
@@ -4606,6 +4657,40 @@
         "Toni Cayena"
       ],
       "description": "Rumba en directe amb tapes i birra al Barri Vell."
+    },
+    {
+      "id": "2026-12-12-20-00-avui-girona",
+      "title": "Avui",
+      "date": "2026-12-12",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Ateneu 24 de Juny",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [],
+      "price": null,
+      "description": "Concert a l'Ateneu 24 de Juny, amb Quim Ayats.",
+      "source_url": "https://www.instagram.com/p/DgurkKhjemH/",
+      "source_label": "@gironacultura",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2026-12-12-20-00-sum-vermis-celra",
+      "title": "Sum vermis",
+      "date": "2026-12-12",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre l'Ateneu",
+      "municipality": "Celrà",
+      "comarca": "Gironès",
+      "artists": [],
+      "price": null,
+      "description": "Espectacle de dissabte al vespre al teatre de Celrà.",
+      "source_url": "https://www.instagram.com/p/DgurkKhjemH/",
+      "source_label": "@gironacultura",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
     },
     {
       "id": "2026-12-12-21-00-la-sotana-ypnosi-salt",
@@ -5088,6 +5173,23 @@
       "checked_on": "2026-12-09"
     },
     {
+      "id": "2026-12-13-12-00-es-ven-germa-petit-bescano",
+      "title": "Es ven germà petit",
+      "date": "2026-12-13",
+      "start_time": "12:00",
+      "end_time": null,
+      "venue": "Teatre de Bescanó",
+      "municipality": "Bescanó",
+      "comarca": "Gironès",
+      "artists": [],
+      "price": null,
+      "description": "Teatre de diumenge a migdia a Bescanó.",
+      "source_url": "https://www.instagram.com/p/DgurkKhjemH/",
+      "source_label": "@gironacultura",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
       "municipality": "Castelló d'Empúries",
       "comarca": "Alt Empordà",
       "source_url": "https://www.instagram.com/p/Dgt6TdZx86C/",
@@ -5222,6 +5324,23 @@
       "description": "Festival NEU!. Taquilla.com també llista una sessió a les 19 h. Poques entrades disponibles.",
       "source_url": "https://www.taquilla.com/entradas/eduard-canimas",
       "source_label": "taquilla.com"
+    },
+    {
+      "id": "2026-12-13-19-00-44a-gala-dels-premis-peix-fregit-palafrugell",
+      "title": "44a gala dels Premis Peix Fregit",
+      "date": "2026-12-13",
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Palafrugell",
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "artists": [],
+      "price": null,
+      "description": "La gala que reconeix persones i entitats del poble; enguany guardó a la trajectòria per a Mei Castells i Manel Jofra. També es presenta la «Crònica d'un Any 2026».",
+      "source_url": "https://www.instagram.com/p/DgwyrTetgoJ/",
+      "source_label": "@ajpalafrugell",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
     },
     {
       "id": "2026-12-13-dia-fira-de-nadal-santa-cristina-d-aro",
@@ -9592,6 +9711,23 @@
       "checked_on": "2026-12-09"
     },
     {
+      "id": "2027-01-29-20-00-la-promesa-sixto-paz-i-focus-blanes",
+      "title": "La Promesa (Sixto Paz i Focus)",
+      "date": "2027-01-29",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre de la Costa Brava Sud",
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "artists": [],
+      "price": null,
+      "description": "Teatre a Blanes. 25% de descompte si compres les entrades entre l'11/12 i el 6/1.",
+      "source_url": "https://www.instagram.com/p/DgxDhnkzKNC/",
+      "source_label": "@culturablanes",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
       "venue": "La Mirona",
       "municipality": "Salt",
       "comarca": "Gironès",
@@ -9674,6 +9810,23 @@
       "checked_on": "2026-12-09"
     },
     {
+      "id": "2027-02-13-20-00-un-xou-no-fa-estiu-carles-xuriguera-i-fe-blanes",
+      "title": "Un xou no fa estiu (Carles Xuriguera i Fel Faixedas)",
+      "date": "2027-02-13",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre de la Costa Brava Sud",
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "artists": [],
+      "price": null,
+      "description": "Humor amb Xuriguera i Faixedas. 25% de descompte si compres les entrades entre l'11/12 i el 6/1.",
+      "source_url": "https://www.instagram.com/p/DgxDhnkzKNC/",
+      "source_label": "@culturablanes",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
       "venue": "La Mirona",
       "municipality": "Salt",
       "comarca": "Gironès",
@@ -9738,6 +9891,23 @@
       "status": "confirmed",
       "checked_on": "2026-12-04",
       "time_label": "Nit"
+    },
+    {
+      "id": "2027-02-27-20-00-eureka-sixto-paz-blanes",
+      "title": "Eureka (Sixto Paz)",
+      "date": "2027-02-27",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre de la Costa Brava Sud",
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "artists": [],
+      "price": null,
+      "description": "Comèdia de Sixto Paz. 25% de descompte si compres les entrades entre l'11/12 i el 6/1.",
+      "source_url": "https://www.instagram.com/p/DgxDhnkzKNC/",
+      "source_label": "@culturablanes",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
     },
     {
       "venue": "La Mirona",
@@ -10045,6 +10215,23 @@
       "venue": "Inox Discotheque",
       "price": "Entrada anticipada; reserves per DM a @inoxdisco",
       "source_label": "@inoxdisco via @arionpda"
+    },
+    {
+      "id": "2027-05-08-20-00-david-y-jose-no-somos-estopa-blanes",
+      "title": "David y Jose. No somos Estopa",
+      "date": "2027-05-08",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre de la Costa Brava Sud",
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "artists": [],
+      "price": null,
+      "description": "David Fernández i José Corbacho a l'escenari. 25% de descompte si compres les entrades entre l'11/12 i el 6/1.",
+      "source_url": "https://www.instagram.com/p/DgxDhnkzKNC/",
+      "source_label": "@culturablanes",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
     }
   ]
 }
