@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-10T19:46:45Z",
+  "updated_at": "2026-12-10T19:50:00Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -6571,10 +6571,10 @@
       "municipality": "Girona",
       "comarca": "Gironès",
       "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DgNbu6sC38Y/",
+      "source_url": "https://www.instagram.com/p/DgvuzJVC9On/",
       "source_label": "@sunsetjazzclub",
-      "checked_on": "2026-12-04",
-      "start_time": "22:00",
+      "checked_on": "2026-12-10",
+      "start_time": "20:00",
       "description": "Entrades a sunsetjazzclub.com"
     },
     {
