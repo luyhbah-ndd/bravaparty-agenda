@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-10T20:27:11Z",
+  "updated_at": "2026-12-10T20:28:11Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -6325,7 +6325,7 @@
     },
     {
       "id": "2026-12-19-nit-dark-club-romero-millennium-sils",
-      "title": "Dark Club: RØMERØ + FLAKØ (hard techno)",
+      "title": "Dark Club M.21 · La última del año",
       "date": "2026-12-19",
       "venue": "Ultraclub Millennium",
       "municipality": "Sils",
@@ -6333,13 +6333,17 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/darkclubevents/",
       "source_label": "@darkclubevents",
-      "checked_on": "2026-12-07",
+      "checked_on": "2026-12-10",
       "time_label": "Nit",
       "artists": [
-        "RØMERØ",
-        "FLAKØ"
+        "Sams (all night long)",
+        "Romero",
+        "Flako",
+        "Estimulo",
+        "NXC"
       ],
-      "price": "Entrades a l'enllaç de la bio de @darkclubevents"
+      "price": "Entrades a l'enllaç de la bio de @darkclubevents",
+      "description": "Primer all night long de Sams amb B2B especials amb Romero, Flako, Estimulo i NXC. Entrades a linktr.ee/darkclubevents."
     },
     {
       "id": "2026-12-19-dia-mercat-de-nadal-palamos",
@@ -10613,6 +10617,35 @@
       "price": "Entrades a festivalstrenes.cat",
       "source_url": "https://www.instagram.com/p/Dgx2ufbDSs7/",
       "source_label": "@festivalstrenes",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2026-12-31-nit-cap-d-any-clarete-l-escala",
+      "title": "Cap d'Any al Clarete",
+      "date": "2026-12-31",
+      "time_label": "Nit",
+      "venue": "Clarete",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "price": "95 € per persona (menú degustació, copa de cava i raïm)",
+      "description": "C/ Santa Màxima 5. Reserves a cutt.ly/Clarete_Reserves.",
+      "source_url": "https://www.instagram.com/p/DgwlvkIAr3e/",
+      "source_label": "@clarete.clubdelvi",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2026-12-31-nit-cap-d-any-la-sala-torroella-de-montgri",
+      "title": "Cap d'Any a La Sala: sopar i festa",
+      "date": "2026-12-31",
+      "time_label": "Nit",
+      "venue": "La Sala",
+      "municipality": "Torroella de Montgrí",
+      "comarca": "Baix Empordà",
+      "description": "Menú especial de Cap d'Any i, després de les campanades, DJ amb èxits dels 80, 90 i actuals. C/ Codina 28. Reserves al 872 20 58 25.",
+      "source_url": "https://www.instagram.com/p/DguteQmtQaE/",
+      "source_label": "@lasaladelcinema",
       "status": "confirmed",
       "checked_on": "2026-12-10"
     }
