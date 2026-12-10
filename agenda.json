@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-10T19:20:42Z",
+  "updated_at": "2026-12-10T19:20:56Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -9620,6 +9620,21 @@
       "description": "Entrades a blackmusicfestival.com.",
       "status": "confirmed",
       "checked_on": "2026-12-07"
+    },
+    {
+      "id": "2026-12-12-14-00-el-parc-es-queda-parc-jordi-vilamitjana-girona",
+      "title": "El Parc es Queda · Unió de col·lectius",
+      "date": "2026-12-12",
+      "start_time": "14:00",
+      "end_time": "23:00",
+      "venue": "Parc Jordi Vilamitjana",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "description": "Esdeveniment benèfic amb DJs i live sets de tekno. Barra a preus populars i servei de menjar.",
+      "source_url": "https://www.instagram.com/puputfest/",
+      "source_label": "@puputfest",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
     }
   ]
 }
