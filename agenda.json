@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-10T19:50:00Z",
+  "updated_at": "2026-12-10T19:47:56Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -10016,6 +10016,35 @@
       "source_label": "@santacristina_aj",
       "status": "confirmed",
       "checked_on": "2026-12-10"
+    },
+    {
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "checked_on": "2026-12-10",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "id": "2026-12-19-nit-fi-de-classes-be-out-platja-d-aro",
+      "title": "Fi de Classes · Arriba el Nadal a Be Out",
+      "date": "2026-12-19",
+      "time_label": "Nit",
+      "venue": "Be Out",
+      "price": "Anticipades 10 € amb consumició",
+      "description": "Regal per als 500 primers. Info i VIP al 650 538 361.",
+      "source_label": "@beoutdisco via @arionpda"
+    },
+    {
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "checked_on": "2026-12-10",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "id": "2026-12-31-nit-cap-d-any-2027-inox-platja-d-aro",
+      "title": "Cap d'Any 2027 a Inox",
+      "date": "2026-12-31",
+      "time_label": "Nit",
+      "venue": "Inox Discotheque",
+      "price": "Entrada anticipada; reserves per DM a @inoxdisco",
+      "source_label": "@inoxdisco via @arionpda"
     }
   ]
 }
