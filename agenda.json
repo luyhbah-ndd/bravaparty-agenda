@@ -5173,23 +5173,6 @@
       "checked_on": "2026-12-09"
     },
     {
-      "id": "2026-12-13-11-30-marato-espai-en-dansa-castello-d-empuries",
-      "title": "La Marató: L'Espai en Dansa + balls en línia",
-      "date": "2026-12-13",
-      "start_time": "11:30",
-      "end_time": null,
-      "venue": "Plaça Joan Alsina",
-      "municipality": "Castelló d'Empúries",
-      "comarca": "Alt Empordà",
-      "artists": [],
-      "price": "Aportació voluntària",
-      "description": "Exhibició de dansa (11.30 h) i balls en línia amb el grup de Carme Xatart (12 h). Jornada solidària per La Marató de 3Cat.",
-      "source_url": "https://www.instagram.com/p/DgvOh4mx5w7/",
-      "source_label": "@aj_castellodempuries",
-      "status": "confirmed",
-      "checked_on": "2026-12-10"
-    },
-    {
       "id": "2026-12-13-12-00-es-ven-germa-petit-bescano",
       "title": "Es ven germà petit",
       "date": "2026-12-13",
@@ -5203,23 +5186,6 @@
       "description": "Teatre de diumenge a migdia a Bescanó.",
       "source_url": "https://www.instagram.com/p/DgurkKhjemH/",
       "source_label": "@gironacultura",
-      "status": "confirmed",
-      "checked_on": "2026-12-10"
-    },
-    {
-      "id": "2026-12-13-12-30-marato-vermut-solidari-castello-d-empuries",
-      "title": "Vermut solidari per La Marató amb DJ Bushakuka",
-      "date": "2026-12-13",
-      "start_time": "12:30",
-      "end_time": null,
-      "venue": "Plaça Joan Alsina",
-      "municipality": "Castelló d'Empúries",
-      "comarca": "Alt Empordà",
-      "artists": [],
-      "price": "Aportació mínima 3 €",
-      "description": "Vermut amenitzat per DJ Bushakuka, tot per La Marató de 3Cat.",
-      "source_url": "https://www.instagram.com/p/DgvOh4mx5w7/",
-      "source_label": "@aj_castellodempuries",
       "status": "confirmed",
       "checked_on": "2026-12-10"
     },
@@ -5270,23 +5236,6 @@
       "checked_on": "2026-12-09",
       "description": "Direcció de Clàudia Coral, piano de Carles Teixidor. Aportació voluntària per a La Marató.",
       "price": "Aportació voluntària"
-    },
-    {
-      "id": "2026-12-13-17-00-marato-concert-nadal-coral-castellonina-castello-d-empuries",
-      "title": "Concert de Nadal de la Coral Castellonina (La Marató)",
-      "date": "2026-12-13",
-      "start_time": "17:00",
-      "end_time": null,
-      "venue": "Capella del Convent de Santa Clara",
-      "municipality": "Castelló d'Empúries",
-      "comarca": "Alt Empordà",
-      "artists": [],
-      "price": "Aportació voluntària per La Marató",
-      "description": "Coral Castellonina dirigida per Clàudia Coral, amb Carles Teixidor al piano.",
-      "source_url": "https://www.instagram.com/p/DgvOh4mx5w7/",
-      "source_label": "@aj_castellodempuries",
-      "status": "confirmed",
-      "checked_on": "2026-12-10"
     },
     {
       "municipality": "Blanes",
@@ -5406,19 +5355,6 @@
       "checked_on": "2026-12-03",
       "time_label": "Dia",
       "description": "Tallers, espectacles familiars, música en directe i Pare Noel. Vermut amb Llucià Ferrer (cal inscripció: vermut@grupflaix.cat)."
-    },
-    {
-      "id": "2026-12-13-17-00-concert-de-nadal-de-la-coral-castellonin-castello-d-empuries",
-      "title": "Concert de Nadal de la Coral Castellonina",
-      "date": "2026-12-13",
-      "venue": "Capella del Convent de Santa Clara",
-      "municipality": "Castelló d'Empúries",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/Dgt6TdZx86C/",
-      "source_label": "instagram.com",
-      "checked_on": "2026-12-10",
-      "start_time": "17:00"
     },
     {
       "id": "2026-12-13-10-00-fira-delicium-dolcos-de-convents-i-mones-besalu",
