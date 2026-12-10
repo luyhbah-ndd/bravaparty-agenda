@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-10T17:25:46Z",
+  "updated_at": "2026-12-10T19:20:42Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -4124,6 +4124,35 @@
       "description": "Fins a les 20 h. Torrons, polvorons, rovells de Santa Clara, teules, massapans, vins i licors de deu comunitats religioses"
     },
     {
+      "id": "2026-12-11-nit-rumba-beats-acorde-a-ti-girona",
+      "title": "Rumba al Beats: Acorde a Ti",
+      "date": "2026-12-11",
+      "time_label": "Nit",
+      "venue": "BEATS",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": "Acorde a Ti",
+      "description": "Cicle de rumba dels divendres de desembre. Pl. Jaume Vicens Vives, 6.",
+      "source_url": "https://www.instagram.com/p/DgujAfoq-l4/",
+      "source_label": "@beatsgirona",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2026-12-11-nit-sopars-d-empresa-federal-figueres",
+      "title": "Nit de sopars d'empresa",
+      "date": "2026-12-11",
+      "time_label": "Nit",
+      "venue": "El Federal Cafè – Sala Epik",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "description": "Festa per continuar la nit després del sopar d'empresa.",
+      "source_url": "https://www.instagram.com/p/Dgvnv-aNhrr/",
+      "source_label": "@el_federal_cafe_figueres",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
       "id": "2026-12-12-nit-toxik-parties-girona",
       "title": "LaPaca x Toxik Parties",
       "date": "2026-12-12",
@@ -5148,6 +5177,21 @@
       "description": "Fins a les 19 h. Torrons, polvorons, rovells de Santa Clara, teules, massapans, vins i licors de deu comunitats religioses"
     },
     {
+      "id": "2026-12-14-19-00-runclub-la-mirona-xivarri-girona",
+      "title": "Runclub de La Mirona amb XIVarri",
+      "date": "2026-12-14",
+      "start_time": "19:00",
+      "venue": "River Bar",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "price": "6,5 €",
+      "description": "Ruta circular de 5 km per a tots els nivells (o caminada de 2 km). Inclou refresc, braves i entrada a La Mona del 19/12 abans de les 2 h.",
+      "source_url": "https://www.instagram.com/p/Dgu_39hNPI6/",
+      "source_label": "@salalamirona",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
       "id": "2026-12-14-20-00-pianofortissimo-glenn-gould-hereafter-projeccio-girona",
       "title": "Pianofortissimo: «Glenn Gould Hereafter» (projecció)",
       "date": "2026-12-14",
@@ -5616,6 +5660,21 @@
       "description": "Concert a la Coma Cros. Hora per confirmar."
     },
     {
+      "id": "2026-12-18-nit-rumba-beats-toni-cayena-girona",
+      "title": "Rumba al Beats: Toni Cayena",
+      "date": "2026-12-18",
+      "time_label": "Nit",
+      "venue": "BEATS",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": "Toni Cayena",
+      "description": "Cicle de rumba dels divendres de desembre. Pl. Jaume Vicens Vives, 6.",
+      "source_url": "https://www.instagram.com/p/DgujAfoq-l4/",
+      "source_label": "@beatsgirona",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
       "id": "2026-12-19-nit-desmayo-xmas-platja-d-aro",
       "title": "Desmayo Xmas",
       "date": "2026-12-19",
@@ -5957,6 +6016,21 @@
       "description": "+18. Organitza l'Associació Cultural Serraiscienca.",
       "source_url": "https://surtdecasa.cat/emporda/agenda/2026/xii-quina-erotica-de-serra-de-daro/272560",
       "source_label": "surtdecasa.cat"
+    },
+    {
+      "id": "2026-12-19-23-00-local-talent-selection-sant-feliu-de-guixols",
+      "title": "Local Talent Selection (Tedece × Sidechain)",
+      "date": "2026-12-19",
+      "start_time": "23:00",
+      "end_time": "04:00",
+      "venue": "Sala Las Vegas",
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "description": "Talent local i nova generació a la cabina.",
+      "source_url": "https://www.instagram.com/reel/DguKu5JI3rL/",
+      "source_label": "@sala_lasvegas",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
     },
     {
       "id": "2026-12-19-nit-juicy-pijamada-christmas-millennium-sils",
@@ -6729,6 +6803,27 @@
       "checked_on": "2026-12-09"
     },
     {
+      "id": "2026-12-25-00-30-magnetic-xmas-edition-salt",
+      "title": "Magnètic · Techno Connection: Xmas Edition",
+      "date": "2026-12-25",
+      "start_time": "00:30",
+      "end_time": "05:30",
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "artists": [
+        "Valentina",
+        "Anomik.Warp",
+        "Ismaxx"
+      ],
+      "price": "Anticipada 8–12 €; taquilla 10–14 €",
+      "description": "Format boiler room: techno, acid, hard techno, psy i industrial. Divendres 25/12, de 00:30 a 05:30. +18.",
+      "source_url": "https://www.instagram.com/p/DgxyQ6GCAK4/",
+      "source_label": "@salalamirona",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
       "venue": "Zsa Zsa",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
@@ -6970,6 +7065,21 @@
       "description": "Sessió de tarda a les 18 h i de nit a les 22 h.",
       "status": "confirmed",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2026-12-25-nit-rumba-beats-poca-soltes-girona",
+      "title": "Rumba al Beats: Poca Soltes",
+      "date": "2026-12-25",
+      "time_label": "Nit",
+      "venue": "BEATS",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": "Poca Soltes",
+      "description": "Cicle de rumba dels divendres de desembre. Pl. Jaume Vicens Vives, 6.",
+      "source_url": "https://www.instagram.com/p/DgujAfoq-l4/",
+      "source_label": "@beatsgirona",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
     },
     {
       "id": "2026-12-26-10-30-recepcio-del-patge-reial-i-taller-de-fan-hostalric",
