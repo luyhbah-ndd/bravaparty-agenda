@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-10T19:58:00Z",
+  "updated_at": "2026-12-10T19:52:17Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -4545,13 +4545,13 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/lanovapergola/",
       "source_label": "@lanovapergola",
-      "checked_on": "2026-12-02",
+      "checked_on": "2026-12-10",
       "time_label": "Tarda / nit",
       "description": "Entrades a ultraclubmillennium.com",
       "start_time": "18:00",
       "artists": [
         "La Cassette DJs",
-        "Dream Team"
+        "Dream Team: Quique Tejada i Toni Peret"
       ]
     },
     {
