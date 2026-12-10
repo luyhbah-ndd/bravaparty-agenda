@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-10T19:22:36Z",
+  "updated_at": "2026-12-10T19:40:00Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -4868,6 +4868,23 @@
       "description": "Tres antics escolans de Montserrat. Accés lliure"
     },
     {
+      "id": "2026-12-13-08-30-perduts-de-begur-caminada-marato-begur",
+      "title": "Els Perduts de Begur: caminada i esmorzar per La Marató",
+      "date": "2026-12-13",
+      "start_time": "08:30",
+      "end_time": null,
+      "venue": "Plaça de la Vila (sortida) · esmorzar al Mas d'en Pinc",
+      "municipality": "Begur",
+      "comarca": "Baix Empordà",
+      "artists": [],
+      "price": "Donatiu 10 € (íntegre per a La Marató)",
+      "description": "Caminada fàcil de 5 km pels voltants de Begur i esmorzar de germanor. També pots anar només a esmorzar. Tiquets a l'Oficina de Turisme o a la sortida.",
+      "source_url": "https://www.instagram.com/p/Dgwh3Z4t-14/",
+      "source_label": "@perdutsbegur / @ajbegur",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
       "id": "2026-12-13-10-00-en-carn-propia-laboratori-de-dansa-pals",
       "title": "«En carn pròpia»: laboratori de dansa",
       "date": "2026-12-13",
@@ -6183,6 +6200,24 @@
       ],
       "status": "confirmed",
       "checked_on": "2026-12-07"
+    },
+    {
+      "id": "2026-12-19-nit-uuhquina-experience-guixols-arena",
+      "title": "UUHQUINA Experience",
+      "date": "2026-12-19",
+      "start_time": null,
+      "time_label": "Nit",
+      "end_time": null,
+      "venue": "Guíxols Arena",
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "artists": [],
+      "price": "Entrada online (entrapol.is)",
+      "description": "7 quines + obsequi, premis i ambient de festa. Dos foodtrucks per sopar allà (La Kimeta i Tximeleta).",
+      "source_url": "https://www.instagram.com/p/DguXpghNMhi/",
+      "source_label": "@uuhquexungu / @activitats_baixemporda",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
     },
     {
       "id": "2026-12-20-10-00-fira-de-nadal-d-artesania-palafrugell",
