@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-10T19:52:17Z",
+  "updated_at": "2026-12-10T20:05:00Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -9709,6 +9709,25 @@
       ],
       "status": "confirmed",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2027-01-24-18-00-dona-negra-canta-bescano",
+      "title": "Dona Negra Canta (Black Music Festival)",
+      "date": "2027-01-24",
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Teatre de Bescanó",
+      "municipality": "Bescanó",
+      "comarca": "Gironès",
+      "artists": [
+        "Dona Negra Canta"
+      ],
+      "price": null,
+      "description": "Veus femenines de soul, blues i gospel en una tarda de música en directe. Entrades a blackmusicfestival.com.",
+      "source_url": "https://www.instagram.com/p/Dguv6p9G43n/",
+      "source_label": "@blackmusicfest",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
     },
     {
       "id": "2027-01-29-20-00-la-promesa-sixto-paz-i-focus-blanes",
