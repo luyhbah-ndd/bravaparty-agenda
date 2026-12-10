@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-10T19:44:40Z",
+  "updated_at": "2026-12-10T19:46:45Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -9821,6 +9821,201 @@
       "description": "Guitarra acústica amb cançons de Robe i Extremoduro, durant el mercat d'art i artesania.",
       "source_url": "https://www.instagram.com/p/Dgx4mazyFwt/",
       "source_label": "@barlacate"
+    },
+    {
+      "id": "2026-12-11-23-30-luis-de-frutos-la-sonora-figueres",
+      "title": "Sopars d'empresa · DJ Luis de Frutos",
+      "date": "2026-12-11",
+      "start_time": "23:30",
+      "venue": "La Sonora",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "Luis de Frutos"
+      ],
+      "price": "Gratuït (+18)",
+      "description": "Ronda Sud, 17.",
+      "source_url": "https://www.instagram.com/p/Dgvk9mstCX4/",
+      "source_label": "@lasonoradefigueres",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2026-12-12-23-30-nicolas-caubet-la-sonora-figueres",
+      "title": "Sopars d'empresa · DJ Nicolas Caubet",
+      "date": "2026-12-12",
+      "start_time": "23:30",
+      "venue": "La Sonora",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "Nicolas Caubet"
+      ],
+      "price": "Gratuït (+18)",
+      "description": "Ronda Sud, 17.",
+      "source_url": "https://www.instagram.com/p/Dgvk9mstCX4/",
+      "source_label": "@lasonoradefigueres",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2027-01-01-00-30-cap-d-any-dj-rz-la-sonora-figueres",
+      "title": "Cap d'Any amb DJ RZ",
+      "date": "2027-01-01",
+      "start_time": "00:30",
+      "venue": "La Sonora",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "DJ RZ"
+      ],
+      "description": "Obre després de les campanades.",
+      "source_url": "https://www.instagram.com/p/DgugR6AKuLI/",
+      "source_label": "@lasonoradefigueres",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2026-12-12-23-00-sopars-d-empresa-cosmik-l-antic-l-escala",
+      "title": "Especial sopars d'empresa amb Cosmik",
+      "date": "2026-12-12",
+      "start_time": "23:00",
+      "end_time": "03:00",
+      "venue": "Pub L'Antic",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "Cosmik"
+      ],
+      "description": "C/ de la Torre, 58. Sorteig de samarretes durant la nit.",
+      "source_url": "https://www.instagram.com/p/DgvKqIOoGhF/",
+      "source_label": "@pub_lantic",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2026-12-31-nit-cap-d-any-remember-90-2000-leblanc-lloret-de-mar",
+      "title": "Nit de Cap d'Any: temazos dels 90 i 2000",
+      "date": "2026-12-31",
+      "time_label": "Nit",
+      "venue": "LeBlanc Club",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "artists": [
+        "DJ Chucky",
+        "DJ Rottar",
+        "Javi22maki"
+      ],
+      "price": "Entrades a entradium.com",
+      "source_url": "https://www.instagram.com/p/DgxoiQcqybw/",
+      "source_label": "@leblancclub",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2027-03-07-19-30-leif-de-leeuw-band-aiguaviva",
+      "title": "Leif de Leeuw Band",
+      "date": "2027-03-07",
+      "start_time": "19:30",
+      "venue": "Centre Polivalent La Torrentera",
+      "municipality": "Aiguaviva",
+      "comarca": "Gironès",
+      "artists": [
+        "Leif de Leeuw Band"
+      ],
+      "description": "Blues-rock dels 70 i rock sureny. Black Music Festival.",
+      "source_url": "https://www.instagram.com/p/Dgx3GclDl61/",
+      "source_label": "@blackmusicfest",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2026-12-13-12-15-sant-andreu-jazz-band-castell-de-calonge",
+      "title": "Sant Andreu Jazz Band · 5è aniversari de Calonge Poble de Llibres",
+      "date": "2026-12-13",
+      "start_time": "12:15",
+      "venue": "Pati d'Armes del Castell de Calonge",
+      "municipality": "Calonge",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Sant Andreu Jazz Band",
+        "Joan Chamorro"
+      ],
+      "source_url": "https://www.instagram.com/p/Dgw1k-2DT4i/",
+      "source_label": "@calongepobledellibres",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2026-12-19-nit-satelital-club-sivas-tossa-de-mar",
+      "title": "Satelital",
+      "date": "2026-12-19",
+      "time_label": "Nit",
+      "venue": "Club Sivas",
+      "municipality": "Tossa de Mar",
+      "comarca": "Selva",
+      "artists": [
+        "Bob",
+        "Datøri",
+        "Electrotek",
+        "Rufus"
+      ],
+      "description": "Nit de techno fins al hardtek.",
+      "source_url": "https://www.instagram.com/p/DgvJslVoB-a/",
+      "source_label": "@satelital_techno",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2026-12-13-12-00-vermut-toni-cayena-el-golfo-platja-d-aro",
+      "title": "Vermut amb Toni Cayena en directe",
+      "date": "2026-12-13",
+      "start_time": "12:00",
+      "venue": "El Golfo Food & Drinks",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Toni Cayena"
+      ],
+      "description": "Reserves al 972 712 169.",
+      "source_url": "https://www.instagram.com/p/DguUNXcK1k1/",
+      "source_label": "@elgolfo_foodanddrinks",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2026-12-12-23-00-lolita-s-2000marks-la-carpa-lloret-de-mar",
+      "title": "Lolita's amb 2000MARKS",
+      "date": "2026-12-12",
+      "start_time": "23:00",
+      "end_time": "03:30",
+      "venue": "La Carpa",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "artists": [
+        "2000MARKS"
+      ],
+      "price": "+25",
+      "source_url": "https://www.instagram.com/p/DgxlRldhk1P/",
+      "source_label": "@lolitascostabrava",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2026-12-21-17-00-quina-jove-de-nadal-santa-cristina-d-aro",
+      "title": "Quina Jove de Nadal",
+      "date": "2026-12-21",
+      "start_time": "17:00",
+      "end_time": "20:00",
+      "venue": "Espai Ridaura",
+      "municipality": "Santa Cristina d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "Cartró 3 €",
+      "description": "Per a joves de 12 a 22 anys. Inscripcions al 606 46 95 84.",
+      "source_url": "https://www.instagram.com/santacristina_aj/",
+      "source_label": "@santacristina_aj",
+      "status": "confirmed",
+      "checked_on": "2026-12-10"
     }
   ]
 }
