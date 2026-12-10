@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-10T19:45:00Z",
+  "updated_at": "2026-12-10T19:44:40Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -9787,6 +9787,40 @@
       "source_label": "@puputfest",
       "status": "confirmed",
       "checked_on": "2026-12-10"
+    },
+    {
+      "venue": "El Bar de La Cate",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "checked_on": "2026-12-10",
+      "id": "2026-12-12-22-00-cables-i-tramuntana-bar-de-la-cate-figueres",
+      "title": "Cables i Tramuntana · sessió d'electrònica modular",
+      "date": "2026-12-12",
+      "start_time": "22:00",
+      "artists": [
+        "Cables i Tramuntana"
+      ],
+      "description": "Ambient, IDM i techno melòdic amb sintetitzadors modulars. Al final, jam oberta amb les màquines.",
+      "source_url": "https://www.instagram.com/p/DgvP2tvy1B1/",
+      "source_label": "@barlacate"
+    },
+    {
+      "venue": "El Bar de La Cate",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "checked_on": "2026-12-10",
+      "id": "2026-12-13-12-30-bertu-vermut-musical-bar-de-la-cate-figueres",
+      "title": "Vermut musical amb Bertu",
+      "date": "2026-12-13",
+      "start_time": "12:30",
+      "artists": [
+        "Bertu Pujadas"
+      ],
+      "description": "Guitarra acústica amb cançons de Robe i Extremoduro, durant el mercat d'art i artesania.",
+      "source_url": "https://www.instagram.com/p/Dgx4mazyFwt/",
+      "source_label": "@barlacate"
     }
   ]
 }
