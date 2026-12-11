@@ -6027,6 +6027,25 @@
       "start_time": "11:30"
     },
     {
+      "id": "2026-12-19-12-30-concert-nadal-escola-musica-catedral-castello-d-empuries",
+      "title": "Concert de Nadal de l'Escola de Música: «La Història de Nadal» de Carl Orff",
+      "date": "2026-12-19",
+      "start_time": "12:30",
+      "end_time": null,
+      "venue": "Catedral de l'Empordà (Santa Maria)",
+      "municipality": "Castelló d'Empúries",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "Escola de Música de Castelló d'Empúries"
+      ],
+      "price": null,
+      "description": "L'orquestra Orff, la cobla, l'orquestra de corda i el grup de guitarres de l'escola interpreten l'obra de Carl Orff.",
+      "source_url": "https://www.instagram.com/p/Dg0YnZ8N3bR/",
+      "source_label": "@escola_musica_castelloempuries",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
       "id": "2026-12-19-17-00-quina-quina-quina-collaborativa-de-nadal-gualta",
       "title": "Quina Quina: quina col·laborativa de Nadal",
       "date": "2026-12-19",
