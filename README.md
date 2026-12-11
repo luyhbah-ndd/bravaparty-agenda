@@ -15,5 +15,7 @@ Feed públic de l'agenda de plans de [BravaParty](https://bravaparty.com/calenda
  "source_label":"@elpalmeofestival","checked_on":"2026-12-02"}
 ```
 
-Opcionals: `end_time`, `time_label` (si no hi ha hora: "Nit", "Migdia", "Tot el dia"), `artists`, `price`, `description`.
+Opcionals: `end_time`, `time_label` (si no hi ha hora: "Nit", "Migdia", "Tot el dia"), `artists`, `price`, `description`, `featured` (true = estrella «Recomanat»).
+
+`recomanats` (a dalt de tot): marques o locals clients que surten amb l'estrella «Recomanat» a l'agenda. Cada pla el text del qual contingui alguna clau de `match` la porta automàticament (codi a `web/agenda-recomanats.js` i `.css`, enganxat al final d'`assets/agenda.js` i `assets/agenda.css`).
 `date` és el dia (o la nit) del pla; una hora com 01:00 vol dir la matinada següent.
