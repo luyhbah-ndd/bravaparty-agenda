@@ -10523,6 +10523,25 @@
       "checked_on": "2026-12-11"
     },
     {
+      "id": "2027-05-07-21-30-bar-queer-el-corazon-de-ester-girona",
+      "title": "Bar Queer – El corazón de Ester",
+      "date": "2027-05-07",
+      "start_time": "21:30",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Lo Relacional"
+      ],
+      "price": "Gratuït",
+      "description": "Bar Queer després de la funció d'El corazón de Ester, temporada 2027 del Teatre Municipal.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5874",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
       "id": "2027-05-08-20-00-larkin-poe-girona",
       "title": "Larkin Poe (Black Music Festival)",
       "date": "2027-05-08",
