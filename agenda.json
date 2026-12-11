@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-11T14:36:11Z",
+  "updated_at": "2026-12-11T15:59:54Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -10902,6 +10902,51 @@
       "source_label": "@canshelabi",
       "status": "confirmed",
       "checked_on": "2026-12-11"
+    },
+    {
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "checked_on": "2026-12-11",
+      "source_url": "https://www.instagram.com/p/Dg0DaQ8oqy7/",
+      "source_label": "@activitats_baixemporda",
+      "id": "2026-12-12-12-00-vermut-musical-marato-dexs-band-vall-llobrega",
+      "title": "Vermut musical per La Marató amb Dex's Band",
+      "date": "2026-12-12",
+      "start_time": "12:00",
+      "venue": "Espai Polivalent",
+      "municipality": "Vall-llobrega",
+      "artists": [
+        "Dex's Band"
+      ],
+      "description": "Solidari amb La Marató 3Cat."
+    },
+    {
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "checked_on": "2026-12-11",
+      "source_url": "https://www.instagram.com/p/Dg0DaQ8oqy7/",
+      "source_label": "@activitats_baixemporda",
+      "id": "2026-12-12-17-30-taller-postals-nadal-suro-palafrugell",
+      "title": "Taller de postals de Nadal amb suro",
+      "date": "2026-12-12",
+      "start_time": "17:30",
+      "venue": "Museu del Suro",
+      "municipality": "Palafrugell",
+      "price": "Entrada lliure amb reserva (972 307 825)"
+    },
+    {
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "checked_on": "2026-12-11",
+      "source_url": "https://www.instagram.com/p/Dg0DaQ8oqy7/",
+      "source_label": "@activitats_baixemporda",
+      "id": "2026-12-13-11-00-xocolatada-taller-tio-sant-feliu-de-guixols",
+      "title": "Xocolatada de Nadal i taller del Tió",
+      "date": "2026-12-13",
+      "start_time": "11:00",
+      "end_time": "13:00",
+      "venue": "La Rambla",
+      "municipality": "Sant Feliu de Guíxols"
     }
   ]
 }
