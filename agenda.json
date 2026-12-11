@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-11T15:59:54Z",
+  "updated_at": "2026-12-11T16:44:40Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -10947,6 +10947,62 @@
       "end_time": "13:00",
       "venue": "La Rambla",
       "municipality": "Sant Feliu de Guíxols"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-11",
+      "source_url": "https://www.instagram.com/p/Dg0I0ezDaHH/",
+      "source_label": "@bravaplans",
+      "id": "2026-12-12-10-00-xmas-run-obaga-club-girona",
+      "title": "Xmas Run",
+      "date": "2026-12-12",
+      "start_time": "10:00",
+      "venue": "Obaga Club (C/ Nou 16)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "description": "Entrenament amb Sonia Samper. Cal inscripció."
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-11",
+      "source_url": "https://www.instagram.com/p/Dg0I0ezDaHH/",
+      "source_label": "@bravaplans",
+      "id": "2026-12-12-18-30-la-lladruquina-quina-solidaria-fortia",
+      "title": "La Lladruquina: quina solidària",
+      "date": "2026-12-12",
+      "start_time": "18:30",
+      "venue": "Centre Agrícola Social",
+      "municipality": "Fortià",
+      "comarca": "Alt Empordà",
+      "description": "Per la protectora Anxova Peluda. Hi ha entrepans calents."
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-11",
+      "source_url": "https://www.instagram.com/p/Dg0I0ezDaHH/",
+      "source_label": "@bravaplans",
+      "id": "2026-12-13-17-00-la-lladruquina-quina-solidaria-fortia",
+      "title": "La Lladruquina: quina solidària",
+      "date": "2026-12-13",
+      "start_time": "17:00",
+      "venue": "Centre Agrícola Social",
+      "municipality": "Fortià",
+      "comarca": "Alt Empordà",
+      "description": "Per la protectora Anxova Peluda. Hi ha entrepans calents."
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-11",
+      "source_url": "https://www.instagram.com/p/Dg0I0ezDaHH/",
+      "source_label": "@bravaplans",
+      "id": "2026-12-13-08-45-marxa-nordica-pilatwalk-marato-salt",
+      "title": "Marxa nòrdica i Pilatwalk per La Marató",
+      "date": "2026-12-13",
+      "start_time": "08:45",
+      "venue": "Zona esportiva El Pla de Salt",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "description": "6 km planers; inscripcions a les 8:45."
     }
   ]
 }
