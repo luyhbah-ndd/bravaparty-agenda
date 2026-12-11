@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-11T09:01:05Z",
+  "updated_at": "2026-12-11T14:35:00Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -4187,6 +4187,26 @@
       "checked_on": "2026-12-10"
     },
     {
+      "id": "2026-12-11-nit-nask-bar-cer-lescala",
+      "title": "Nask en directe",
+      "date": "2026-12-11",
+      "start_time": null,
+      "time_label": "Nit",
+      "end_time": null,
+      "venue": "Bar CER (bar social i cultural)",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "Nask"
+      ],
+      "price": null,
+      "description": "Concert de Nask, que fa versions com «Bruno» de Vèlde Balls.",
+      "source_url": "https://www.instagram.com/reel/Dgm2hgPhkBe/",
+      "source_label": "@barcerlescala / @naskmusik",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
       "id": "2026-12-12-nit-toxik-parties-girona",
       "title": "LaPaca x Toxik Parties",
       "date": "2026-12-12",
@@ -6104,6 +6124,27 @@
       "source_label": "surtdecasa.cat"
     },
     {
+      "id": "2026-12-19-18-00-pessebre-vivent-teatralitzat-begur",
+      "title": "Pessebre Vivent Teatralitzat (9a edició)",
+      "date": "2026-12-19",
+      "start_time": "18:00",
+      "end_time": "20:00",
+      "venue": "Nucli antic (sortida des de la plaça de la Vila)",
+      "municipality": "Begur",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Grup de Teatre Mutis",
+        "Fusions Grup Vocal",
+        "Capel·les"
+      ],
+      "price": "Entrades a l'Oficina de Turisme o a taquilla el mateix dia",
+      "description": "Recorregut teatralitzat pels carrers del nucli antic, amb sortides cada 10 minuts en grups de màxim 25 persones. Novetat: cantada de nadales gòspel.",
+      "source_url": "https://www.instagram.com/p/DgzlJOglpcJ/",
+      "source_label": "@ajbegur",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
       "id": "2026-12-19-18-30-tio-itinerant-pels-barris-i-gran-cagada-sarria-de-ter",
       "title": "Tió itinerant pels barris i gran cagada del tió",
       "date": "2026-12-19",
@@ -6580,6 +6621,27 @@
       "start_time": "18:00",
       "price": "25 €",
       "description": "Gira per teatres, format íntim i assegut. Entrades a auditoridegirona.koobin.cat."
+    },
+    {
+      "id": "2026-12-20-18-00-pessebre-vivent-teatralitzat-begur",
+      "title": "Pessebre Vivent Teatralitzat (9a edició)",
+      "date": "2026-12-20",
+      "start_time": "18:00",
+      "end_time": "20:00",
+      "venue": "Nucli antic (sortida des de la plaça de la Vila)",
+      "municipality": "Begur",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Grup de Teatre Mutis",
+        "Fusions Grup Vocal",
+        "Capel·les"
+      ],
+      "price": "Entrades a l'Oficina de Turisme o a taquilla el mateix dia",
+      "description": "Recorregut teatralitzat pels carrers del nucli antic, amb sortides cada 10 minuts en grups de màxim 25 persones. Novetat: cantada de nadales gòspel.",
+      "source_url": "https://www.instagram.com/p/DgzlJOglpcJ/",
+      "source_label": "@ajbegur",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
     },
     {
       "municipality": "Roses",
