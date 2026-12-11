@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-11T14:55:00Z",
+  "updated_at": "2026-12-11T15:05:00Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -6547,6 +6547,25 @@
       "description": "10 h venda de pastissos; 11 h taller de garlandes de Nadal; 12 h ballada de sardanes.",
       "source_url": "https://surtdecasa.cat/emporda/agenda/2026/fira-dolca-de-la-bisbal/272577",
       "source_label": "surtdecasa.cat"
+    },
+    {
+      "id": "2026-12-20-10-30-xalari-10-anys-platja-daro",
+      "title": "En Xalarí fa 10 anys: festa familiar",
+      "date": "2026-12-20",
+      "start_time": "10:30",
+      "end_time": "13:30",
+      "venue": "Plaça del Mil·lenari",
+      "municipality": "Castell-Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Atrapasomnis"
+      ],
+      "price": "Gratuït",
+      "description": "Aniversari de la mascota del municipi: pinyates, pintacares, globoflèxia i música, i per acabar concert d'Atrapasomnis. Per a tota la família.",
+      "source_url": "https://www.instagram.com/reel/DgzblU0t_Rf/",
+      "source_label": "@visitplatjadaro",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
     },
     {
       "id": "2026-12-20-11-00-cercavila-amb-patitis-palafrugell",
