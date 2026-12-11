@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-11T19:50:00Z",
+  "updated_at": "2026-12-11T20:00:57Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -11809,6 +11809,34 @@
       "price": "Gratuït"
     },
     {
+      "id": "2026-12-26-17-30-els-pastorets-de-girona-girona",
+      "title": "Els Pastorets de Girona",
+      "date": "2026-12-26",
+      "venue": "Teatre Municipal",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://web2.girona.cat/agenda/cat/agenda_fitxa.php?id=5844&ta=obr",
+      "source_label": "web2.girona.cat",
+      "checked_on": "2026-12-11",
+      "start_time": "17:30",
+      "price": "15 € · 10 € reduïda"
+    },
+    {
+      "id": "2026-12-27-17-30-els-pastorets-de-girona-girona",
+      "title": "Els Pastorets de Girona",
+      "date": "2026-12-27",
+      "venue": "Teatre Municipal",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://web2.girona.cat/agenda/cat/agenda_fitxa.php?id=5844&ta=obr",
+      "source_label": "web2.girona.cat",
+      "checked_on": "2026-12-11",
+      "start_time": "17:30",
+      "price": "15 € · 10 € reduïda"
+    },
+    {
       "id": "2026-12-28-17-00-taller-del-fanalet-dels-reis-mags-sant-pere-pescador",
       "title": "Taller del fanalet dels Reis Mags",
       "date": "2026-12-28",
@@ -11851,6 +11879,20 @@
       "checked_on": "2026-12-11",
       "description": "De 10 a 13.15 h, per a infants de 5 a 10 anys.",
       "price": "5 € per sessió"
+    },
+    {
+      "id": "2026-12-29-17-30-els-pastorets-de-girona-girona",
+      "title": "Els Pastorets de Girona",
+      "date": "2026-12-29",
+      "venue": "Teatre Municipal",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://web2.girona.cat/agenda/cat/agenda_fitxa.php?id=5844&ta=obr",
+      "source_label": "web2.girona.cat",
+      "checked_on": "2026-12-11",
+      "start_time": "17:30",
+      "price": "15 € · 10 € reduïda"
     },
     {
       "id": "2026-12-30-10-00-tallers-de-nadal-infantils-al-mac-l-escala",
