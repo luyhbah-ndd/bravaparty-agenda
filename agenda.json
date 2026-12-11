@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-11T15:05:00Z",
+  "updated_at": "2026-12-11T14:36:11Z",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -3971,11 +3971,11 @@
       "comarca": "Gironès",
       "artists": "Músics amics de la sala (Cris Juanico, Joan Reig, Miquel Abras, Jaume Pla «Mazoni», Jofre Bardagí i més)",
       "price": "Anticipada 15 € · taquilla 18 €",
-      "description": "Portes a les 21:30 h.",
+      "description": "Concert d'aniversari amb components de Lax'n'Busto, Sopa de Cabra, Umpah-pah, Ja T'ho Diré, Els Amics de les Arts, Mazoni i Els Pets.",
       "source_url": "https://lamirona.cat/2026/12/11/concert-25-anys-de-la-mirona-amb-musics-amics-i-amigues-de-la-sala/",
       "source_label": "lamirona.cat",
       "status": "confirmed",
-      "checked_on": "2026-12-02"
+      "checked_on": "2026-12-11"
     },
     {
       "id": "2026-12-11-nit-krasi-girona",
@@ -10888,6 +10888,20 @@
       "source_label": "@lasaladelcinema",
       "status": "confirmed",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2026-12-11-22-00-la-meva-gent-projeccio-can-shelabi-cadaques",
+      "title": "«La meva gent»: projecció de fotos de la gent de Cadaqués",
+      "date": "2026-12-11",
+      "start_time": "22:00",
+      "venue": "Can Shelabi",
+      "municipality": "Cadaqués",
+      "comarca": "Alt Empordà",
+      "description": "Més de 1.000 fotografies de la gent de Cadaqués.",
+      "source_url": "https://www.instagram.com/canshelabi/",
+      "source_label": "@canshelabi",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
     }
   ]
 }
