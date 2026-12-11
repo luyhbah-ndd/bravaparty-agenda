@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-11T20:00:57Z",
+  "updated_at": "2026-12-11T20:01:12+00:00",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -8734,21 +8734,23 @@
     },
     {
       "status": "confirmed",
-      "checked_on": "2026-12-04",
+      "checked_on": "2026-12-11",
       "id": "2026-12-31-nit-cap-d-any-castell-de-perelada",
-      "title": "Cap d'Any al Castell de Perelada",
+      "title": "Cap d'Any al Mirador del Castell de Perelada",
       "date": "2026-12-31",
       "venue": "Castell de Perelada",
       "municipality": "Peralada",
       "comarca": "Alt Empordà",
-      "source_url": "https://www.instagram.com/p/Dgay4B5klOq/",
+      "source_url": "https://www.instagram.com/p/DgvXESziAzc/",
       "source_label": "@castellperelada",
       "time_label": "Nit",
       "artists": [
         "Orquestra Maravella",
         "Alex Dee"
       ],
-      "description": "Sopar de Paco Pérez, música en directe i cotilló per rebre l'any. Cap d'Any de gala sense sortir de l'Empordà. Cal reservar taula."
+      "description": "Sopar de Paco Pérez, cotilló, raïm de la sort i barra lliure fins a les 3 h, amb Alex Dee i la Maravella en directe. Últimes places.",
+      "end_time": "03:00",
+      "price": "Reserva de taula: 972 182 100"
     },
     {
       "id": "2026-12-31-nit-cap-d-any-zsa-zsa",
