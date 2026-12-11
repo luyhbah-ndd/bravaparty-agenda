@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-11T18:22:09Z",
+  "updated_at": "2026-12-11T19:10:58+00:00",
   "timezone": "Europe/Madrid",
   "events": [
     {
@@ -6379,16 +6379,22 @@
     },
     {
       "id": "2026-12-19-nit-babylon-group-girona",
-      "title": "Babylon Group",
+      "title": "Babylon · Subi b2b Uri, Pol Saura, Alex Va",
       "date": "2026-12-19",
       "venue": "Cerveseria del Barri Vell",
       "municipality": "Girona",
       "comarca": "Gironès",
       "status": "confirmed",
-      "source_url": "https://www.instagram.com/cerveseria.barrivell/",
-      "source_label": "@cerveseria.barrivell",
-      "checked_on": "2026-12-09",
-      "time_label": "Nit"
+      "source_url": "https://www.instagram.com/its.babylongroup/",
+      "source_label": "@its.babylongroup",
+      "checked_on": "2026-12-11",
+      "start_time": "20:00",
+      "artists": [
+        "Subi b2b Uri",
+        "Pol Saura",
+        "Alex Va"
+      ],
+      "description": "House de 20:00 fins tard amb birra a La Cerve (C. de la Cort Reial). Organitza Babylon Group."
     },
     {
       "id": "2026-12-19-nit-bohemios-autorizados-can-shelabi-cadaques",
