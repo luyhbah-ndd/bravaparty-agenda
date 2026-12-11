@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-11T19:19:27+00:00",
+  "updated_at": "2026-12-11T19:50:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -7321,6 +7321,23 @@
       "description": "De 18.30 a 21.30 h; passis cada 10 min (18 persones), últim a les 21.20 h"
     },
     {
+      "id": "2026-12-25-18-30-els-pastorets-de-girona-girona",
+      "title": "Els Pastorets de Girona",
+      "date": "2026-12-25",
+      "start_time": "18:30",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [],
+      "price": "15 | 10 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5844",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
       "title": "67è Pessebre Vivent de Castell d'Aro",
       "venue": "Nucli antic i Vall de la Coma",
       "municipality": "Castell d'Aro",
@@ -9501,6 +9518,25 @@
       "start_time": "18:00"
     },
     {
+      "id": "2027-01-03-18-00-2n-combinat-de-circ-girona",
+      "title": "2n Combinat de Circ",
+      "date": "2027-01-03",
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Col·lectiu de Circ de Girona"
+      ],
+      "price": "12 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5834",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
       "id": "2027-01-03-18-30-43e-pessebre-vivent-peralada",
       "title": "43è Pessebre Vivent",
       "date": "2027-01-03",
@@ -9783,6 +9819,25 @@
       "checked_on": "2026-12-04"
     },
     {
+      "id": "2027-01-09-20-00-rueda-eterna-girona",
+      "title": "Rueda Eterna",
+      "date": "2027-01-09",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Rita Payés i Lucía Fumero"
+      ],
+      "price": "28 | 20 | 15 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5806",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
       "venue": "La Mirona",
       "municipality": "Salt",
       "comarca": "Gironès",
@@ -9820,6 +9875,26 @@
       "checked_on": "2026-12-09"
     },
     {
+      "id": "2027-01-16-20-00-la-truita-girona",
+      "title": "La truita",
+      "date": "2027-01-16",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Ferran Utzet",
+        "Baptiste Amann"
+      ],
+      "price": "28 | 20 | 15 | 8 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5815",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
       "venue": "La Mirona",
       "municipality": "Salt",
       "comarca": "Gironès",
@@ -9831,6 +9906,25 @@
       "date": "2027-01-16",
       "status": "confirmed",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2027-01-21-20-00-un-cotxe-girona",
+      "title": "Un cotxe",
+      "date": "2027-01-21",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Pau Masaló"
+      ],
+      "price": "15 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5863",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
     },
     {
       "venue": "La Mirona",
@@ -9866,6 +9960,26 @@
       "source_label": "@blackmusicfest",
       "status": "confirmed",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2027-01-24-18-00-com-vaig-aprendre-a-conduir-girona",
+      "title": "Com vaig aprendre a conduir",
+      "date": "2027-01-24",
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Marilia Samper",
+        "Paula Vogel"
+      ],
+      "price": "22 | 18 | 12 | 8 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5851",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
     },
     {
       "id": "2027-01-29-20-00-la-promesa-sixto-paz-i-focus-blanes",
@@ -9904,6 +10018,25 @@
       "checked_on": "2026-12-09"
     },
     {
+      "id": "2027-01-30-20-00-the-disappearing-act-girona",
+      "title": "The disappearing act",
+      "date": "2027-01-30",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Yinka Esi Graves"
+      ],
+      "price": "18 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5857",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
       "id": "2027-01-30-tot-el-dia-fins-al-10-2-carnaval-de-platja-d-aro",
       "title": "50è Carnaval de Platja d'Aro",
       "date": "2027-01-30",
@@ -9934,6 +10067,25 @@
       "checked_on": "2026-12-09"
     },
     {
+      "id": "2027-02-05-20-00-lobo-girona",
+      "title": "LOBO",
+      "date": "2027-02-05",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Aurora Bauzà & Pere Jou"
+      ],
+      "price": "15 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5866",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
       "venue": "La Mirona",
       "municipality": "Salt",
       "comarca": "Gironès",
@@ -9948,6 +10100,43 @@
       ],
       "status": "confirmed",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2027-02-07-12-00-alla-de-beaucoup-de-facons-girona",
+      "title": "Allà (De Beaucoup de Façons)",
+      "date": "2027-02-07",
+      "start_time": "12:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [],
+      "price": "12 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5845",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-02-12-20-00-primera-llei-de-newton-girona",
+      "title": "Primera llei de Newton",
+      "date": "2027-02-12",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Nelson Valente",
+        "Eu Manzanares"
+      ],
+      "price": "28 | 20 | 15 | 8 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5852",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
     },
     {
       "venue": "La Mirona",
@@ -10018,6 +10207,44 @@
       "checked_on": "2026-12-06"
     },
     {
+      "id": "2027-02-23-19-00-conferencia-previa-a-canco-d-amor-i-de-g-girona",
+      "title": "Conferència prèvia a «Cançó d'amor i de guerra»",
+      "date": "2027-02-23",
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Oriol Pérez Treviño"
+      ],
+      "price": "Gratuït",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5868",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-02-26-19-00-canco-d-amor-i-de-guerra-girona",
+      "title": "Cançó d'amor i de guerra",
+      "date": "2027-02-26",
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Fundació Òpera Catalunya"
+      ],
+      "price": "50 | 36 | 20 | 10 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5853",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
       "id": "2027-02-26-20-30-lluis-coloma-his-musical-troupe-xl-torroella-de-montgri",
       "title": "Lluís Coloma & His Musical Troupe XL (Black Music Festival)",
       "date": "2027-02-26",
@@ -10082,6 +10309,218 @@
       "description": "Black Music Festival.",
       "status": "confirmed",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2027-03-04-20-00-cinematica-girona",
+      "title": "Cinemàtica",
+      "date": "2027-03-04",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "nyamnyam"
+      ],
+      "price": "15 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5864",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-03-06-20-00-the-joy-to-belong-girona",
+      "title": "The joy to belong",
+      "date": "2027-03-06",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Jesús Rubio Gamo i Dance On Ensemble"
+      ],
+      "price": "22 | 18 | 12 | 8 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5858",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-03-12-20-00-la-tercera-fuga-girona",
+      "title": "La tercera fuga",
+      "date": "2027-03-12",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Victoria Szpunberg"
+      ],
+      "price": "28 | 20 | 15 | 8 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5816",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-03-14-12-00-kodama-girona",
+      "title": "Kodama",
+      "date": "2027-03-14",
+      "start_time": "12:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Blink Flash"
+      ],
+      "price": "12 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5846",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-03-19-20-00-no-miris-girona",
+      "title": "No miris",
+      "date": "2027-03-19",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Joan Arqué",
+        "Cultura i Conflicte"
+      ],
+      "price": "22 | 18 | 12 | 8 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5817",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-04-09-20-00-a-place-to-dance-girona",
+      "title": "A place to dance",
+      "date": "2027-04-09",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Poliana Lima i Yinka Esi Graves"
+      ],
+      "price": "18 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5859",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-04-18-19-00-entre-el-cel-i-la-terra-girona",
+      "title": "Entre el Cel i la Terra",
+      "date": "2027-04-18",
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Circ Pistolet"
+      ],
+      "price": "12 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5849",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-04-21-20-00-treballs-forcats-girona",
+      "title": "Treballs forçats",
+      "date": "2027-04-21",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Nico Jongen",
+        "Ça marche"
+      ],
+      "price": "15 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5865",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-04-24-20-00-una-brillant-imperfeccio-o-mort-d-un-pia-girona",
+      "title": "Una brillant imperfecció (o mort d'un pianista)",
+      "date": "2027-04-24",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Vero Cendoya"
+      ],
+      "price": "18 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5860",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-04-30-20-00-panorama-des-del-pont-girona",
+      "title": "Panorama des del pont",
+      "date": "2027-04-30",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Sílvia Munt",
+        "Arthur Miller"
+      ],
+      "price": "28 | 20 | 15 | 8 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5855",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-05-07-20-00-el-corazon-de-ester-girona",
+      "title": "El corazón de Ester",
+      "date": "2027-05-07",
+      "start_time": "20:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Alberto Cortés"
+      ],
+      "price": "15 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5818",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
     },
     {
       "id": "2027-05-08-20-00-larkin-poe-girona",
@@ -11462,6 +11901,120 @@
       "source_label": "@empordaturisme",
       "checked_on": "2026-12-11",
       "description": "Cavalcada pels carrers del poble."
+    },
+    {
+      "id": "2027-05-09-19-00-el-mico-i-l-ocell-girona",
+      "title": "El mico i l'ocell",
+      "date": "2027-05-09",
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Los Galindos"
+      ],
+      "price": "18 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5861",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-05-16-18-00-batecs-girona",
+      "title": "Batecs",
+      "date": "2027-05-16",
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Lara Díez Quintanilla"
+      ],
+      "price": "22 | 18 | 12 | 8 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5856",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-05-18-19-00-conferencia-previa-a-aida-girona",
+      "title": "Conferència prèvia a «Aida»",
+      "date": "2027-05-18",
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Marcel Gorgori"
+      ],
+      "price": "Gratuït",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5867",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-05-21-19-00-aida-girona",
+      "title": "Aida",
+      "date": "2027-05-21",
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Fundació Òpera Catalunya"
+      ],
+      "price": "50 | 36 | 20 | 10 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5854",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-05-23-18-00-verbena-imprenta-y-cafe-girona",
+      "title": "Verbena, imprenta y café",
+      "date": "2027-05-23",
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Alberto Conejero i Xavier Bobés"
+      ],
+      "price": "22 | 18 | 12 | 8 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5862",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-05-30-18-00-monstrua-fabulosa-girona",
+      "title": "Monstrua fabulosa",
+      "date": "2027-05-30",
+      "start_time": "18:00",
+      "end_time": null,
+      "venue": "Teatre Municipal de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Escenaris Especials"
+      ],
+      "price": "12 €",
+      "description": "Temporada 2027 del Teatre Municipal de Girona. Espai i entrades a la fitxa del teatre.",
+      "source_url": "https://web2.girona.cat/teatremunicipal/cat/programacio_fitxa.php?id=5850",
+      "source_label": "Teatre Municipal de Girona (web)",
+      "status": "confirmed",
+      "checked_on": "2026-12-11"
     }
   ]
 }
