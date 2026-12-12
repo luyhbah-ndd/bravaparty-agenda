@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-12T20:42:11Z",
+  "updated_at": "2026-12-13T00:05:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -9917,6 +9917,26 @@
       "checked_on": "2026-12-09"
     },
     {
+      "id": "2027-01-09-nit-the-spencers-sala-mariscal-lestartit",
+      "title": "The Spencers",
+      "date": "2027-01-09",
+      "start_time": null,
+      "time_label": "Nit",
+      "end_time": null,
+      "venue": "Sala Mariscal (C/ de Barcelona, 51)",
+      "municipality": "Torroella de Montgrí (L'Estartit)",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "The Spencers"
+      ],
+      "price": null,
+      "description": "Concerts de gener i febrer 2027 a la Sala Mariscal, segons el cartell de la sala.",
+      "source_url": "https://www.instagram.com/p/Dg3gNneFpLz/",
+      "source_label": "@salamariscal",
+      "status": "confirmed",
+      "checked_on": "2026-12-13"
+    },
+    {
       "venue": "La Mirona",
       "municipality": "Salt",
       "comarca": "Gironès",
@@ -9934,6 +9954,27 @@
       ],
       "status": "confirmed",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2027-01-15-nit-morbo-hallucinox-sala-mariscal-lestartit",
+      "title": "Morbo + Hallucinox",
+      "date": "2027-01-15",
+      "start_time": null,
+      "time_label": "Nit",
+      "end_time": null,
+      "venue": "Sala Mariscal (C/ de Barcelona, 51)",
+      "municipality": "Torroella de Montgrí (L'Estartit)",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Morbo",
+        "Hallucinox"
+      ],
+      "price": null,
+      "description": "Concerts de gener i febrer 2027 a la Sala Mariscal, segons el cartell de la sala.",
+      "source_url": "https://www.instagram.com/p/Dg3gNneFpLz/",
+      "source_label": "@salamariscal",
+      "status": "confirmed",
+      "checked_on": "2026-12-13"
     },
     {
       "id": "2027-01-16-20-00-la-truita-girona",
@@ -9967,6 +10008,26 @@
       "date": "2027-01-16",
       "status": "confirmed",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2027-01-16-nit-cherry-sisters-sala-mariscal-lestartit",
+      "title": "Cherry Sisters",
+      "date": "2027-01-16",
+      "start_time": null,
+      "time_label": "Nit",
+      "end_time": null,
+      "venue": "Sala Mariscal (C/ de Barcelona, 51)",
+      "municipality": "Torroella de Montgrí (L'Estartit)",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Cherry Sisters"
+      ],
+      "price": null,
+      "description": "Concerts de gener i febrer 2027 a la Sala Mariscal, segons el cartell de la sala.",
+      "source_url": "https://www.instagram.com/p/Dg3gNneFpLz/",
+      "source_label": "@salamariscal",
+      "status": "confirmed",
+      "checked_on": "2026-12-13"
     },
     {
       "id": "2027-01-21-20-00-un-cotxe-girona",
@@ -10128,6 +10189,26 @@
       "checked_on": "2026-12-09"
     },
     {
+      "id": "2027-01-30-nit-queens-of-siam-grup-convidat-sala-mariscal-lestartit",
+      "title": "Queens of Siam + grup convidat",
+      "date": "2027-01-30",
+      "start_time": null,
+      "time_label": "Nit",
+      "end_time": null,
+      "venue": "Sala Mariscal (C/ de Barcelona, 51)",
+      "municipality": "Torroella de Montgrí (L'Estartit)",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Queens of Siam"
+      ],
+      "price": null,
+      "description": "Concerts de gener i febrer 2027 a la Sala Mariscal, segons el cartell de la sala.",
+      "source_url": "https://www.instagram.com/p/Dg3gNneFpLz/",
+      "source_label": "@salamariscal",
+      "status": "confirmed",
+      "checked_on": "2026-12-13"
+    },
+    {
       "id": "2027-02-05-20-00-lobo-girona",
       "title": "LOBO",
       "date": "2027-02-05",
@@ -10161,6 +10242,26 @@
       ],
       "status": "confirmed",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2027-02-06-nit-gemma-vidal-band-sala-mariscal-lestartit",
+      "title": "Gemma Vidal Band",
+      "date": "2027-02-06",
+      "start_time": null,
+      "time_label": "Nit",
+      "end_time": null,
+      "venue": "Sala Mariscal (C/ de Barcelona, 51)",
+      "municipality": "Torroella de Montgrí (L'Estartit)",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Gemma Vidal Band"
+      ],
+      "price": null,
+      "description": "Concerts de gener i febrer 2027 a la Sala Mariscal, segons el cartell de la sala.",
+      "source_url": "https://www.instagram.com/p/Dg3gNneFpLz/",
+      "source_label": "@salamariscal",
+      "status": "confirmed",
+      "checked_on": "2026-12-13"
     },
     {
       "id": "2027-02-07-12-00-alla-de-beaucoup-de-facons-girona",
@@ -10251,6 +10352,26 @@
       "checked_on": "2026-12-09"
     },
     {
+      "id": "2027-02-13-nit-pelukass-sala-mariscal-lestartit",
+      "title": "Pelukass",
+      "date": "2027-02-13",
+      "start_time": null,
+      "time_label": "Nit",
+      "end_time": null,
+      "venue": "Sala Mariscal (C/ de Barcelona, 51)",
+      "municipality": "Torroella de Montgrí (L'Estartit)",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Pelukass"
+      ],
+      "price": null,
+      "description": "Concerts de gener i febrer 2027 a la Sala Mariscal, segons el cartell de la sala.",
+      "source_url": "https://www.instagram.com/p/Dg3gNneFpLz/",
+      "source_label": "@salamariscal",
+      "status": "confirmed",
+      "checked_on": "2026-12-13"
+    },
+    {
       "id": "2027-02-20-20-00-the-black-blues-brothers-girona",
       "title": "The Black Blues Brothers: «Let's Twist Again!» (Black Music Festival)",
       "date": "2027-02-20",
@@ -10266,6 +10387,26 @@
       "description": "Rhythm & blues i acrobàcies. Entrades a blackmusicfestival.com.",
       "status": "confirmed",
       "checked_on": "2026-12-06"
+    },
+    {
+      "id": "2027-02-20-nit-festival-heavy-amrocat-sala-mariscal-lestartit",
+      "title": "Festival Heavy: Amrocat",
+      "date": "2027-02-20",
+      "start_time": null,
+      "time_label": "Nit",
+      "end_time": null,
+      "venue": "Sala Mariscal (C/ de Barcelona, 51)",
+      "municipality": "Torroella de Montgrí (L'Estartit)",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Amrocat"
+      ],
+      "price": null,
+      "description": "Concerts de gener i febrer 2027 a la Sala Mariscal, segons el cartell de la sala.",
+      "source_url": "https://www.instagram.com/p/Dg3gNneFpLz/",
+      "source_label": "@salamariscal",
+      "status": "confirmed",
+      "checked_on": "2026-12-13"
     },
     {
       "id": "2027-02-23-19-00-conferencia-previa-a-canco-d-amor-i-de-g-girona",
