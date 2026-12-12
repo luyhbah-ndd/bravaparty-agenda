@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-12T20:30:00Z",
+  "updated_at": "2026-12-12T20:40:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -6838,6 +6838,25 @@
       "id": "2026-12-20-19-00-quina-picant-gotham-lloret-de-mar",
       "status": "confirmed",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2026-12-20-19-00-diumenge-remember-la-sonora-figueres",
+      "title": "Últim Diumenge Remember del 2026",
+      "date": "2026-12-20",
+      "start_time": "19:00",
+      "end_time": null,
+      "venue": "La Sonora (Ronda Sud, 17)",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "Barmandj"
+      ],
+      "price": "12 € · 10 € abans de les 20 h per llista (WhatsApp 667 26 48 59)",
+      "description": "Tarda-nit d'èxits dels 70, 80 i 90 amb ambient nadalenc; l'últim remember de l'any.",
+      "source_url": "https://www.instagram.com/p/Dg3FJoKB11r/",
+      "source_label": "@lasonoradefigueres",
+      "status": "confirmed",
+      "checked_on": "2026-12-12"
     },
     {
       "id": "2026-12-20-22-00-pianofortissimo-juan-esteban-cuacci-girona",
