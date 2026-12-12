@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-12T09:01:21Z",
+  "updated_at": "2026-12-12T15:52:39Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -12204,6 +12204,42 @@
       "source_label": "Teatre Municipal de Girona (web)",
       "status": "confirmed",
       "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2026-12-31-23-30-nit-de-cap-d-any-2027-murmur-girona",
+      "title": "Nit de Cap d'Any 2027 al murmur",
+      "date": "2026-12-31",
+      "start_time": "23:30",
+      "venue": "murmur",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "DJ Maronna"
+      ],
+      "price": "Sopar: menú 7 plats + copa de cava i raïm 70 €",
+      "description": "Sopar de 7 plats amb cava i raïm (70 €) i després festa amb DJ Maronna des de les 23:30 fins tard. Ampolles, copes i licors. C/ de la Cort Reial, 1.",
+      "source_url": "https://www.instagram.com/p/Dg0YM_bCCE9/",
+      "source_label": "@murmurgirona",
+      "status": "confirmed",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "2026-12-13-13-00-black-sugar-las-vegas-sant-feliu-de-guixols",
+      "title": "Black Sugar: vermut amb música en directe",
+      "date": "2026-12-13",
+      "start_time": "13:00",
+      "venue": "Sala Las Vegas (Terrassa Fènix)",
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Black Sugar"
+      ],
+      "price": "Taquilla inversa",
+      "description": "Versions de rock, pop i soul a l'hora del vermut. C/ Cristòfol Colom, 11.",
+      "source_url": "https://www.instagram.com/p/Dg2Sp9kodi5/",
+      "source_label": "@sala_lasvegas",
+      "status": "confirmed",
+      "checked_on": "2026-12-12"
     }
   ]
 }
