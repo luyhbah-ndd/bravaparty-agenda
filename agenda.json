@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-12T15:52:39Z",
+  "updated_at": "2026-12-12T16:56:46Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -12238,6 +12238,160 @@
       "description": "Versions de rock, pop i soul a l'hora del vermut. C/ Cristòfol Colom, 11.",
       "source_url": "https://www.instagram.com/p/Dg2Sp9kodi5/",
       "source_label": "@sala_lasvegas",
+      "status": "confirmed",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "2027-02-05-19-00-febrefest-heura-coloma-bertran-blanes",
+      "title": "Febrefest: Heura + Coloma Bertran",
+      "date": "2027-02-05",
+      "start_time": "19:00",
+      "venue": "Esbarjo Parroquial",
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "artists": [
+        "Heura",
+        "Coloma Bertran"
+      ],
+      "price": "Entrades i abonaments a entrapolis.com",
+      "description": "6a edició del Febrefest, el cicle de música acústica de Blanes que planta cara al fred de febrer. Obertura de portes a les 19 h.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/febrefest/271436",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "2027-02-06-19-00-febrefest-cargols-amb-ceba-joan-garriga-carles-belda-blanes",
+      "title": "Febrefest: Cargols amb Ceba + Joan Garriga & Carles Belda",
+      "date": "2027-02-06",
+      "start_time": "19:00",
+      "venue": "Esbarjo Parroquial",
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "artists": [
+        "Cargols amb Ceba",
+        "Joan Garriga",
+        "Carles Belda"
+      ],
+      "price": "Entrades i abonaments a entrapolis.com",
+      "description": "6a edició del Febrefest, el cicle de música acústica de Blanes que planta cara al fred de febrer. Obertura de portes a les 19 h.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/febrefest/271436",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "2027-02-12-19-00-febrefest-coral-solstici-cris-malcom-blanes",
+      "title": "Febrefest: Coral Solstici + Cris Malcom",
+      "date": "2027-02-12",
+      "start_time": "19:00",
+      "venue": "Esbarjo Parroquial",
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "artists": [
+        "Coral Solstici",
+        "Cris Malcom"
+      ],
+      "price": "Entrades i abonaments a entrapolis.com",
+      "description": "6a edició del Febrefest, el cicle de música acústica de Blanes que planta cara al fred de febrer. Obertura de portes a les 19 h.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/febrefest/271436",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "2027-02-13-19-00-febrefest-un-xic-confos-alba-careta-santi-careta-blanes",
+      "title": "Febrefest: Un Xic Confós + Alba Careta & Santi Careta",
+      "date": "2027-02-13",
+      "start_time": "19:00",
+      "venue": "Esbarjo Parroquial",
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "artists": [
+        "Un Xic Confós",
+        "Alba Careta",
+        "Santi Careta"
+      ],
+      "price": "Entrades i abonaments a entrapolis.com",
+      "description": "6a edició del Febrefest, el cicle de música acústica de Blanes que planta cara al fred de febrer. Obertura de portes a les 19 h.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/febrefest/271436",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "2027-02-19-19-00-febrefest-esperit-pauul-fuster-blanes",
+      "title": "Febrefest: Esperit! + Pauul Fuster",
+      "date": "2027-02-19",
+      "start_time": "19:00",
+      "venue": "Esbarjo Parroquial",
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "artists": [
+        "Esperit!",
+        "Pauul Fuster"
+      ],
+      "price": "Entrades i abonaments a entrapolis.com",
+      "description": "6a edició del Febrefest, el cicle de música acústica de Blanes que planta cara al fred de febrer. Obertura de portes a les 19 h.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/febrefest/271436",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "2027-02-20-19-00-febrefest-ingmar-kroonenberg-arnau-tordera-blanes",
+      "title": "Febrefest: Ingmar Kroonenberg + Arnau Tordera",
+      "date": "2027-02-20",
+      "start_time": "19:00",
+      "venue": "Esbarjo Parroquial",
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "artists": [
+        "Ingmar Kroonenberg",
+        "Arnau Tordera"
+      ],
+      "price": "Entrades i abonaments a entrapolis.com",
+      "description": "6a edició del Febrefest, el cicle de música acústica de Blanes que planta cara al fred de febrer. Obertura de portes a les 19 h.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/febrefest/271436",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "2027-02-26-19-00-febrefest-mar-pujol-maria-cielos-blanes",
+      "title": "Febrefest: Mar Pujol + Maria Cielos",
+      "date": "2027-02-26",
+      "start_time": "19:00",
+      "venue": "Esbarjo Parroquial",
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "artists": [
+        "Mar Pujol",
+        "Maria Cielos"
+      ],
+      "price": "Entrades i abonaments a entrapolis.com",
+      "description": "6a edició del Febrefest, el cicle de música acústica de Blanes que planta cara al fred de febrer. Obertura de portes a les 19 h.",
+      "source_url": "https://www.instagram.com/p/DglM7WhxqAj/",
+      "source_label": "@febrefest",
+      "status": "confirmed",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "2027-02-27-19-00-febrefest-arbre-orquestra-fireluche-blanes",
+      "title": "Febrefest: Arbre + Orquestra Fireluche",
+      "date": "2027-02-27",
+      "start_time": "19:00",
+      "venue": "Esbarjo Parroquial",
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "artists": [
+        "Arbre",
+        "Orquestra Fireluche"
+      ],
+      "price": "Entrades i abonaments a entrapolis.com",
+      "description": "6a edició del Febrefest, el cicle de música acústica de Blanes que planta cara al fred de febrer. Obertura de portes a les 19 h.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/febrefest/271436",
+      "source_label": "surtdecasa.cat",
       "status": "confirmed",
       "checked_on": "2026-12-12"
     }
