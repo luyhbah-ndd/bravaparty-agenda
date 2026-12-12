@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-12T20:40:00Z",
+  "updated_at": "2026-12-12T20:42:11Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -12432,6 +12432,23 @@
       "description": "6a edició del Febrefest, el cicle de música acústica de Blanes que planta cara al fred de febrer. Obertura de portes a les 19 h.",
       "source_url": "https://surtdecasa.cat/girona/agenda/2026/febrefest/271436",
       "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "id": "2026-12-12-nit-dj-buddy-different-pub-empuriabrava",
+      "title": "Dissabte de festa amb DJ Buddy",
+      "date": "2026-12-12",
+      "time_label": "Nit",
+      "venue": "Different Pub",
+      "municipality": "Empuriabrava",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "DJ Buddy"
+      ],
+      "description": "Nit de copes i música amb DJ Buddy a la cabina, amb aire nadalenc.",
+      "source_url": "https://www.instagram.com/p/Dg2PCPqhh9W/",
+      "source_label": "@differentempuriabrava",
       "status": "confirmed",
       "checked_on": "2026-12-12"
     }
