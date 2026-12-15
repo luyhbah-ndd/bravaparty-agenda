@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-15T17:18:10Z",
+  "updated_at": "2026-12-15T17:19:26Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -6375,10 +6375,10 @@
       "date": "2026-12-19",
       "start_time": "23:00",
       "end_time": "04:00",
-      "venue": "Sala Las Vegas",
+      "venue": "Sala Las Vegas (Sala 2)",
       "municipality": "Sant Feliu de Guíxols",
       "comarca": "Baix Empordà",
-      "description": "Talent local i nova generació a la cabina.",
+      "description": "Support Local Artists: sessió electrònica km 0 amb talent local a la Sala 2.",
       "source_url": "https://www.instagram.com/reel/DguKu5JI3rL/",
       "source_label": "@sala_lasvegas",
       "status": "confirmed",
@@ -9224,17 +9224,20 @@
       "id": "2027-01-01-despres-campanades-revetlla-cap-d-any-sala-las-vegas-sant-feliu-de-guixols",
       "title": "Gran Revetlla de Cap d'Any",
       "date": "2027-01-01",
-      "time_label": "Després de les campanades",
       "venue": "Sala Las Vegas",
       "municipality": "Sant Feliu de Guíxols",
       "comarca": "Baix Empordà",
       "status": "confirmed",
-      "artists": "DJ Pere, DJ Toni",
+      "artists": [
+        "DJ Pere",
+        "DJ Toni"
+      ],
       "price": "26 € anticipada / 30 € taquilla (consumició + copa de cava)",
-      "description": "Sessió de ball. Entrades a salalasvegas.es o a taquilla (dc i dg des de les 18 h).",
+      "description": "Ball de saló a l'escenari principal. Entrades a salalasvegas.es o a taquilla (dc i dg des de les 18 h).",
       "source_url": "https://www.instagram.com/p/DgdBdhLIDf5/",
       "source_label": "@sala_lasvegas",
-      "checked_on": "2026-12-02"
+      "checked_on": "2026-12-02",
+      "start_time": "00:30"
     },
     {
       "id": "2027-01-01-01-00-cap-d-any-gotham-lloret-de-mar",
@@ -12959,6 +12962,134 @@
         "Guillem Carmona"
       ],
       "description": "Música en directe a mitjanit.",
+      "status": "confirmed",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/sala_lasvegas/",
+      "source_label": "@sala_lasvegas",
+      "id": "2026-12-20-13-00-noire-and-blue-las-vegas-sant-feliu-de-guixols",
+      "title": "Noire and Blue: concert vermut",
+      "date": "2026-12-20",
+      "start_time": "13:00",
+      "venue": "Sala Las Vegas (Terrassa Fènix)",
+      "artists": [
+        "Noire and Blue"
+      ],
+      "description": "Concert a l'hora del vermut a la terrassa.",
+      "status": "confirmed",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/sala_lasvegas/",
+      "source_label": "@sala_lasvegas",
+      "id": "2026-12-26-23-00-costa-social-especial-nadal-las-vegas-sant-feliu-de-guixols",
+      "title": "Costa Social: especial Nadal",
+      "date": "2026-12-26",
+      "start_time": "23:00",
+      "venue": "Sala Las Vegas",
+      "description": "Social de salsa i bachata a l'escenari principal.",
+      "status": "confirmed",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/sala_lasvegas/",
+      "source_label": "@sala_lasvegas",
+      "id": "2026-12-27-13-00-andy-and-the-seasiders-las-vegas-sant-feliu-de-guixols",
+      "title": "Andy and the Seasiders: concert vermut",
+      "date": "2026-12-27",
+      "start_time": "13:00",
+      "venue": "Sala Las Vegas (Terrassa Fènix)",
+      "artists": [
+        "Andy and the Seasiders"
+      ],
+      "description": "Concert a l'hora del vermut a la terrassa.",
+      "status": "confirmed",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/sala_lasvegas/",
+      "source_label": "@sala_lasvegas",
+      "id": "2027-01-09-18-00-versus-vespreig-80s-90s-las-vegas-sant-feliu-de-guixols",
+      "title": "Versus: vespreig 80's/90's",
+      "date": "2027-01-09",
+      "start_time": "18:00",
+      "venue": "Sala Las Vegas",
+      "description": "Sessió remember a la sala principal.",
+      "status": "confirmed",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/sala_lasvegas/",
+      "source_label": "@sala_lasvegas",
+      "id": "2027-01-15-22-00-waikiki-tiki-party-las-vegas-sant-feliu-de-guixols",
+      "title": "Waikiki Tiki Party Vol. I",
+      "date": "2027-01-15",
+      "start_time": "22:00",
+      "venue": "Sala Las Vegas (Sala 2)",
+      "artists": [
+        "13th Magic Skull",
+        "Pubilla Hilton DJ"
+      ],
+      "description": "13th Magic Skull en directe i sessió de vinils amb Pubilla Hilton DJ.",
+      "status": "confirmed",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/sala_lasvegas/",
+      "source_label": "@sala_lasvegas",
+      "id": "2027-01-23-22-30-nightrain-experience-las-vegas-sant-feliu-de-guixols",
+      "title": "The Nightrain Experience: tribut a Guns N' Roses",
+      "date": "2027-01-23",
+      "start_time": "22:30",
+      "venue": "Sala Las Vegas",
+      "artists": [
+        "The Nightrain Experience"
+      ],
+      "description": "Concert tribut a l'escenari principal.",
+      "status": "confirmed",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/sala_lasvegas/",
+      "source_label": "@sala_lasvegas",
+      "id": "2027-01-29-20-30-suite-per-a-dos-las-vegas-sant-feliu-de-guixols",
+      "title": "Suite per a dos (teatre)",
+      "date": "2027-01-29",
+      "start_time": "20:30",
+      "venue": "Sala Las Vegas",
+      "description": "Teatre a l'escenari principal.",
+      "status": "confirmed",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/sala_lasvegas/",
+      "source_label": "@sala_lasvegas",
+      "id": "2027-01-30-22-00-latin-groove-fania-las-vegas-sant-feliu-de-guixols",
+      "title": "Latin Groove: tribut a Fania All-Stars",
+      "date": "2027-01-30",
+      "start_time": "22:00",
+      "venue": "Sala Las Vegas",
+      "artists": [
+        "Latin Groove"
+      ],
+      "description": "Concert i social de salsa i bachata.",
       "status": "confirmed",
       "checked_on": "2026-12-15"
     }
