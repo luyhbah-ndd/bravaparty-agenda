@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-15T09:01:12Z",
+  "updated_at": "2026-12-15T17:18:10Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -12913,6 +12913,54 @@
       "source_label": "femturisme.cat",
       "checked_on": "2026-12-15",
       "time_label": "Tancat 24, 25, 26 i 31/12 i 1 i 6/1 (fins al 7/1)"
+    },
+    {
+      "venue": "Lola Cafè",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/lolagirona/",
+      "source_label": "@lolagirona",
+      "id": "2026-12-17-22-30-karaoke-lola-cafe-girona",
+      "title": "Nit de karaoke",
+      "date": "2026-12-17",
+      "start_time": "22:30",
+      "description": "Agafa el micro, canta i gaudeix.",
+      "status": "confirmed",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "venue": "Lola Cafè",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/lolagirona/",
+      "source_label": "@lolagirona",
+      "id": "2026-12-18-00-00-d-calle-lola-cafe-girona",
+      "title": "D'Calle: música en viu",
+      "date": "2026-12-18",
+      "start_time": "00:00",
+      "artists": [
+        "D'Calle"
+      ],
+      "description": "Rumba i guitarres en directe a mitjanit.",
+      "status": "confirmed",
+      "checked_on": "2026-12-15"
+    },
+    {
+      "venue": "Lola Cafè",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/lolagirona/",
+      "source_label": "@lolagirona",
+      "id": "2026-12-19-00-00-guillem-carmona-lola-cafe-girona",
+      "title": "Guillem Carmona: música en viu",
+      "date": "2026-12-19",
+      "start_time": "00:00",
+      "artists": [
+        "Guillem Carmona"
+      ],
+      "description": "Música en directe a mitjanit.",
+      "status": "confirmed",
+      "checked_on": "2026-12-15"
     }
   ]
 }
