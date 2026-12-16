@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-15T17:19:26Z",
+  "updated_at": "2026-12-16T17:58:50Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -6175,19 +6175,6 @@
       "checked_on": "2026-12-04"
     },
     {
-      "id": "2026-12-19-18-00-iii-cursa-sant-silvestre-de-palafrugell-palafrugell",
-      "title": "III Cursa Sant Silvestre de Palafrugell",
-      "date": "2026-12-19",
-      "venue": "Plaça d'Ermengarda",
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://nadal.palafrugell.cat/agenda.html",
-      "source_label": "nadal.palafrugell.cat",
-      "checked_on": "2026-12-08",
-      "start_time": "18:00"
-    },
-    {
       "status": "confirmed",
       "checked_on": "2026-12-09",
       "id": "2026-12-19-18-00-quina-de-festa-major-casino-cadaques",
@@ -11738,20 +11725,6 @@
       "comarca": "Alt Empordà",
       "price": "15 € dos cartrons",
       "description": "8 quines + quina del desgraciat + extra. Servei de bar."
-    },
-    {
-      "status": "confirmed",
-      "checked_on": "2026-12-11",
-      "source_url": "https://www.instagram.com/p/Dg0NxE4CGYa/",
-      "source_label": "@festesmajors",
-      "id": "2026-12-19-18-00-quina-nadalenca-centre-fraternal-palafrugell",
-      "title": "Quina Nadalenca del Centre Fraternal",
-      "date": "2026-12-19",
-      "start_time": "18:00",
-      "venue": "Institut Frederic Martí Carreras",
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "description": "25a edició, «Fum, fum, fum»."
     },
     {
       "status": "confirmed",
