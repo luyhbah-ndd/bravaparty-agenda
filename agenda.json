@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-17T19:31:49Z",
+  "updated_at": "2026-12-17T19:32:19Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -13811,6 +13811,57 @@
       "id": "2027-01-06-18-00-gran-quina-bescano",
       "date": "2027-01-06",
       "start_time": "18:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "title": "Els Pastorets dels Showboys: «20 anys no han estat res! La saga continua»",
+      "start_time": "20:00",
+      "venue": "Per confirmar (habitualment Teatre La Gorga)",
+      "municipality": "Palamós",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Showboys"
+      ],
+      "description": "Els Pastorets més gamberros i palamosins, plens d'humor local.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-palamos/272346",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-28-20-00-pastorets-showboys-palamos",
+      "date": "2026-12-28",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "title": "Els Pastorets dels Showboys: «20 anys no han estat res! La saga continua»",
+      "start_time": "20:00",
+      "venue": "Per confirmar (habitualment Teatre La Gorga)",
+      "municipality": "Palamós",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Showboys"
+      ],
+      "description": "Els Pastorets més gamberros i palamosins, plens d'humor local.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-palamos/272346",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-29-20-00-pastorets-showboys-palamos",
+      "date": "2026-12-29",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "title": "Els Pastorets dels Showboys: «20 anys no han estat res! La saga continua»",
+      "start_time": "20:00",
+      "venue": "Per confirmar (habitualment Teatre La Gorga)",
+      "municipality": "Palamós",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Showboys"
+      ],
+      "description": "Els Pastorets més gamberros i palamosins, plens d'humor local.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-palamos/272346",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-30-20-00-pastorets-showboys-palamos",
+      "date": "2026-12-30",
       "status": "confirmed",
       "checked_on": "2026-12-17"
     }
