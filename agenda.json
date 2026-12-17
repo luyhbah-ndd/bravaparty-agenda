@@ -9181,17 +9181,18 @@
     },
     {
       "id": "2026-12-26-19-00-xxxiv-pessebre-vivent-celra",
-      "title": "XXXIV Pessebre Vivent",
+      "title": "34è Pessebre Vivent de Celrà",
       "date": "2026-12-26",
-      "venue": "Nucli antic (inici a la pl. Catalunya)",
+      "venue": "Plaça de l'Església",
       "municipality": "Celrà",
       "comarca": "Gironès",
       "status": "confirmed",
-      "source_url": "https://www.naturaki.com/es/blog/pesebres-vivientes-girona-costa-brava/",
-      "source_label": "naturaki.com",
-      "checked_on": "2026-12-06",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/34e-pessebre-vivent-de-celra/273150",
+      "source_label": "surtdecasa.cat",
+      "checked_on": "2026-12-17",
       "start_time": "19:00",
-      "description": "Representació única"
+      "description": "Representació única",
+      "price": "Gratuït"
     },
     {
       "id": "2026-12-26-19-00-52e-pessebre-vivent-vilablareix",
@@ -9369,6 +9370,21 @@
       ],
       "status": "confirmed",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2026-12-26-18-30-50e-pessebre-vivent-de-fontcoberta-fontcoberta",
+      "title": "50è Pessebre Vivent de Fontcoberta",
+      "date": "2026-12-26",
+      "venue": "Nucli antic",
+      "municipality": "Fontcoberta",
+      "comarca": "Pla de l'Estany",
+      "status": "confirmed",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/50e-pessebre-vivent-de-fontcoberta/273177",
+      "source_label": "surtdecasa.cat",
+      "checked_on": "2026-12-17",
+      "start_time": "18:30",
+      "price": "5 € · gratuït fins a 7 anys",
+      "description": "Passis a les 18.30 i a les 19 h · recorregut d'1 km"
     },
     {
       "municipality": "Palafrugell",
@@ -9730,6 +9746,21 @@
       "source_label": "vidreres.cat",
       "checked_on": "2026-12-06",
       "time_label": "De 16 a 20 h (dia 1 tancat) (fins al 4/1)"
+    },
+    {
+      "id": "2026-12-27-18-30-50e-pessebre-vivent-de-fontcoberta-fontcoberta",
+      "title": "50è Pessebre Vivent de Fontcoberta",
+      "date": "2026-12-27",
+      "venue": "Nucli antic",
+      "municipality": "Fontcoberta",
+      "comarca": "Pla de l'Estany",
+      "status": "confirmed",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/50e-pessebre-vivent-de-fontcoberta/273177",
+      "source_label": "surtdecasa.cat",
+      "checked_on": "2026-12-17",
+      "start_time": "18:30",
+      "price": "5 € · gratuït fins a 7 anys",
+      "description": "Passis a les 18.30 i a les 19 h · recorregut d'1 km"
     },
     {
       "id": "2026-12-28-10-00-tallers-de-nadal-infantils-al-mac-l-escala",
