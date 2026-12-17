@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-17T19:27:21Z",
+  "updated_at": "2026-12-17T19:28:21Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -13481,6 +13481,86 @@
       "comarca": "Alt Empordà",
       "source_url": "https://surtdecasa.cat/emporda/agenda/2026/mercat-de-nadal-de-pedret-i-marza/273132",
       "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "2026-12-27-19-00-concert-trencadis-teatre-lloret",
+      "title": "Concert «Trencadís»: Cor ARsNova Lloret",
+      "date": "2026-12-27",
+      "start_time": "19:00",
+      "venue": "Teatre de Lloret de Mar",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "artists": [
+        "Cor ARsNova Lloret"
+      ],
+      "price": "15 € (Entrapolis)",
+      "description": "Cor i orquestra amb clàssics, melodies populars catalanes i bandes sonores de cinema.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/concert-trencadis/270321",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "2026-12-26-dia-pessebre-vivent-fornells-de-la-selva",
+      "title": "Pessebre Vivent de Fornells de la Selva",
+      "date": "2026-12-26",
+      "time_label": "Dia",
+      "venue": "Interior de l'església",
+      "municipality": "Fornells de la Selva",
+      "comarca": "Gironès",
+      "price": "Gratuït",
+      "description": "Escenes bíbliques amb oficis i tradicions locals, dins l'església.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/pessebre-vivent-de-fornells-de-la-selva/272784",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "2026-12-19-10-00-presentacio-oli-nou-emporda-girona",
+      "title": "Presentació de l'oli nou de l'Empordà",
+      "date": "2026-12-19",
+      "start_time": "10:00",
+      "end_time": "14:00",
+      "venue": "Davant del Mercat del Lleó",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "description": "Tast i venda directa de l'oli nou de la DOP Oli de l'Empordà, amb l'argudell com a protagonista.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/presentacio-de-loli-nou-de-lemporda-girona/272986",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "venue": "Pavelló Municipal",
+      "municipality": "Sant Gregori",
+      "comarca": "Gironès",
+      "title": "Parc de Nadal a Sant Gregori",
+      "start_time": "10:30",
+      "end_time": "19:00",
+      "price": "6 € (infants d'1 a 11 anys)",
+      "description": "Inflables, tallers, pintacares i jocs per als més petits. Matí 10:30-13:30 i tarda 16-19 h.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/parc-de-nadal-sant-gregori/273273",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-22-10-30-parc-de-nadal-sant-gregori",
+      "date": "2026-12-22",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "venue": "Pavelló Municipal",
+      "municipality": "Sant Gregori",
+      "comarca": "Gironès",
+      "title": "Parc de Nadal a Sant Gregori",
+      "start_time": "10:30",
+      "end_time": "19:00",
+      "price": "6 € (infants d'1 a 11 anys)",
+      "description": "Inflables, tallers, pintacares i jocs per als més petits. Matí 10:30-13:30 i tarda 16-19 h.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/parc-de-nadal-sant-gregori/273273",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-23-10-30-parc-de-nadal-sant-gregori",
+      "date": "2026-12-23",
       "status": "confirmed",
       "checked_on": "2026-12-17"
     }
