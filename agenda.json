@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-17T19:10:00Z",
+  "updated_at": "2026-12-17T19:26:27Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -13333,6 +13333,70 @@
       "source_label": "Teatre Municipal de Girona (web)",
       "status": "confirmed",
       "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2026-12-20-18-30-pessebre-vivent-sant-marti-vell",
+      "title": "29è Pessebre Vivent de Sant Martí Vell",
+      "date": "2026-12-20",
+      "start_time": "18:30",
+      "venue": "Nucli urbà",
+      "municipality": "Sant Martí Vell",
+      "comarca": "Gironès",
+      "description": "Un dels pessebres vivents més bonics del Gironès, amb escenes repartides pel poble.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/pessebre-vivent-de-sant-marti-vell/273216",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "2026-12-19-16-30-benvinguda-nadal-fornells-de-la-selva",
+      "title": "Benvinguda al Nadal a Fornells",
+      "date": "2026-12-19",
+      "start_time": "16:30",
+      "venue": "Plaça Catalunya",
+      "municipality": "Fornells de la Selva",
+      "comarca": "Gironès",
+      "description": "Cagar el Tió, taller de Nadal, xocolatada popular, visita al pessebre, encesa de llums i espectacle «Carilló».",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/benvinguda-al-nadal-fornells/272782",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "2026-12-19-18-00-en-dip-vampir-ben-educat-la-planeta-girona",
+      "title": "«En Dip, un vampir ben educat» (teatre familiar)",
+      "date": "2026-12-19",
+      "start_time": "18:00",
+      "venue": "Sala La Planeta",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Cia. La Planeta"
+      ],
+      "price": "10 € (laplaneta.cat)",
+      "description": "Un vampir jove aprèn bones maneres amb la seva tia, la bruixa Furibunda. Teatre per a famílies.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/teatre-en-dip-un-vampir-ben-educat/270352",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "2026-12-20-18-00-en-dip-vampir-ben-educat-la-planeta-girona",
+      "title": "«En Dip, un vampir ben educat» (teatre familiar)",
+      "date": "2026-12-20",
+      "start_time": "18:00",
+      "venue": "Sala La Planeta",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Cia. La Planeta"
+      ],
+      "price": "10 € (laplaneta.cat)",
+      "description": "Un vampir jove aprèn bones maneres amb la seva tia, la bruixa Furibunda. Teatre per a famílies.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/teatre-en-dip-un-vampir-ben-educat/270352",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
     }
   ]
 }
