@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-17T19:32:19Z",
+  "updated_at": "2026-12-17T19:35:19Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -13862,6 +13862,56 @@
       "source_label": "surtdecasa.cat",
       "id": "2026-12-30-20-00-pastorets-showboys-palamos",
       "date": "2026-12-30",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "venue": "Ultraclub Millennium (Sala WhyNot)",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "source_label": "Xceed",
+      "id": "2027-01-01-nit-cap-dany-80s-90s-2000s-whynot-millennium-sils",
+      "title": "Cap d'Any 80s-90s-2000s (Sala WhyNot)",
+      "date": "2027-01-01",
+      "time_label": "Després de les campanades",
+      "artists": [
+        "La Cassette DJs"
+      ],
+      "price": "Des de 12 €",
+      "description": "Nit del 31/12: Cap d'Any de temes dels 80, 90 i 2000.",
+      "source_url": "https://xceed.me/en/girona/event/31-12-cap-dany-80s-90s-2000s-sala-whynot-2/253899",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "source_label": "Xceed",
+      "id": "2027-01-02-23-59-reggaeton-remember-millennium-sils",
+      "title": "Reggaeton Remember",
+      "date": "2027-01-02",
+      "start_time": "23:59",
+      "artists": [
+        "AARPA",
+        "Daniel Pintado"
+      ],
+      "price": "Des de 0 € (llista)",
+      "source_url": "https://xceed.me/en/girona/event/02-01-reggaeton-remember/256190",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "source_label": "Xceed",
+      "id": "2027-01-30-22-00-nightmare-in-madhouse-millennium-sils",
+      "title": "A Nightmare in Madhouse",
+      "date": "2027-01-30",
+      "start_time": "22:00",
+      "price": "Des de 20 €",
+      "source_url": "https://xceed.me/en/girona/event/30-01-a-nightmare-in-madhouse/256192",
       "status": "confirmed",
       "checked_on": "2026-12-17"
     }
