@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T16:27:07Z",
+  "updated_at": "2026-12-18T16:31:41Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -14181,6 +14181,20 @@
       "artists": [
         "DJ Carrasco"
       ],
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2026-12-25-nit-karaoke-nadal-sant-antoni-pub-tossa",
+      "title": "Karaoke especial de Nadal",
+      "date": "2026-12-25",
+      "time_label": "Nit",
+      "venue": "Sant Antoni Pub",
+      "municipality": "Tossa de Mar",
+      "comarca": "Selva",
+      "description": "Karaoke nadalenc amb l'Amore: decoració de Nadal i regals temàtics amb cada consumició.",
+      "source_url": "https://www.instagram.com/p/Dg--wRaNqRt/",
+      "source_label": "@farratossenca",
       "status": "confirmed",
       "checked_on": "2026-12-18"
     }
