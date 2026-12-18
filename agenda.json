@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T18:08:48Z",
+  "updated_at": "2026-12-18T18:09:36Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -6899,7 +6899,11 @@
       "price": "+25 · llista i entrades limitades",
       "description": "Estrena de Lolita's a Blanes: nit de sopars d'empresa i de Nadal, fins al tancament.",
       "status": "confirmed",
-      "checked_on": "2026-12-07"
+      "checked_on": "2026-12-07",
+      "artists": [
+        "DJ Pitu PB",
+        "DJ NVDER"
+      ]
     },
     {
       "id": "2026-12-18-23-55-big-bang-daphna-roval-origen-girona",
