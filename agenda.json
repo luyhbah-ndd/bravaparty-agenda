@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T19:10:00Z",
+  "updated_at": "2026-12-18T19:02:27Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -15066,6 +15066,42 @@
       "source_label": "Teatre Municipal de Girona (web)",
       "status": "confirmed",
       "checked_on": "2026-12-11"
+    },
+    {
+      "venue": "ONA Discoteca",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "source_label": "@ona_discoteca",
+      "id": "2026-12-24-02-30-merry-christmas-ona-lescala",
+      "title": "Merry Christmas amb B. Marshall",
+      "date": "2026-12-24",
+      "start_time": "02:30",
+      "artists": [
+        "B. Marshall"
+      ],
+      "price": "Entrada gratuïta tota la nit",
+      "description": "Reggaeton, bachata, dembow i hits. Sorteig de mesa VIP (ampolla + refrescos). C/ Torroella de Montgrí 19.",
+      "source_url": "https://www.instagram.com/p/DhFmCqWBNpf/",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "venue": "ONA Discoteca",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "source_label": "@ona_discoteca",
+      "id": "2026-12-31-01-30-any-nou-ona-lescala",
+      "title": "Fiesta de Año Nuevo 2027 amb B. Marshall",
+      "date": "2026-12-31",
+      "start_time": "01:30",
+      "artists": [
+        "B. Marshall"
+      ],
+      "price": "12 € amb consumició",
+      "description": "Special guest DJ, party all night. C/ Torroella de Montgrí 19.",
+      "source_url": "https://www.instagram.com/p/DhFmeWQhDGr/",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
     }
   ]
 }
