@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T19:02:27Z",
+  "updated_at": "2026-12-18T19:03:04Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -15100,6 +15100,38 @@
       "price": "12 € amb consumició",
       "description": "Special guest DJ, party all night. C/ Torroella de Montgrí 19.",
       "source_url": "https://www.instagram.com/p/DhFmeWQhDGr/",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "venue": "Platea",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/stories/platea_girona/",
+      "source_label": "Story @platea_girona",
+      "id": "2026-12-18-00-30-sopars-empresa-platea-girona",
+      "title": "On acabar la nit del sopar d'empresa",
+      "date": "2026-12-18",
+      "start_time": "00:30",
+      "description": "Fins tard. Entrades a plateagirona.cat.",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "venue": "Platea",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/stories/platea_girona/",
+      "source_label": "Story @platea_girona",
+      "id": "2026-12-19-00-30-la-santa-casa-adco-brunz-platea-girona",
+      "title": "La Santa Casa: Adco & Brunz",
+      "date": "2026-12-19",
+      "start_time": "00:30",
+      "artists": [
+        "Adco",
+        "Brunz"
+      ],
+      "description": "Fins tard. Entrades i reserves VIP a plateagirona.com.",
       "status": "confirmed",
       "checked_on": "2026-12-18"
     }
