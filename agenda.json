@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T18:05:00Z",
+  "updated_at": "2026-12-18T18:10:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -11905,6 +11905,34 @@
       "checked_on": "2026-12-18"
     },
     {
+      "id": "2027-01-01-nit-cap-d-any-makina-legends-empuriabrava",
+      "title": "Cap d'Any 2027 a Passarel·la",
+      "date": "2027-01-01",
+      "venue": "Passarel·la (C/ Aeroclub, 68)",
+      "municipality": "Empuriabrava",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://site.fourvenues.com/ca/discoteca-passarella/events/cap-dany-2027-31-12-20261-50JW",
+      "source_label": "Fourvenues · Passarel·la",
+      "checked_on": "2026-12-18",
+      "artists": [
+        "Cosmik",
+        "DJ Carrasco",
+        "Jonbeat",
+        "Pastis",
+        "DJ Nau",
+        "Lia Jensen",
+        "Douglas",
+        "DJ Adam",
+        "Oskar Sax",
+        "Aitor Palazuelo"
+      ],
+      "price": "Entrada + 2 consumicions des de 45 €; reservats VIP des de 250 €",
+      "start_time": "01:00",
+      "end_time": "07:30",
+      "description": "Nit de Cap d'Any (31/12) amb tres sales: Main Room (Cosmik, DJ Carrasco, Jonbeat), Terrassa Makina Legends (Pastis, DJ Nau, Lia Jensen) i Ujan's Room de salsa i animació (Douglas, DJ Adam). Directe d'Oskar Sax i Aitor Palazuelo, foc, percussió LED i Good Morning Session per tancar. +18."
+    },
+    {
       "id": "2027-01-01-01-30-fiesta-ano-nuevo-ona-discoteca-lescala",
       "title": "Fiesta de Año Nuevo amb B. Marshall",
       "date": "2027-01-01",
@@ -12204,21 +12232,6 @@
       "checked_on": "2026-12-03",
       "time_label": "Després de les campanades",
       "artists": "Brunz, Adcø"
-    },
-    {
-      "id": "2027-01-01-nit-cap-d-any-makina-legends-empuriabrava",
-      "title": "Cap d'Any Makina Legends",
-      "date": "2027-01-01",
-      "venue": "Passarel·la",
-      "municipality": "Empuriabrava",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DgVIYT5x9tk/",
-      "source_label": "@makinalegends",
-      "checked_on": "2026-12-04",
-      "time_label": "Nit",
-      "artists": "Pastis, DJ Nau, Lia Jensen, DJ Carrasco",
-      "price": "Entrades a passarel-la.com"
     },
     {
       "id": "2027-01-01-nit-new-year-s-eve-a-el-club-el-club-girona",
