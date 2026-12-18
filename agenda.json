@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T19:04:31Z",
+  "updated_at": "2026-12-18T19:29:31Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -15165,6 +15165,20 @@
       "status": "confirmed",
       "checked_on": "2026-12-18",
       "time_label": "Nit"
+    },
+    {
+      "id": "2026-12-31-19-30-sopar-cap-d-any-ultramar-l-escala",
+      "title": "Sopar de Cap d'Any a Ultramar",
+      "date": "2026-12-31",
+      "start_time": "19:30",
+      "venue": "Ultramar Club (C/ de la Torre, 1)",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "description": "Menú de cinc temps (aperitiu, entrants, peix, carn i postres) amb còctels de benvinguda i pre-postres. Després, Happy New Year by Planta Baixa. Cal reservar taula.",
+      "source_url": "https://www.instagram.com/stories/ultramarclub/",
+      "source_label": "Story @ultramarclub",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
     }
   ]
 }
