@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T16:31:55Z",
+  "updated_at": "2026-12-18T16:55:23Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -11759,19 +11759,20 @@
       "venue": "Ultraclub Millennium",
       "municipality": "Sils",
       "comarca": "Selva",
-      "source_label": "Xceed",
+      "source_label": "@ultraclubmillennium",
       "id": "2027-01-02-23-59-reggaeton-remember-millennium-sils",
-      "title": "Reggaeton Remember",
+      "title": "Juicy x Reggaeton Remember",
       "date": "2027-01-02",
       "start_time": "23:59",
       "artists": [
         "AARPA",
         "Daniel Pintado"
       ],
-      "price": "Des de 0 € (llista)",
-      "source_url": "https://xceed.me/en/girona/event/02-01-reggaeton-remember/256190",
+      "price": "Primeres entrades a 1 €",
+      "source_url": "https://www.instagram.com/p/DhD39RFzJC1/",
       "status": "confirmed",
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-17",
+      "description": "El primer reggaeton del 2027: Daddy Yankee, Don Omar, Wisin & Yandel..."
     },
     {
       "id": "2027-01-03-10-30-espai-ludic-amb-inflables-tallers-i-jocs-palafrugell",
@@ -14328,6 +14329,127 @@
       "description": "Karaoke nadalenc amb l'Amore: decoració de Nadal i regals temàtics amb cada consumició.",
       "source_url": "https://www.instagram.com/p/Dg--wRaNqRt/",
       "source_label": "@farratossenca",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2026-12-26-19-00-karaoke-superstars-nadal-teatre-fontova-calonge",
+      "title": "Karaoke Superstars de Nadal",
+      "date": "2026-12-26",
+      "start_time": "19:00",
+      "venue": "Teatre Fontova",
+      "municipality": "Calonge i Sant Antoni",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Laura Andrés",
+        "La desBANDAda",
+        "DJ Intrèpid"
+      ],
+      "price": "Entrades a culturaifesta.cat i a la llibreria La Fàbrica",
+      "description": "Karaoke amb banda en directe per pair els canelons, i després festa amb DJ Intrèpid.",
+      "source_url": "https://www.instagram.com/p/DhFh6I-APbn/",
+      "source_label": "@lafabrica.calonge",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2027-01-01-01-00-happy-new-year-planta-baixa-ultramar-l-escala",
+      "title": "Happy New Year by Planta Baixa",
+      "date": "2027-01-01",
+      "start_time": "01:00",
+      "venue": "Ultramar Club (C/ de la Torre, 1)",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "This Order",
+        "DJ Miguelito Superstar"
+      ],
+      "price": "Entrades anticipades al web",
+      "description": "Nit de Cap d'Any (31/12) a partir de la 1 h.",
+      "source_url": "https://www.instagram.com/p/DhGJTgHuehF/",
+      "source_label": "@ultramarclub",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2026-12-27-18-00-quina-poetica-cassa-de-la-selva",
+      "title": "Quina poètica",
+      "date": "2026-12-27",
+      "start_time": "18:00",
+      "venue": "Auditori Sala Galà",
+      "municipality": "Cassà de la Selva",
+      "comarca": "Gironès",
+      "price": "Gratuït",
+      "description": "La quina de sempre, però amb versos: Vadepoesia i Marxants de Paraules.",
+      "source_url": "https://www.instagram.com/p/DhFOXSuFJ1g/",
+      "source_label": "@ajcassa",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2026-12-19-20-00-fiesta-salsera-comtat-sant-jordi-platja-d-aro",
+      "title": "Gran festa salsera a lo cubano",
+      "date": "2026-12-19",
+      "start_time": "20:00",
+      "end_time": "00:00",
+      "venue": "Aparthotel Comtat Sant Jordi",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Salsa El Papi Mayimbe"
+      ],
+      "price": "15 € (2 begudes o 1 combinat) · 20 € amb pizza i beguda",
+      "description": "Social de salsa. Reserves: 620 129 457.",
+      "source_url": "https://www.instagram.com/p/DhGCdNRDT9I/",
+      "source_label": "@salsa_elpapi_mayimbe",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-nit-dj-patio-six-nine-club-girona",
+      "title": "DJ Patio",
+      "date": "2026-12-18",
+      "time_label": "Nit",
+      "venue": "Six Nine Club",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "DJ Patio"
+      ],
+      "source_url": "https://www.instagram.com/p/DhD9AqAkRyS/",
+      "source_label": "@djpatiomusic",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2026-12-19-11-00-gran-tio-la-bisbal",
+      "title": "Gran Tió de la Bisbal",
+      "date": "2026-12-19",
+      "start_time": "11:00",
+      "end_time": "20:00",
+      "venue": "Plaça del Castell",
+      "municipality": "La Bisbal d'Empordà",
+      "comarca": "Baix Empordà",
+      "price": "2 € solidaris (tiquet reservat abans del 18/12)",
+      "description": "11 h cercavila i xocolatada; de 17 a 20 h, a fer cagar el Tió gegant.",
+      "source_url": "https://www.instagram.com/p/DhD10s1MRLF/",
+      "source_label": "@activitats_baixemporda",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-nit-dj-kiddlein-different-pub-empuriabrava",
+      "title": "Divendres amb DJ Kiddlein",
+      "date": "2026-12-18",
+      "time_label": "Nit",
+      "venue": "Different Pub",
+      "municipality": "Empuriabrava",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "DJ Kiddlein"
+      ],
+      "source_url": "https://www.instagram.com/p/DhFUW3CxycV/",
+      "source_label": "@differentempuriabrava",
       "status": "confirmed",
       "checked_on": "2026-12-18"
     }
