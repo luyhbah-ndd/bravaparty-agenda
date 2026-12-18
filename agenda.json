@@ -8072,7 +8072,7 @@
     },
     {
       "id": "2026-12-19-nit-juicy-pijamada-christmas-millennium-sils",
-      "title": "Juicy Pijamada · Christmas Edition",
+      "title": "Juicy Pijamada · Christmas Edition amb Mon DJ",
       "date": "2026-12-19",
       "venue": "Ultraclub Millennium",
       "municipality": "Sils",
@@ -8085,22 +8085,8 @@
       "price": "Gratis amb pijama abans de l'1:00 (promo)",
       "start_time": "23:59",
       "artists": [
-        "Mon DJ",
-        "AARPA"
+        "Mon DJ"
       ]
-    },
-    {
-      "venue": "Ultraclub Millennium",
-      "municipality": "Sils",
-      "comarca": "Selva",
-      "source_url": "https://xceed.me/es/girona/events",
-      "source_label": "Xceed",
-      "id": "2026-12-19-23-59-m-twenty-one-la-ultima-del-ano-whynot-sils",
-      "title": "M. Twenty One · La última del año (Sala WhyNot)",
-      "date": "2026-12-19",
-      "start_time": "23:59",
-      "status": "confirmed",
-      "checked_on": "2026-12-04"
     },
     {
       "id": "2026-12-19-nit-bohemios-autorizados-can-shelabi-cadaques",
@@ -8117,7 +8103,7 @@
     },
     {
       "id": "2026-12-19-nit-dark-club-romero-millennium-sils",
-      "title": "Dark Club M.21 · La última del año",
+      "title": "Dark Club M.21 · La última del año (Sala WhyNot)",
       "date": "2026-12-19",
       "venue": "Ultraclub Millennium",
       "municipality": "Sils",
@@ -8126,7 +8112,6 @@
       "source_url": "https://www.instagram.com/darkclubevents/",
       "source_label": "@darkclubevents",
       "checked_on": "2026-12-10",
-      "time_label": "Nit",
       "artists": [
         "Sams (all night long)",
         "Romero",
@@ -8135,7 +8120,8 @@
         "NXC"
       ],
       "price": "Entrades a l'enllaç de la bio de @darkclubevents",
-      "description": "Primer all night long de Sams amb B2B especials amb Romero, Flako, Estimulo i NXC. Entrades a linktr.ee/darkclubevents."
+      "description": "Primer all night long de Sams amb B2B especials amb Romero, Flako, Estimulo i NXC. Entrades a linktr.ee/darkclubevents.",
+      "start_time": "23:59"
     },
     {
       "id": "2026-12-19-dia-mercat-de-nadal-palamos",
