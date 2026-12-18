@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T18:34:24Z",
+  "updated_at": "2026-12-18T18:35:45Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -7314,7 +7314,7 @@
     },
     {
       "id": "2026-12-19-nit-desmayo-xmas-platja-d-aro",
-      "title": "Desmayo Xmas",
+      "title": "Desmayo Merry X-Mas: Ruggy · Sanabras · Alecs",
       "date": "2026-12-19",
       "time_label": "Nit",
       "venue": "Zsa Zsa",
@@ -7324,7 +7324,7 @@
       "artists": "Ruggy, Alecs, Sanabras",
       "source_url": "https://www.instagram.com/p/DgdJvsKEdJl/",
       "source_label": "@desmayo_fest",
-      "checked_on": "2026-12-09",
+      "checked_on": "2026-12-18",
       "start_time": "01:00",
       "end_time": "06:00",
       "description": "Entrades a zsazsadiscotheque.com.",
@@ -12633,9 +12633,8 @@
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
       "id": "2027-01-02-nit-fino-is-back-zsa-zsa",
-      "title": "Fino Is Back",
+      "title": "Fino Is Back: Ruggy · Sanabras · Alecs (Ruggy's Birthday)",
       "date": "2027-01-02",
-      "time_label": "Nit",
       "artists": [
         "Fino CB",
         "Ruggy",
@@ -12646,7 +12645,8 @@
       "source_url": "https://www.instagram.com/p/DhDgrr0osrT/",
       "source_label": "@zsazsadiscotheque",
       "status": "confirmed",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "start_time": "01:00"
     },
     {
       "id": "2027-01-03-10-30-espai-ludic-amb-inflables-tallers-i-jocs-palafrugell",
