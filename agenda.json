@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T18:42:18Z",
+  "updated_at": "2026-12-18T19:05:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -6791,6 +6791,19 @@
       "checked_on": "2026-12-18"
     },
     {
+      "id": "2026-12-18-18-30-tambaleo-previa-beats-cocteleria-girona",
+      "title": "La prèvia: Tambaleo (rumba fusió) + xupito gratis amb entrada de Platea",
+      "date": "2026-12-18",
+      "start_time": "18:30",
+      "venue": "Beats i La Cocteleria de la Plaça",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/stories/beatsgirona/",
+      "source_label": "Story @beatsgirona",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "2026-12-18-19-00-mariona-camats-marc-heredia-casa-cultura-girona",
       "title": "Mariona Camats i Marc Heredia",
       "date": "2026-12-18",
@@ -7291,6 +7304,25 @@
       "source_url": "https://www.instagram.com/p/Dg2T9nfIpld/",
       "source_label": "@bravva.events / @arena_blanes",
       "checked_on": "2026-12-18"
+    },
+    {
+      "venue": "Blitz Disco (Av. de la Farga, 75)",
+      "municipality": "Banyoles",
+      "comarca": "Pla de l'Estany",
+      "status": "confirmed",
+      "checked_on": "2026-12-18",
+      "id": "2026-12-19-00-00-blitzzy-fi-de-classes-blitz-banyoles",
+      "title": "Blitzzy · Fi de classes",
+      "date": "2026-12-19",
+      "start_time": "00:00",
+      "end_time": "06:00",
+      "artists": [
+        "Duri",
+        "Nandu AF"
+      ],
+      "description": "Comencen les vacances de Nadal: festa de final de trimestre. +16, entrades anticipades al web.",
+      "source_url": "https://www.instagram.com/p/Dgnm2KkOD6q/",
+      "source_label": "@blitzdisco_"
     },
     {
       "id": "2026-12-19-nit-la-mona-ngel-vs-dimoni-salt",
@@ -8089,19 +8121,6 @@
       ]
     },
     {
-      "id": "2026-12-19-nit-bohemios-autorizados-can-shelabi-cadaques",
-      "title": "Bohemios Autorizados en directe",
-      "date": "2026-12-19",
-      "venue": "Can Shelabi",
-      "municipality": "Cadaqués",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/capdecreusclub/",
-      "source_label": "@capdecreusclub",
-      "checked_on": "2026-12-02",
-      "time_label": "Nit"
-    },
-    {
       "id": "2026-12-19-nit-dark-club-romero-millennium-sils",
       "title": "Dark Club M.21 · La última del año (Sala WhyNot)",
       "date": "2026-12-19",
@@ -8122,6 +8141,19 @@
       "price": "Entrades a l'enllaç de la bio de @darkclubevents",
       "description": "Primer all night long de Sams amb B2B especials amb Romero, Flako, Estimulo i NXC. Entrades a linktr.ee/darkclubevents.",
       "start_time": "23:59"
+    },
+    {
+      "id": "2026-12-19-nit-bohemios-autorizados-can-shelabi-cadaques",
+      "title": "Bohemios Autorizados en directe",
+      "date": "2026-12-19",
+      "venue": "Can Shelabi",
+      "municipality": "Cadaqués",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/capdecreusclub/",
+      "source_label": "@capdecreusclub",
+      "checked_on": "2026-12-02",
+      "time_label": "Nit"
     },
     {
       "id": "2026-12-19-dia-mercat-de-nadal-palamos",
@@ -9231,6 +9263,25 @@
       "source_url": "https://www.instagram.com/p/Dg-2AUWiCv4/",
       "source_label": "@salerogirona",
       "checked_on": "2026-12-18"
+    },
+    {
+      "venue": "Blitz Disco (Av. de la Farga, 75)",
+      "municipality": "Banyoles",
+      "comarca": "Pla de l'Estany",
+      "status": "confirmed",
+      "checked_on": "2026-12-18",
+      "id": "2026-12-25-00-00-goja-pre-cap-dany-blitz-banyoles",
+      "title": "GOJA · Pre-Cap d'Any",
+      "date": "2026-12-25",
+      "start_time": "00:00",
+      "end_time": "06:00",
+      "artists": [
+        "Varon",
+        "Deedii"
+      ],
+      "description": "Nit de divendres 25: celebren el 2027 abans d'hora, amb campanades a les 3 h, raïm, confeti i pluja de globus. +18, vine mudat.",
+      "source_url": "https://www.instagram.com/p/DgvK3DvNmhD/",
+      "source_label": "@blitzdisco_"
     },
     {
       "id": "2026-12-25-00-30-magnetic-xmas-edition-salt",
@@ -12355,6 +12406,26 @@
       "checked_on": "2026-12-18"
     },
     {
+      "venue": "Zsa Zsa Discotheque",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "id": "2027-01-02-nit-fino-is-back-zsa-zsa",
+      "title": "Fino Is Back: Ruggy · Sanabras · Alecs (Ruggy's Birthday)",
+      "date": "2027-01-02",
+      "artists": [
+        "Fino CB",
+        "Ruggy",
+        "Alecs RL",
+        "Sanabraas"
+      ],
+      "price": "Entrades anticipades i VIP",
+      "source_url": "https://www.instagram.com/p/DhDgrr0osrT/",
+      "source_label": "@zsazsadiscotheque",
+      "status": "confirmed",
+      "checked_on": "2026-12-18",
+      "start_time": "01:00"
+    },
+    {
       "id": "2027-01-02-10-30-espai-ludic-amb-inflables-tallers-i-jocs-palafrugell",
       "title": "Espai lúdic amb inflables, tallers i jocs de fusta",
       "date": "2027-01-02",
@@ -12613,26 +12684,6 @@
       "status": "confirmed",
       "checked_on": "2026-12-17",
       "description": "El primer reggaeton del 2027: Daddy Yankee, Don Omar, Wisin & Yandel..."
-    },
-    {
-      "venue": "Zsa Zsa Discotheque",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "id": "2027-01-02-nit-fino-is-back-zsa-zsa",
-      "title": "Fino Is Back: Ruggy · Sanabras · Alecs (Ruggy's Birthday)",
-      "date": "2027-01-02",
-      "artists": [
-        "Fino CB",
-        "Ruggy",
-        "Alecs RL",
-        "Sanabraas"
-      ],
-      "price": "Entrades anticipades i VIP",
-      "source_url": "https://www.instagram.com/p/DhDgrr0osrT/",
-      "source_label": "@zsazsadiscotheque",
-      "status": "confirmed",
-      "checked_on": "2026-12-18",
-      "start_time": "01:00"
     },
     {
       "id": "2027-01-03-10-30-espai-ludic-amb-inflables-tallers-i-jocs-palafrugell",
@@ -14207,6 +14258,23 @@
       "checked_on": "2026-12-11"
     },
     {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "start_time": "21:00",
+      "price": "28 €",
+      "source_url": "https://www.blackmusicfestival.com/",
+      "source_label": "blackmusicfestival.com",
+      "id": "2027-03-06-21-00-cinelli-brothers-mirona-salt",
+      "title": "The Cinelli Brothers (Black Music Festival)",
+      "date": "2027-03-06",
+      "artists": [
+        "The Cinelli Brothers"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "2027-03-07-19-30-leif-de-leeuw-band-aiguaviva",
       "title": "Leif de Leeuw Band",
       "date": "2027-03-07",
@@ -14252,6 +14320,22 @@
       "title": "«La Jaula de las Locas»",
       "date": "2027-03-13",
       "start_time": "19:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "start_time": "21:00",
+      "source_url": "https://www.blackmusicfestival.com/",
+      "source_label": "blackmusicfestival.com",
+      "id": "2027-03-13-21-00-ruthie-foster-mirona-salt",
+      "title": "Ruthie Foster (Black Music Festival)",
+      "date": "2027-03-13",
+      "artists": [
+        "Ruthie Foster"
+      ],
       "status": "confirmed",
       "checked_on": "2026-12-18"
     },
@@ -14967,52 +15051,6 @@
       "source_label": "Teatre Municipal de Girona (web)",
       "status": "confirmed",
       "checked_on": "2026-12-11"
-    },
-    {
-      "id": "2026-12-18-18-30-tambaleo-previa-beats-cocteleria-girona",
-      "title": "La prèvia: Tambaleo (rumba fusió) + xupito gratis amb entrada de Platea",
-      "date": "2026-12-18",
-      "start_time": "18:30",
-      "venue": "Beats i La Cocteleria de la Plaça",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "source_url": "https://www.instagram.com/stories/beatsgirona/",
-      "source_label": "Story @beatsgirona",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "venue": "La Mirona",
-      "municipality": "Salt",
-      "comarca": "Gironès",
-      "start_time": "21:00",
-      "price": "28 €",
-      "source_url": "https://www.blackmusicfestival.com/",
-      "source_label": "blackmusicfestival.com",
-      "id": "2027-03-06-21-00-cinelli-brothers-mirona-salt",
-      "title": "The Cinelli Brothers (Black Music Festival)",
-      "date": "2027-03-06",
-      "artists": [
-        "The Cinelli Brothers"
-      ],
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "venue": "La Mirona",
-      "municipality": "Salt",
-      "comarca": "Gironès",
-      "start_time": "21:00",
-      "source_url": "https://www.blackmusicfestival.com/",
-      "source_label": "blackmusicfestival.com",
-      "id": "2027-03-13-21-00-ruthie-foster-mirona-salt",
-      "title": "Ruthie Foster (Black Music Festival)",
-      "date": "2027-03-13",
-      "artists": [
-        "Ruthie Foster"
-      ],
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
     }
   ]
 }
