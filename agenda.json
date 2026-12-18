@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T16:40:00Z",
+  "updated_at": "2026-12-18T16:50:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -8833,6 +8833,21 @@
       "checked_on": "2026-12-09"
     },
     {
+      "id": "2026-12-24-nit-revival-party-sala-mariscal-lestartit",
+      "title": "Revival Party",
+      "date": "2026-12-24",
+      "start_time": null,
+      "time_label": "Nit",
+      "venue": "Sala Mariscal",
+      "municipality": "L'Estartit",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "description": "Rock'n'roll, new wave dels 80, rock català, movida, disco dels 70, soul, funky i rumba catalana: el clàssic de la Mariscal per a les nits de festa.",
+      "source_url": "https://www.instagram.com/p/DhGCfxGjvnI/",
+      "source_label": "@salamariscal",
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "2026-12-25-00-30-magnetic-xmas-edition-salt",
       "title": "Magnètic · Techno Connection: Xmas Edition",
       "date": "2026-12-25",
@@ -11081,6 +11096,21 @@
       "source_url": "https://www.instagram.com/p/Dg8J6OtBqhf/",
       "source_label": "@elclubgirona",
       "checked_on": "2026-12-17"
+    },
+    {
+      "id": "2026-12-31-nit-revival-party-sala-mariscal-lestartit",
+      "title": "Revival Party",
+      "date": "2026-12-31",
+      "start_time": null,
+      "time_label": "Nit",
+      "venue": "Sala Mariscal",
+      "municipality": "L'Estartit",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "description": "Rock'n'roll, new wave dels 80, rock català, movida, disco dels 70, soul, funky i rumba catalana: el clàssic de la Mariscal per a les nits de festa.",
+      "source_url": "https://www.instagram.com/p/DhGCfxGjvnI/",
+      "source_label": "@salamariscal",
+      "checked_on": "2026-12-18"
     },
     {
       "id": "2027-01-01-00-00-cap-d-any-mas-sorrer-gualta",
