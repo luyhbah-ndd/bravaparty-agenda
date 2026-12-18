@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T18:10:01Z",
+  "updated_at": "2026-12-18T18:11:14Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -14900,6 +14900,34 @@
       "description": "Prèvia de divendres amb la Colla Els Petats.",
       "source_url": "https://www.instagram.com/blackandwhite_platjadaro/",
       "source_label": "@blackandwhite_platjadaro (story via @arionpda)",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title": "Especial sopars d'empresa i amics",
+      "time_label": "Nit",
+      "venue": "Gotham",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "description": "Final de festa per a colles i sopars d'empresa. Promocions per a grups per Instagram.",
+      "source_url": "https://www.instagram.com/gotham_lloret/",
+      "source_label": "@gotham_lloret (story)",
+      "id": "2026-12-18-nit-sopars-empresa-gotham-lloret",
+      "date": "2026-12-18",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "title": "Especial sopars d'empresa i amics",
+      "time_label": "Nit",
+      "venue": "Gotham",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "description": "Final de festa per a colles i sopars d'empresa. Promocions per a grups per Instagram.",
+      "source_url": "https://www.instagram.com/gotham_lloret/",
+      "source_label": "@gotham_lloret (story)",
+      "id": "2026-12-19-nit-sopars-empresa-gotham-lloret",
+      "date": "2026-12-19",
       "status": "confirmed",
       "checked_on": "2026-12-18"
     }
