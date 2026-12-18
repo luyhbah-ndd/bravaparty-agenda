@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T18:10:00Z",
+  "updated_at": "2026-12-18T18:07:27Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -14860,6 +14860,39 @@
       "source_label": "Teatre Municipal de Girona (web)",
       "status": "confirmed",
       "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-01-01-nit-cap-d-any-tamtam-dance-bar-platja-d-aro",
+      "title": "Cap d'Any 2027 al TamTam",
+      "date": "2027-01-01",
+      "time_label": "Després de les campanades",
+      "venue": "TamTam Dance Bar (C/ Església, 58)",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "Entrada lliure tota la nit · Pack Tam 25 € (3 copes) · Pack Tam + Casa Club 30 € (2 copes al Tam + entrada i copa a Casa Club), només venda anticipada",
+      "source_url": "https://www.instagram.com/tamtambar/",
+      "source_label": "@tamtambar (story via @arionpda)",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-22-00-la-previa-black-white-platja-d-aro",
+      "title": "La Prèvia amb Els Petats",
+      "date": "2026-12-18",
+      "start_time": "22:00",
+      "end_time": "03:00",
+      "venue": "Black & White (Av. del Cavall Bernat, 70)",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "DJ Albertí"
+      ],
+      "price": "Fins a les 00 h: gerres 10 € · copes 6 €",
+      "description": "Prèvia de divendres amb la Colla Els Petats.",
+      "source_url": "https://www.instagram.com/blackandwhite_platjadaro/",
+      "source_label": "@blackandwhite_platjadaro (story via @arionpda)",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
     }
   ]
 }
