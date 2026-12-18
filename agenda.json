@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T19:05:00Z",
+  "updated_at": "2026-12-18T19:10:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -9265,6 +9265,21 @@
       "checked_on": "2026-12-18"
     },
     {
+      "id": "2026-12-24-nit-nit-de-nadal-ona-discoteca-lescala",
+      "title": "Nit de Nadal a Ona Discoteca",
+      "date": "2026-12-24",
+      "start_time": null,
+      "time_label": "Nit",
+      "venue": "Ona Discoteca (C/ Torroella de Montgrí, 19)",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "description": "La Nit de Nadal es balla: bona música i festa després del sopar. Tres ambients.",
+      "source_url": "https://www.instagram.com/p/DhFmCqWBNpf/",
+      "source_label": "@ona_discoteca",
+      "checked_on": "2026-12-18"
+    },
+    {
       "venue": "Blitz Disco (Av. de la Farga, 75)",
       "municipality": "Banyoles",
       "comarca": "Pla de l'Estany",
@@ -12089,8 +12104,8 @@
       "price": "12 € amb consumició",
       "status": "confirmed",
       "description": "Nit de Cap d'Any (31/12): després de les campanades, festa fins a l'hora que calgui amb B. Marshall a la cabina.",
-      "source_url": "https://www.instagram.com/",
-      "source_label": "Instagram (cartell Ona Discoteca)",
+      "source_url": "https://www.instagram.com/p/DhFmeWQhDGr/",
+      "source_label": "@ona_discoteca",
       "checked_on": "2026-12-18"
     },
     {
