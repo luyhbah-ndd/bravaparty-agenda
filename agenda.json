@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T18:09:36Z",
+  "updated_at": "2026-12-18T18:10:01Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -6935,7 +6935,10 @@
       "source_url": "https://www.instagram.com/cerveseria.barrivell/",
       "source_label": "@cerveseria.barrivell",
       "checked_on": "2026-12-09",
-      "time_label": "Nit"
+      "start_time": "19:00",
+      "artists": [
+        "UFO Space Berlin (Kev Mored)"
+      ]
     },
     {
       "id": "2026-12-18-nit-obsesion-can-shelabi-cadaques",
