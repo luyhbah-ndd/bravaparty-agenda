@@ -7226,9 +7226,8 @@
     },
     {
       "id": "2026-12-18-nit-dj-patio-six-nine-club-girona",
-      "title": "DJ Patio",
+      "title": "DJ Patio en directe",
       "date": "2026-12-18",
-      "time_label": "Nit",
       "venue": "Six Nine Club",
       "municipality": "Girona",
       "comarca": "Gironès",
@@ -7238,7 +7237,10 @@
       "source_url": "https://www.instagram.com/p/DhD9AqAkRyS/",
       "source_label": "@djpatiomusic",
       "status": "confirmed",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "start_time": "23:30",
+      "price": "15 primeres entrades 5 €, 20 següents 10 €, després 20 € (amb consumició)",
+      "description": "Reserves al 649 660 162. C/ Miquel Blay, Girona."
     },
     {
       "id": "2026-12-18-nit-dj-kiddlein-different-pub-empuriabrava",
