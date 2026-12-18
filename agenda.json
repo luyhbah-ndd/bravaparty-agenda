@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T18:07:27Z",
+  "updated_at": "2026-12-18T18:08:48Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -6986,7 +6986,8 @@
       "source_url": "https://lamirona.cat/",
       "source_label": "lamirona.cat",
       "checked_on": "2026-12-04",
-      "time_label": "Nit"
+      "start_time": "00:00",
+      "description": "Portes a les 23:15 i concert a mitjanit. Últimes entrades a lamirona.cat. Furgoneta de menjar de Monkey Burger des de l'obertura."
     },
     {
       "id": "2026-12-18-nit-festa-sopars-d-empresa-dj-tarada-dj-genkie-salt",
@@ -14006,7 +14007,8 @@
       "source_url": "https://www.instagram.com/p/Dgf8axnRIt4/",
       "source_label": "@salalamirona",
       "artists": [
-        "Niña Coyote eta Chico Tornado"
+        "Niña Coyote eta Chico Tornado",
+        "NÖIA"
       ],
       "status": "confirmed",
       "checked_on": "2026-12-04",
