@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T18:35:45Z",
+  "updated_at": "2026-12-18T18:42:18Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -13943,7 +13943,6 @@
       "venue": "La Mirona",
       "municipality": "Salt",
       "comarca": "Gironès",
-      "time_label": "Nit",
       "source_url": "https://www.lamirona.cat/",
       "source_label": "lamirona.cat",
       "id": "2027-02-13-nit-louis-cato-salt",
@@ -13954,7 +13953,8 @@
       ],
       "description": "Black Music Festival.",
       "status": "confirmed",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-18",
+      "start_time": "21:00"
     },
     {
       "id": "2027-02-13-nit-pelukass-sala-mariscal-lestartit",
@@ -14171,7 +14171,6 @@
       "venue": "La Mirona",
       "municipality": "Salt",
       "comarca": "Gironès",
-      "time_label": "Nit",
       "source_url": "https://www.lamirona.cat/",
       "source_label": "lamirona.cat",
       "id": "2027-02-27-nit-robert-finley-salt",
@@ -14182,7 +14181,8 @@
       ],
       "description": "Black Music Festival.",
       "status": "confirmed",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-18",
+      "start_time": "21:00"
     },
     {
       "id": "2027-03-04-20-00-cinematica-girona",
@@ -14992,6 +14992,39 @@
       "comarca": "Gironès",
       "source_url": "https://www.instagram.com/stories/beatsgirona/",
       "source_label": "Story @beatsgirona",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "start_time": "21:00",
+      "price": "28 €",
+      "source_url": "https://www.blackmusicfestival.com/",
+      "source_label": "blackmusicfestival.com",
+      "id": "2027-03-06-21-00-cinelli-brothers-mirona-salt",
+      "title": "The Cinelli Brothers (Black Music Festival)",
+      "date": "2027-03-06",
+      "artists": [
+        "The Cinelli Brothers"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "start_time": "21:00",
+      "source_url": "https://www.blackmusicfestival.com/",
+      "source_label": "blackmusicfestival.com",
+      "id": "2027-03-13-21-00-ruthie-foster-mirona-salt",
+      "title": "Ruthie Foster (Black Music Festival)",
+      "date": "2027-03-13",
+      "artists": [
+        "Ruthie Foster"
+      ],
       "status": "confirmed",
       "checked_on": "2026-12-18"
     }
