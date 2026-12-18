@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T18:40:00Z",
+  "updated_at": "2026-12-18T18:34:24Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -8372,7 +8372,7 @@
       "source_url": "https://www.instagram.com/sala_lasvegas/",
       "source_label": "@sala_lasvegas",
       "id": "2026-12-20-13-00-noire-and-blue-las-vegas-sant-feliu-de-guixols",
-      "title": "Noire and Blue: concert vermut",
+      "title": "Noir and Blue: concert vermut",
       "date": "2026-12-20",
       "start_time": "13:00",
       "venue": "Sala Las Vegas (Terrassa Fènix)",
@@ -14981,6 +14981,19 @@
       "source_label": "Teatre Municipal de Girona (web)",
       "status": "confirmed",
       "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2026-12-18-18-30-tambaleo-previa-beats-cocteleria-girona",
+      "title": "La prèvia: Tambaleo (rumba fusió) + xupito gratis amb entrada de Platea",
+      "date": "2026-12-18",
+      "start_time": "18:30",
+      "venue": "Beats i La Cocteleria de la Plaça",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/stories/beatsgirona/",
+      "source_label": "Story @beatsgirona",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
     }
   ]
 }
