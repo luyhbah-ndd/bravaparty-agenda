@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-17T19:35:19Z",
+  "updated_at": "2026-12-18T16:40:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -6789,6 +6789,38 @@
       "checked_on": "2026-12-04"
     },
     {
+      "id": "2026-12-18-18-00-visita-recordant-vares-museu-historia-girona",
+      "title": "Visita comentada: «Recordant Varés»",
+      "date": "2026-12-18",
+      "start_time": "18:00",
+      "venue": "Museu d'Història de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "description": "Visita guiada a l'exposició dedicada a Varés.",
+      "source_url": "https://www.instagram.com/p/Dg98LRfkinH/",
+      "source_label": "@gironacultura",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-19-00-mariona-camats-marc-heredia-casa-cultura-girona",
+      "title": "Mariona Camats i Marc Heredia",
+      "date": "2026-12-18",
+      "start_time": "19:00",
+      "venue": "Casa de Cultura de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Mariona Camats",
+        "Marc Heredia"
+      ],
+      "status": "confirmed",
+      "description": "Una de les cites destacades de la setmana a l'agenda de Girona Cultura.",
+      "source_url": "https://www.instagram.com/p/Dg98LRfkinH/",
+      "source_label": "@gironacultura",
+      "checked_on": "2026-12-18"
+    },
+    {
       "municipality": "Palafrugell",
       "comarca": "Baix Empordà",
       "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
@@ -7081,6 +7113,35 @@
       "description": "Fins a les 21 h"
     },
     {
+      "id": "2026-12-19-10-00-mercat-nadal-pedret-i-marza",
+      "title": "Mercat de Nadal de Pedret i Marzà",
+      "date": "2026-12-19",
+      "start_time": "10:00",
+      "end_time": "20:00",
+      "venue": "Plaça del Centre Cívic",
+      "municipality": "Pedret i Marzà",
+      "comarca": "Alt Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/mercat-de-nadal-de-pedret-i-marza/273132",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "2026-12-19-10-00-presentacio-oli-nou-emporda-girona",
+      "title": "Presentació de l'oli nou de l'Empordà",
+      "date": "2026-12-19",
+      "start_time": "10:00",
+      "end_time": "14:00",
+      "venue": "Davant del Mercat del Lleó",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "description": "Tast i venda directa de l'oli nou de la DOP Oli de l'Empordà, amb l'argudell com a protagonista.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/presentacio-de-loli-nou-de-lemporda-girona/272986",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
       "id": "2026-12-19-10-30-taller-de-formatges-celler-perelada",
       "title": "Taller especial de formatges",
       "date": "2026-12-19",
@@ -7200,6 +7261,20 @@
       "source_label": "@escola_musica_castelloempuries",
       "status": "confirmed",
       "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2026-12-19-16-30-benvinguda-nadal-fornells-de-la-selva",
+      "title": "Benvinguda al Nadal a Fornells",
+      "date": "2026-12-19",
+      "start_time": "16:30",
+      "venue": "Plaça Catalunya",
+      "municipality": "Fornells de la Selva",
+      "comarca": "Gironès",
+      "description": "Cagar el Tió, taller de Nadal, xocolatada popular, visita al pessebre, encesa de llums i espectacle «Carilló».",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/benvinguda-al-nadal-fornells/272782",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
     },
     {
       "id": "2026-12-19-17-00-quina-quina-quina-collaborativa-de-nadal-gualta",
@@ -7409,6 +7484,39 @@
       "description": "A les 16:00, festival de patinatge."
     },
     {
+      "id": "2026-12-19-18-00-en-dip-vampir-ben-educat-la-planeta-girona",
+      "title": "«En Dip, un vampir ben educat» (teatre familiar)",
+      "date": "2026-12-19",
+      "start_time": "18:00",
+      "venue": "Sala La Planeta",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Cia. La Planeta"
+      ],
+      "price": "10 € (laplaneta.cat)",
+      "description": "Un vampir jove aprèn bones maneres amb la seva tia, la bruixa Furibunda. Teatre per a famílies.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/teatre-en-dip-un-vampir-ben-educat/270352",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "title": "Els Pastorets de la Bisbal",
+      "start_time": "18:00",
+      "venue": "Teatre Mundial",
+      "municipality": "La Bisbal d'Empordà",
+      "comarca": "Baix Empordà",
+      "price": "10 € (Entrapolis)",
+      "description": "Els Pastorets de cada Nadal, amb riure garantit.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/els-pastorets-de-la-bisbal/273184",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-19-18-00-pastorets-la-bisbal",
+      "date": "2026-12-19",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
       "id": "2026-12-19-18-30-tio-itinerant-pels-barris-i-gran-cagada-sarria-de-ter",
       "title": "Tió itinerant pels barris i gran cagada del tió",
       "date": "2026-12-19",
@@ -7467,6 +7575,20 @@
       "price": "7 € a partir d'11 anys · fins a 10 anys gratuït · entrades a pessebrebrunyola.cat/entrades"
     },
     {
+      "id": "2026-12-19-19-00-gran-quina-pages-pagesa-mont-ras",
+      "title": "Gran Quina del Pagès i la Pagesa",
+      "date": "2026-12-19",
+      "start_time": "19:00",
+      "venue": "Pavelló Municipal Mª Rosa Escribano",
+      "municipality": "Mont-ras",
+      "comarca": "Baix Empordà",
+      "description": "Portes a les 18:30. Servei de bar.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/gran-quina-del-pages-i-la-pagesa/272481",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
       "id": "2026-12-19-20-00-els-pastorets-i-misteris-blanes",
       "title": "Els Pastorets i Misteris",
       "date": "2026-12-19",
@@ -7499,6 +7621,19 @@
       ],
       "description": "House de 20:00 fins tard amb birra a La Cerve (C. de la Cort Reial). Organitza Babylon Group.",
       "featured": true
+    },
+    {
+      "id": "2026-12-19-20-15-quina-descarrilats-castell-d-aro",
+      "title": "Quina dels Descarrilats: «Qui ens ha enredat?»",
+      "date": "2026-12-19",
+      "start_time": "20:15",
+      "venue": "Sala Polivalent",
+      "municipality": "Castell d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quines-de-castell-daro/272114",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
     },
     {
       "id": "2026-12-19-22-00-pianofortissimo-guillermo-klein-girona",
@@ -7589,6 +7724,23 @@
       "source_label": "@sala_lasvegas",
       "status": "confirmed",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2026-12-19-23-30-sopars-empresa-dj-alegre-la-sonora-figueres",
+      "title": "Especial sopars d'empresa amb DJ Alegre",
+      "date": "2026-12-19",
+      "start_time": "23:30",
+      "venue": "La Sonora (Ronda Sud, 17)",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "DJ Alegre"
+      ],
+      "status": "confirmed",
+      "description": "Nit per a colles i equips després del sopar de Nadal: arriba d'hora, que s'omple.",
+      "source_url": "https://www.instagram.com/p/DhC3yEshBrt/",
+      "source_label": "@lasonoradefigueres",
+      "checked_on": "2026-12-18"
     },
     {
       "id": "2026-12-19-nit-juicy-pijamada-christmas-millennium-sils",
@@ -8042,6 +8194,54 @@
       "start_time": "18:00"
     },
     {
+      "id": "2026-12-20-18-00-en-dip-vampir-ben-educat-la-planeta-girona",
+      "title": "«En Dip, un vampir ben educat» (teatre familiar)",
+      "date": "2026-12-20",
+      "start_time": "18:00",
+      "venue": "Sala La Planeta",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Cia. La Planeta"
+      ],
+      "price": "10 € (laplaneta.cat)",
+      "description": "Un vampir jove aprèn bones maneres amb la seva tia, la bruixa Furibunda. Teatre per a famílies.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/teatre-en-dip-un-vampir-ben-educat/270352",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "title": "Els Pastorets de la Bisbal",
+      "start_time": "18:00",
+      "venue": "Teatre Mundial",
+      "municipality": "La Bisbal d'Empordà",
+      "comarca": "Baix Empordà",
+      "price": "10 € (Entrapolis)",
+      "description": "Els Pastorets de cada Nadal, amb riure garantit.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/els-pastorets-de-la-bisbal/273184",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-20-18-00-pastorets-la-bisbal",
+      "date": "2026-12-20",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "title": "La Gran Quina de Bescanó",
+      "venue": "Pavelló municipal",
+      "municipality": "Bescanó",
+      "comarca": "Gironès",
+      "price": "20 € el cartró diari (només efectiu)",
+      "description": "Premis grossos per les festes de Nadal. Portes obertes una hora abans.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/la-gran-quina-de-bescano/272602",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-20-18-00-gran-quina-bescano",
+      "date": "2026-12-20",
+      "start_time": "18:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
       "municipality": "Roses",
       "comarca": "Alt Empordà",
       "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
@@ -8068,6 +8268,20 @@
       "municipality": "Bordils",
       "comarca": "Gironès",
       "description": "Quina musical amb servei de bar."
+    },
+    {
+      "id": "2026-12-20-18-30-pessebre-vivent-sant-marti-vell",
+      "title": "29è Pessebre Vivent de Sant Martí Vell",
+      "date": "2026-12-20",
+      "start_time": "18:30",
+      "venue": "Nucli urbà",
+      "municipality": "Sant Martí Vell",
+      "comarca": "Gironès",
+      "description": "Un dels pessebres vivents més bonics del Gironès, amb escenes repartides pel poble.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/pessebre-vivent-de-sant-marti-vell/273216",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
     },
     {
       "status": "confirmed",
@@ -8237,6 +8451,22 @@
       "description": "Conductora: Laura Garcia."
     },
     {
+      "venue": "Pavelló Municipal",
+      "municipality": "Sant Gregori",
+      "comarca": "Gironès",
+      "title": "Parc de Nadal a Sant Gregori",
+      "start_time": "10:30",
+      "end_time": "19:00",
+      "price": "6 € (infants d'1 a 11 anys)",
+      "description": "Inflables, tallers, pintacares i jocs per als més petits. Matí 10:30-13:30 i tarda 16-19 h.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/parc-de-nadal-sant-gregori/273273",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-22-10-30-parc-de-nadal-sant-gregori",
+      "date": "2026-12-22",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
       "municipality": "Roses",
       "comarca": "Alt Empordà",
       "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
@@ -8307,6 +8537,22 @@
       "description": "Del 22/12 al 6/1, de 10 a 21 h (24 i 31/12 fins a les 19 h; tancat el 25/12; 1 i 6/1 de 16 a 21 h; 5/1 de 10 a 14 h). Pista coberta de 800 m². Cal portar guants.",
       "status": "confirmed",
       "checked_on": "2026-12-04"
+    },
+    {
+      "venue": "Pavelló Municipal",
+      "municipality": "Sant Gregori",
+      "comarca": "Gironès",
+      "title": "Parc de Nadal a Sant Gregori",
+      "start_time": "10:30",
+      "end_time": "19:00",
+      "price": "6 € (infants d'1 a 11 anys)",
+      "description": "Inflables, tallers, pintacares i jocs per als més petits. Matí 10:30-13:30 i tarda 16-19 h.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/parc-de-nadal-sant-gregori/273273",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-23-10-30-parc-de-nadal-sant-gregori",
+      "date": "2026-12-23",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
     },
     {
       "id": "2026-12-23-11-30-cercavila-amb-swing-engine-dance-quartet-palafrugell",
@@ -8668,6 +8914,21 @@
       "description": "25a edició, «Fum, fum, fum»."
     },
     {
+      "id": "2026-12-25-18-00-foliada-ganxona-atzavara-sant-feliu",
+      "title": "4a Foliada Ganxona",
+      "date": "2026-12-25",
+      "start_time": "18:00",
+      "venue": "Atzavara Club (TZVR)",
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "price": "10 €",
+      "status": "confirmed",
+      "description": "Concert comunitari de músics ganxons el dia de Nadal; els beneficis van al Sindicat d'Habitatge.",
+      "source_url": "https://www.instagram.com/p/DhFwZooEeWy/",
+      "source_label": "@tzvrclub",
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "2026-12-25-18-30-pessebre-vivent-macanet-de-la-selva",
       "title": "Pessebre vivent",
       "date": "2026-12-25",
@@ -8784,6 +9045,47 @@
       "price": "7 € a partir d'11 anys · fins a 10 anys gratuït · entrades a pessebrebrunyola.cat/entrades"
     },
     {
+      "id": "2026-12-25-19-00-quina-comissio-festes-far-d-emporda",
+      "title": "Quina de la Comissió de Festes",
+      "date": "2026-12-25",
+      "start_time": "19:00",
+      "venue": "Centre Cívic",
+      "municipality": "El Far d'Empordà",
+      "comarca": "Alt Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quines-del-far-demporda/271442",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "2026-12-25-19-00-quina-de-nadal-boadella",
+      "title": "Quina de Nadal de Boadella",
+      "date": "2026-12-25",
+      "start_time": "19:00",
+      "venue": "Boadella (local per confirmar)",
+      "municipality": "Boadella i les Escaules",
+      "comarca": "Alt Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quines-de-boadella/273281",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "title": "La Gran Quina de Bescanó",
+      "venue": "Pavelló municipal",
+      "municipality": "Bescanó",
+      "comarca": "Gironès",
+      "price": "20 € el cartró diari (només efectiu)",
+      "description": "Premis grossos per les festes de Nadal. Portes obertes una hora abans.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/la-gran-quina-de-bescano/272602",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-25-19-00-gran-quina-bescano",
+      "date": "2026-12-25",
+      "start_time": "19:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
       "id": "2026-12-25-20-00-the-warehouse-x-costa-beats-platja-d-aro",
       "title": "The Warehouse x Costa Beats · Special House Christmas Session",
       "date": "2026-12-25",
@@ -8812,6 +9114,20 @@
       "municipality": "Sant Climent Sescebes",
       "comarca": "Alt Empordà",
       "description": "10 línies i 10 quines."
+    },
+    {
+      "title": "Quines de Nadal de Peralada",
+      "start_time": "20:00",
+      "venue": "Pavelló d'Esports",
+      "municipality": "Peralada",
+      "comarca": "Alt Empordà",
+      "description": "Quines de les entitats del poble. Servei d'entrepans i beguda i pàrquing gran.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quines-de-nadal-de-peralada/273263",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-25-20-00-quines-nadal-peralada",
+      "date": "2026-12-25",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
     },
     {
       "id": "2026-12-25-22-00-concert-de-nadal-sunset-rhythm-kings-girona",
@@ -9063,6 +9379,21 @@
       "description": "25a edició, «Fum, fum, fum»."
     },
     {
+      "title": "La Gran Quina de Bescanó",
+      "venue": "Pavelló municipal",
+      "municipality": "Bescanó",
+      "comarca": "Gironès",
+      "price": "20 € el cartró diari (només efectiu)",
+      "description": "Premis grossos per les festes de Nadal. Portes obertes una hora abans.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/la-gran-quina-de-bescano/272602",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-26-18-00-gran-quina-bescano",
+      "date": "2026-12-26",
+      "start_time": "18:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
       "id": "2026-12-26-18-30-como-ayer-tardeo-sant-esteve-platea-girona",
       "title": "Como Ayer: Tardeo Popular de Sant Esteve",
       "date": "2026-12-26",
@@ -9134,6 +9465,34 @@
       "start_time": "18:30",
       "price": "8 € (menors de 4 anys gratuït)",
       "description": "De 18.30 a 21.30 h; passis cada 10 min (18 persones), últim a les 21.20 h"
+    },
+    {
+      "id": "2026-12-26-18-30-50e-pessebre-vivent-de-fontcoberta-fontcoberta",
+      "title": "50è Pessebre Vivent de Fontcoberta",
+      "date": "2026-12-26",
+      "venue": "Nucli antic",
+      "municipality": "Fontcoberta",
+      "comarca": "Pla de l'Estany",
+      "status": "confirmed",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/50e-pessebre-vivent-de-fontcoberta/273177",
+      "source_label": "surtdecasa.cat",
+      "checked_on": "2026-12-17",
+      "start_time": "18:30",
+      "price": "5 € · gratuït fins a 7 anys",
+      "description": "Passis a les 18.30 i a les 19 h · recorregut d'1 km"
+    },
+    {
+      "id": "2026-12-26-18-30-quina-cantallops",
+      "title": "Quina de Cantallops",
+      "date": "2026-12-26",
+      "start_time": "18:30",
+      "venue": "Societat La Concòrdia",
+      "municipality": "Cantallops",
+      "comarca": "Alt Empordà",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quina-de-cantallops/273271",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
     },
     {
       "title": "67è Pessebre Vivent de Castell d'Aro",
@@ -9235,6 +9594,20 @@
       "comarca": "Alt Empordà",
       "price": "15 €",
       "description": "Servei de bar i sopar durant la quina per 8 €."
+    },
+    {
+      "title": "Quines de Nadal de Peralada",
+      "start_time": "20:00",
+      "venue": "Pavelló d'Esports",
+      "municipality": "Peralada",
+      "comarca": "Alt Empordà",
+      "description": "Quines de les entitats del poble. Servei d'entrepans i beguda i pàrquing gran.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quines-de-nadal-de-peralada/273263",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-26-20-00-quines-nadal-peralada",
+      "date": "2026-12-26",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
     },
     {
       "id": "2026-12-26-22-00-martin-laportilla-portrait-of-jaco-girona",
@@ -9372,19 +9745,19 @@
       "checked_on": "2026-12-09"
     },
     {
-      "id": "2026-12-26-18-30-50e-pessebre-vivent-de-fontcoberta-fontcoberta",
-      "title": "50è Pessebre Vivent de Fontcoberta",
+      "id": "2026-12-26-dia-pessebre-vivent-fornells-de-la-selva",
+      "title": "Pessebre Vivent de Fornells de la Selva",
       "date": "2026-12-26",
-      "venue": "Nucli antic",
-      "municipality": "Fontcoberta",
-      "comarca": "Pla de l'Estany",
-      "status": "confirmed",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/50e-pessebre-vivent-de-fontcoberta/273177",
+      "time_label": "Dia",
+      "venue": "Interior de l'església",
+      "municipality": "Fornells de la Selva",
+      "comarca": "Gironès",
+      "price": "Gratuït",
+      "description": "Escenes bíbliques amb oficis i tradicions locals, dins l'església.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/pessebre-vivent-de-fornells-de-la-selva/272784",
       "source_label": "surtdecasa.cat",
-      "checked_on": "2026-12-17",
-      "start_time": "18:30",
-      "price": "5 € · gratuït fins a 7 anys",
-      "description": "Passis a les 18.30 i a les 19 h · recorregut d'1 km"
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
     },
     {
       "municipality": "Palafrugell",
@@ -9462,6 +9835,20 @@
       "checked_on": "2026-12-06",
       "start_time": "17:00",
       "description": "De 17 a 19 h"
+    },
+    {
+      "id": "2026-12-27-17-00-quina-la-concordia-darnius",
+      "title": "Quina de la Societat la Concòrdia",
+      "date": "2026-12-27",
+      "start_time": "17:00",
+      "venue": "Local Social La Concòrdia",
+      "municipality": "Darnius",
+      "comarca": "Alt Empordà",
+      "price": "15 € (cartró + botifarra amb pa, vi i allioli)",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quines-de-darnius/272455",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
     },
     {
       "id": "2026-12-27-17-30-els-pastorets-de-girona-girona",
@@ -9562,6 +9949,50 @@
       "description": "25a edició, «Fum, fum, fum»."
     },
     {
+      "title": "Els Pastorets de la Bisbal",
+      "start_time": "18:00",
+      "venue": "Teatre Mundial",
+      "municipality": "La Bisbal d'Empordà",
+      "comarca": "Baix Empordà",
+      "price": "10 € (Entrapolis)",
+      "description": "Els Pastorets de cada Nadal, amb riure garantit.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/els-pastorets-de-la-bisbal/273184",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-27-18-00-pastorets-la-bisbal",
+      "date": "2026-12-27",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "2026-12-27-18-00-quina-garriguella",
+      "title": "Quina de les famílies de 6è",
+      "date": "2026-12-27",
+      "start_time": "18:00",
+      "venue": "Sala Polivalent",
+      "municipality": "Garriguella",
+      "comarca": "Alt Empordà",
+      "description": "Amb servei de bar.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quines-de-garriguella/272064",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "title": "La Gran Quina de Bescanó",
+      "venue": "Pavelló municipal",
+      "municipality": "Bescanó",
+      "comarca": "Gironès",
+      "price": "20 € el cartró diari (només efectiu)",
+      "description": "Premis grossos per les festes de Nadal. Portes obertes una hora abans.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/la-gran-quina-de-bescano/272602",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-27-18-00-gran-quina-bescano",
+      "date": "2026-12-27",
+      "start_time": "18:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
       "municipality": "Roses",
       "comarca": "Alt Empordà",
       "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
@@ -9616,6 +10047,21 @@
       "start_time": "18:30",
       "price": "8 € (menors de 4 anys gratuït)",
       "description": "De 18.30 a 21.30 h; passis cada 10 min (18 persones), últim a les 21.20 h"
+    },
+    {
+      "id": "2026-12-27-18-30-50e-pessebre-vivent-de-fontcoberta-fontcoberta",
+      "title": "50è Pessebre Vivent de Fontcoberta",
+      "date": "2026-12-27",
+      "venue": "Nucli antic",
+      "municipality": "Fontcoberta",
+      "comarca": "Pla de l'Estany",
+      "status": "confirmed",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/50e-pessebre-vivent-de-fontcoberta/273177",
+      "source_label": "surtdecasa.cat",
+      "checked_on": "2026-12-17",
+      "start_time": "18:30",
+      "price": "5 € · gratuït fins a 7 anys",
+      "description": "Passis a les 18.30 i a les 19 h · recorregut d'1 km"
     },
     {
       "title": "67è Pessebre Vivent de Castell d'Aro",
@@ -9707,6 +10153,38 @@
       "checked_on": "2026-12-09"
     },
     {
+      "id": "2026-12-27-19-00-concert-trencadis-teatre-lloret",
+      "title": "Concert «Trencadís»: Cor ARsNova Lloret",
+      "date": "2026-12-27",
+      "start_time": "19:00",
+      "venue": "Teatre de Lloret de Mar",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "artists": [
+        "Cor ARsNova Lloret"
+      ],
+      "price": "15 € (Entrapolis)",
+      "description": "Cor i orquestra amb clàssics, melodies populars catalanes i bandes sonores de cinema.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/concert-trencadis/270321",
+      "source_label": "surtdecasa.cat",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
+      "title": "Quines de Nadal de Peralada",
+      "start_time": "20:00",
+      "venue": "Pavelló d'Esports",
+      "municipality": "Peralada",
+      "comarca": "Alt Empordà",
+      "description": "Quines de les entitats del poble. Servei d'entrepans i beguda i pàrquing gran.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quines-de-nadal-de-peralada/273263",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-27-20-00-quines-nadal-peralada",
+      "date": "2026-12-27",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
       "id": "2026-12-27-11-14-h-i-17-20-h-exposicio-poesies-del-paisatge-huma-pals",
       "title": "Exposició «Poesies del paisatge humà»",
       "date": "2026-12-27",
@@ -9746,21 +10224,6 @@
       "source_label": "vidreres.cat",
       "checked_on": "2026-12-06",
       "time_label": "De 16 a 20 h (dia 1 tancat) (fins al 4/1)"
-    },
-    {
-      "id": "2026-12-27-18-30-50e-pessebre-vivent-de-fontcoberta-fontcoberta",
-      "title": "50è Pessebre Vivent de Fontcoberta",
-      "date": "2026-12-27",
-      "venue": "Nucli antic",
-      "municipality": "Fontcoberta",
-      "comarca": "Pla de l'Estany",
-      "status": "confirmed",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/50e-pessebre-vivent-de-fontcoberta/273177",
-      "source_label": "surtdecasa.cat",
-      "checked_on": "2026-12-17",
-      "start_time": "18:30",
-      "price": "5 € · gratuït fins a 7 anys",
-      "description": "Passis a les 18.30 i a les 19 h · recorregut d'1 km"
     },
     {
       "id": "2026-12-28-10-00-tallers-de-nadal-infantils-al-mac-l-escala",
@@ -9846,6 +10309,23 @@
       "checked_on": "2026-12-06",
       "start_time": "19:00",
       "description": "Més de 150 figurants"
+    },
+    {
+      "title": "Els Pastorets dels Showboys: «20 anys no han estat res! La saga continua»",
+      "start_time": "20:00",
+      "venue": "Per confirmar (habitualment Teatre La Gorga)",
+      "municipality": "Palamós",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Showboys"
+      ],
+      "description": "Els Pastorets més gamberros i palamosins, plens d'humor local.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-palamos/272346",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-28-20-00-pastorets-showboys-palamos",
+      "date": "2026-12-28",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
     },
     {
       "id": "2026-12-28-11-14-h-i-17-20-h-exposicio-poesies-del-paisatge-huma-pals",
@@ -9989,6 +10469,23 @@
       "description": "Més de 150 figurants"
     },
     {
+      "title": "Els Pastorets dels Showboys: «20 anys no han estat res! La saga continua»",
+      "start_time": "20:00",
+      "venue": "Per confirmar (habitualment Teatre La Gorga)",
+      "municipality": "Palamós",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Showboys"
+      ],
+      "description": "Els Pastorets més gamberros i palamosins, plens d'humor local.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-palamos/272346",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-29-20-00-pastorets-showboys-palamos",
+      "date": "2026-12-29",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
       "id": "2026-12-29-21-30-micro-obert-can-shelabi-cadaques",
       "title": "Micro obert a Can Shelabi",
       "date": "2026-12-29",
@@ -10072,6 +10569,23 @@
       "start_time": "18:00",
       "price": "3-6 € (gratis menors d'11 anys)",
       "description": "Recorregut d'1 h 30 pels 12 models de llums inspirats en les postals de Nadal de Dalí."
+    },
+    {
+      "title": "Els Pastorets dels Showboys: «20 anys no han estat res! La saga continua»",
+      "start_time": "20:00",
+      "venue": "Per confirmar (habitualment Teatre La Gorga)",
+      "municipality": "Palamós",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Showboys"
+      ],
+      "description": "Els Pastorets més gamberros i palamosins, plens d'humor local.",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-palamos/272346",
+      "source_label": "surtdecasa.cat",
+      "id": "2026-12-30-20-00-pastorets-showboys-palamos",
+      "date": "2026-12-30",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
     },
     {
       "id": "2026-12-31-00-30-cap-d-any-la-lluna-begur",
@@ -10876,6 +11390,21 @@
       "description": "25a edició, «Fum, fum, fum»."
     },
     {
+      "title": "La Gran Quina de Bescanó",
+      "venue": "Pavelló municipal",
+      "municipality": "Bescanó",
+      "comarca": "Gironès",
+      "price": "20 € el cartró diari (només efectiu)",
+      "description": "Premis grossos per les festes de Nadal. Portes obertes una hora abans.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/la-gran-quina-de-bescano/272602",
+      "source_label": "surtdecasa.cat",
+      "id": "2027-01-01-18-00-gran-quina-bescano",
+      "date": "2027-01-01",
+      "start_time": "18:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
       "id": "2027-01-01-18-30-pessebre-vivent-macanet-de-la-selva",
       "title": "Pessebre vivent",
       "date": "2027-01-01",
@@ -11009,6 +11538,24 @@
       "source_url": "https://www.instagram.com/p/DgiU5PiqcpQ/",
       "source_label": "@elclubgirona",
       "checked_on": "2026-12-04"
+    },
+    {
+      "venue": "Ultraclub Millennium (Sala WhyNot)",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "source_label": "Xceed",
+      "id": "2027-01-01-nit-cap-dany-80s-90s-2000s-whynot-millennium-sils",
+      "title": "Cap d'Any 80s-90s-2000s (Sala WhyNot)",
+      "date": "2027-01-01",
+      "time_label": "Després de les campanades",
+      "artists": [
+        "La Cassette DJs"
+      ],
+      "price": "Des de 12 €",
+      "description": "Nit del 31/12: Cap d'Any de temes dels 80, 90 i 2000.",
+      "source_url": "https://xceed.me/en/girona/event/31-12-cap-dany-80s-90s-2000s-sala-whynot-2/253899",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
     },
     {
       "id": "2027-01-02-10-30-espai-ludic-amb-inflables-tallers-i-jocs-palafrugell",
@@ -11225,6 +11772,24 @@
       "checked_on": "2026-12-04"
     },
     {
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "source_label": "Xceed",
+      "id": "2027-01-02-23-59-reggaeton-remember-millennium-sils",
+      "title": "Reggaeton Remember",
+      "date": "2027-01-02",
+      "start_time": "23:59",
+      "artists": [
+        "AARPA",
+        "Daniel Pintado"
+      ],
+      "price": "Des de 0 € (llista)",
+      "source_url": "https://xceed.me/en/girona/event/02-01-reggaeton-remember/256190",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
       "id": "2027-01-03-10-30-espai-ludic-amb-inflables-tallers-i-jocs-palafrugell",
       "title": "Espai lúdic amb inflables, tallers i jocs de fusta",
       "date": "2027-01-03",
@@ -11265,6 +11830,24 @@
       "source_label": "rosescultura.cat",
       "checked_on": "2026-12-06",
       "start_time": "16:00"
+    },
+    {
+      "title": "«Madame Lumière» (espectacle per a 0-3 anys)",
+      "venue": "Sala La Planeta",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "La Menuda Produccions"
+      ],
+      "price": "10 € (laplaneta.cat)",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2027/espectacle-familiar-madame-lumiere/270354",
+      "source_label": "surtdecasa.cat",
+      "id": "2027-01-03-16-00-madame-lumiere-la-planeta-girona",
+      "date": "2027-01-03",
+      "start_time": "16:00",
+      "description": "Música, dansa, teatre i llum sense paraules (45 min). Passis a les 16:00 i a les 17:30.",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
     },
     {
       "id": "2027-01-03-17-00-tarda-magica-dels-reis-d-orient-hostalric",
@@ -11370,6 +11953,21 @@
       "description": "25a edició, «Fum, fum, fum»."
     },
     {
+      "title": "La Gran Quina de Bescanó",
+      "venue": "Pavelló municipal",
+      "municipality": "Bescanó",
+      "comarca": "Gironès",
+      "price": "20 € el cartró diari (només efectiu)",
+      "description": "Premis grossos per les festes de Nadal. Portes obertes una hora abans.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/la-gran-quina-de-bescano/272602",
+      "source_label": "surtdecasa.cat",
+      "id": "2027-01-03-18-00-gran-quina-bescano",
+      "date": "2027-01-03",
+      "start_time": "18:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
+    },
+    {
       "id": "2027-01-03-18-30-43e-pessebre-vivent-peralada",
       "title": "43è Pessebre Vivent",
       "date": "2027-01-03",
@@ -11438,6 +12036,24 @@
       "checked_on": "2026-12-08",
       "start_time": "10:30",
       "description": "10.30–13 h i 17–19.30 h"
+    },
+    {
+      "title": "«Madame Lumière» (espectacle per a 0-3 anys)",
+      "venue": "Sala La Planeta",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "La Menuda Produccions"
+      ],
+      "price": "10 € (laplaneta.cat)",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2027/espectacle-familiar-madame-lumiere/270354",
+      "source_label": "surtdecasa.cat",
+      "id": "2027-01-04-10-30-madame-lumiere-la-planeta-girona",
+      "date": "2027-01-04",
+      "start_time": "10:30",
+      "description": "Música, dansa, teatre i llum sense paraules (45 min). Passis a les 10:30, 12:00 i 16:00.",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
     },
     {
       "id": "2027-01-04-11-00-lliura-la-carta-al-patge-reial-la-jonquera",
@@ -11659,6 +12275,21 @@
       "municipality": "Palafrugell",
       "comarca": "Baix Empordà",
       "description": "25a edició, «Fum, fum, fum»."
+    },
+    {
+      "title": "La Gran Quina de Bescanó",
+      "venue": "Pavelló municipal",
+      "municipality": "Bescanó",
+      "comarca": "Gironès",
+      "price": "20 € el cartró diari (només efectiu)",
+      "description": "Premis grossos per les festes de Nadal. Portes obertes una hora abans.",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/la-gran-quina-de-bescano/272602",
+      "source_label": "surtdecasa.cat",
+      "id": "2027-01-06-18-00-gran-quina-bescano",
+      "date": "2027-01-06",
+      "start_time": "18:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
     },
     {
       "venue": "La Mirona",
@@ -12052,6 +12683,20 @@
       "description": "Concert i social de salsa i bachata.",
       "status": "confirmed",
       "checked_on": "2026-12-15"
+    },
+    {
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "source_label": "Xceed",
+      "id": "2027-01-30-22-00-nightmare-in-madhouse-millennium-sils",
+      "title": "A Nightmare in Madhouse",
+      "date": "2027-01-30",
+      "start_time": "22:00",
+      "price": "Des de 20 €",
+      "source_url": "https://xceed.me/en/girona/event/30-01-a-nightmare-in-madhouse/256192",
+      "status": "confirmed",
+      "checked_on": "2026-12-17"
     },
     {
       "id": "2027-01-30-tot-el-dia-fins-al-10-2-carnaval-de-platja-d-aro",
@@ -13333,587 +13978,6 @@
       "source_label": "Teatre Municipal de Girona (web)",
       "status": "confirmed",
       "checked_on": "2026-12-11"
-    },
-    {
-      "id": "2026-12-20-18-30-pessebre-vivent-sant-marti-vell",
-      "title": "29è Pessebre Vivent de Sant Martí Vell",
-      "date": "2026-12-20",
-      "start_time": "18:30",
-      "venue": "Nucli urbà",
-      "municipality": "Sant Martí Vell",
-      "comarca": "Gironès",
-      "description": "Un dels pessebres vivents més bonics del Gironès, amb escenes repartides pel poble.",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/pessebre-vivent-de-sant-marti-vell/273216",
-      "source_label": "surtdecasa.cat",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "id": "2026-12-19-16-30-benvinguda-nadal-fornells-de-la-selva",
-      "title": "Benvinguda al Nadal a Fornells",
-      "date": "2026-12-19",
-      "start_time": "16:30",
-      "venue": "Plaça Catalunya",
-      "municipality": "Fornells de la Selva",
-      "comarca": "Gironès",
-      "description": "Cagar el Tió, taller de Nadal, xocolatada popular, visita al pessebre, encesa de llums i espectacle «Carilló».",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/benvinguda-al-nadal-fornells/272782",
-      "source_label": "surtdecasa.cat",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "id": "2026-12-19-18-00-en-dip-vampir-ben-educat-la-planeta-girona",
-      "title": "«En Dip, un vampir ben educat» (teatre familiar)",
-      "date": "2026-12-19",
-      "start_time": "18:00",
-      "venue": "Sala La Planeta",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "artists": [
-        "Cia. La Planeta"
-      ],
-      "price": "10 € (laplaneta.cat)",
-      "description": "Un vampir jove aprèn bones maneres amb la seva tia, la bruixa Furibunda. Teatre per a famílies.",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/teatre-en-dip-un-vampir-ben-educat/270352",
-      "source_label": "surtdecasa.cat",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "id": "2026-12-20-18-00-en-dip-vampir-ben-educat-la-planeta-girona",
-      "title": "«En Dip, un vampir ben educat» (teatre familiar)",
-      "date": "2026-12-20",
-      "start_time": "18:00",
-      "venue": "Sala La Planeta",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "artists": [
-        "Cia. La Planeta"
-      ],
-      "price": "10 € (laplaneta.cat)",
-      "description": "Un vampir jove aprèn bones maneres amb la seva tia, la bruixa Furibunda. Teatre per a famílies.",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/teatre-en-dip-un-vampir-ben-educat/270352",
-      "source_label": "surtdecasa.cat",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "title": "Els Pastorets de la Bisbal",
-      "start_time": "18:00",
-      "venue": "Teatre Mundial",
-      "municipality": "La Bisbal d'Empordà",
-      "comarca": "Baix Empordà",
-      "price": "10 € (Entrapolis)",
-      "description": "Els Pastorets de cada Nadal, amb riure garantit.",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/els-pastorets-de-la-bisbal/273184",
-      "source_label": "surtdecasa.cat",
-      "id": "2026-12-19-18-00-pastorets-la-bisbal",
-      "date": "2026-12-19",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "title": "Els Pastorets de la Bisbal",
-      "start_time": "18:00",
-      "venue": "Teatre Mundial",
-      "municipality": "La Bisbal d'Empordà",
-      "comarca": "Baix Empordà",
-      "price": "10 € (Entrapolis)",
-      "description": "Els Pastorets de cada Nadal, amb riure garantit.",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/els-pastorets-de-la-bisbal/273184",
-      "source_label": "surtdecasa.cat",
-      "id": "2026-12-20-18-00-pastorets-la-bisbal",
-      "date": "2026-12-20",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "title": "Els Pastorets de la Bisbal",
-      "start_time": "18:00",
-      "venue": "Teatre Mundial",
-      "municipality": "La Bisbal d'Empordà",
-      "comarca": "Baix Empordà",
-      "price": "10 € (Entrapolis)",
-      "description": "Els Pastorets de cada Nadal, amb riure garantit.",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/els-pastorets-de-la-bisbal/273184",
-      "source_label": "surtdecasa.cat",
-      "id": "2026-12-27-18-00-pastorets-la-bisbal",
-      "date": "2026-12-27",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "id": "2026-12-19-19-00-gran-quina-pages-pagesa-mont-ras",
-      "title": "Gran Quina del Pagès i la Pagesa",
-      "date": "2026-12-19",
-      "start_time": "19:00",
-      "venue": "Pavelló Municipal Mª Rosa Escribano",
-      "municipality": "Mont-ras",
-      "comarca": "Baix Empordà",
-      "description": "Portes a les 18:30. Servei de bar.",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/gran-quina-del-pages-i-la-pagesa/272481",
-      "source_label": "surtdecasa.cat",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "id": "2026-12-19-20-15-quina-descarrilats-castell-d-aro",
-      "title": "Quina dels Descarrilats: «Qui ens ha enredat?»",
-      "date": "2026-12-19",
-      "start_time": "20:15",
-      "venue": "Sala Polivalent",
-      "municipality": "Castell d'Aro",
-      "comarca": "Baix Empordà",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quines-de-castell-daro/272114",
-      "source_label": "surtdecasa.cat",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "id": "2026-12-19-10-00-mercat-nadal-pedret-i-marza",
-      "title": "Mercat de Nadal de Pedret i Marzà",
-      "date": "2026-12-19",
-      "start_time": "10:00",
-      "end_time": "20:00",
-      "venue": "Plaça del Centre Cívic",
-      "municipality": "Pedret i Marzà",
-      "comarca": "Alt Empordà",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/mercat-de-nadal-de-pedret-i-marza/273132",
-      "source_label": "surtdecasa.cat",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "id": "2026-12-27-19-00-concert-trencadis-teatre-lloret",
-      "title": "Concert «Trencadís»: Cor ARsNova Lloret",
-      "date": "2026-12-27",
-      "start_time": "19:00",
-      "venue": "Teatre de Lloret de Mar",
-      "municipality": "Lloret de Mar",
-      "comarca": "Selva",
-      "artists": [
-        "Cor ARsNova Lloret"
-      ],
-      "price": "15 € (Entrapolis)",
-      "description": "Cor i orquestra amb clàssics, melodies populars catalanes i bandes sonores de cinema.",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/concert-trencadis/270321",
-      "source_label": "surtdecasa.cat",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "id": "2026-12-26-dia-pessebre-vivent-fornells-de-la-selva",
-      "title": "Pessebre Vivent de Fornells de la Selva",
-      "date": "2026-12-26",
-      "time_label": "Dia",
-      "venue": "Interior de l'església",
-      "municipality": "Fornells de la Selva",
-      "comarca": "Gironès",
-      "price": "Gratuït",
-      "description": "Escenes bíbliques amb oficis i tradicions locals, dins l'església.",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/pessebre-vivent-de-fornells-de-la-selva/272784",
-      "source_label": "surtdecasa.cat",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "id": "2026-12-19-10-00-presentacio-oli-nou-emporda-girona",
-      "title": "Presentació de l'oli nou de l'Empordà",
-      "date": "2026-12-19",
-      "start_time": "10:00",
-      "end_time": "14:00",
-      "venue": "Davant del Mercat del Lleó",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "description": "Tast i venda directa de l'oli nou de la DOP Oli de l'Empordà, amb l'argudell com a protagonista.",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/presentacio-de-loli-nou-de-lemporda-girona/272986",
-      "source_label": "surtdecasa.cat",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "venue": "Pavelló Municipal",
-      "municipality": "Sant Gregori",
-      "comarca": "Gironès",
-      "title": "Parc de Nadal a Sant Gregori",
-      "start_time": "10:30",
-      "end_time": "19:00",
-      "price": "6 € (infants d'1 a 11 anys)",
-      "description": "Inflables, tallers, pintacares i jocs per als més petits. Matí 10:30-13:30 i tarda 16-19 h.",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/parc-de-nadal-sant-gregori/273273",
-      "source_label": "surtdecasa.cat",
-      "id": "2026-12-22-10-30-parc-de-nadal-sant-gregori",
-      "date": "2026-12-22",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "venue": "Pavelló Municipal",
-      "municipality": "Sant Gregori",
-      "comarca": "Gironès",
-      "title": "Parc de Nadal a Sant Gregori",
-      "start_time": "10:30",
-      "end_time": "19:00",
-      "price": "6 € (infants d'1 a 11 anys)",
-      "description": "Inflables, tallers, pintacares i jocs per als més petits. Matí 10:30-13:30 i tarda 16-19 h.",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/parc-de-nadal-sant-gregori/273273",
-      "source_label": "surtdecasa.cat",
-      "id": "2026-12-23-10-30-parc-de-nadal-sant-gregori",
-      "date": "2026-12-23",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "title": "Quines de Nadal de Peralada",
-      "start_time": "20:00",
-      "venue": "Pavelló d'Esports",
-      "municipality": "Peralada",
-      "comarca": "Alt Empordà",
-      "description": "Quines de les entitats del poble. Servei d'entrepans i beguda i pàrquing gran.",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quines-de-nadal-de-peralada/273263",
-      "source_label": "surtdecasa.cat",
-      "id": "2026-12-25-20-00-quines-nadal-peralada",
-      "date": "2026-12-25",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "title": "Quines de Nadal de Peralada",
-      "start_time": "20:00",
-      "venue": "Pavelló d'Esports",
-      "municipality": "Peralada",
-      "comarca": "Alt Empordà",
-      "description": "Quines de les entitats del poble. Servei d'entrepans i beguda i pàrquing gran.",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quines-de-nadal-de-peralada/273263",
-      "source_label": "surtdecasa.cat",
-      "id": "2026-12-26-20-00-quines-nadal-peralada",
-      "date": "2026-12-26",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "title": "Quines de Nadal de Peralada",
-      "start_time": "20:00",
-      "venue": "Pavelló d'Esports",
-      "municipality": "Peralada",
-      "comarca": "Alt Empordà",
-      "description": "Quines de les entitats del poble. Servei d'entrepans i beguda i pàrquing gran.",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quines-de-nadal-de-peralada/273263",
-      "source_label": "surtdecasa.cat",
-      "id": "2026-12-27-20-00-quines-nadal-peralada",
-      "date": "2026-12-27",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "id": "2026-12-25-19-00-quina-comissio-festes-far-d-emporda",
-      "title": "Quina de la Comissió de Festes",
-      "date": "2026-12-25",
-      "start_time": "19:00",
-      "venue": "Centre Cívic",
-      "municipality": "El Far d'Empordà",
-      "comarca": "Alt Empordà",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quines-del-far-demporda/271442",
-      "source_label": "surtdecasa.cat",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "id": "2026-12-27-18-00-quina-garriguella",
-      "title": "Quina de les famílies de 6è",
-      "date": "2026-12-27",
-      "start_time": "18:00",
-      "venue": "Sala Polivalent",
-      "municipality": "Garriguella",
-      "comarca": "Alt Empordà",
-      "description": "Amb servei de bar.",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quines-de-garriguella/272064",
-      "source_label": "surtdecasa.cat",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "id": "2026-12-27-17-00-quina-la-concordia-darnius",
-      "title": "Quina de la Societat la Concòrdia",
-      "date": "2026-12-27",
-      "start_time": "17:00",
-      "venue": "Local Social La Concòrdia",
-      "municipality": "Darnius",
-      "comarca": "Alt Empordà",
-      "price": "15 € (cartró + botifarra amb pa, vi i allioli)",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quines-de-darnius/272455",
-      "source_label": "surtdecasa.cat",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "id": "2026-12-26-18-30-quina-cantallops",
-      "title": "Quina de Cantallops",
-      "date": "2026-12-26",
-      "start_time": "18:30",
-      "venue": "Societat La Concòrdia",
-      "municipality": "Cantallops",
-      "comarca": "Alt Empordà",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quina-de-cantallops/273271",
-      "source_label": "surtdecasa.cat",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "id": "2026-12-25-19-00-quina-de-nadal-boadella",
-      "title": "Quina de Nadal de Boadella",
-      "date": "2026-12-25",
-      "start_time": "19:00",
-      "venue": "Boadella (local per confirmar)",
-      "municipality": "Boadella i les Escaules",
-      "comarca": "Alt Empordà",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/quines-de-boadella/273281",
-      "source_label": "surtdecasa.cat",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "title": "«Madame Lumière» (espectacle per a 0-3 anys)",
-      "venue": "Sala La Planeta",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "artists": [
-        "La Menuda Produccions"
-      ],
-      "price": "10 € (laplaneta.cat)",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2027/espectacle-familiar-madame-lumiere/270354",
-      "source_label": "surtdecasa.cat",
-      "id": "2027-01-03-16-00-madame-lumiere-la-planeta-girona",
-      "date": "2027-01-03",
-      "start_time": "16:00",
-      "description": "Música, dansa, teatre i llum sense paraules (45 min). Passis a les 16:00 i a les 17:30.",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "title": "«Madame Lumière» (espectacle per a 0-3 anys)",
-      "venue": "Sala La Planeta",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "artists": [
-        "La Menuda Produccions"
-      ],
-      "price": "10 € (laplaneta.cat)",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2027/espectacle-familiar-madame-lumiere/270354",
-      "source_label": "surtdecasa.cat",
-      "id": "2027-01-04-10-30-madame-lumiere-la-planeta-girona",
-      "date": "2027-01-04",
-      "start_time": "10:30",
-      "description": "Música, dansa, teatre i llum sense paraules (45 min). Passis a les 10:30, 12:00 i 16:00.",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "title": "La Gran Quina de Bescanó",
-      "venue": "Pavelló municipal",
-      "municipality": "Bescanó",
-      "comarca": "Gironès",
-      "price": "20 € el cartró diari (només efectiu)",
-      "description": "Premis grossos per les festes de Nadal. Portes obertes una hora abans.",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/la-gran-quina-de-bescano/272602",
-      "source_label": "surtdecasa.cat",
-      "id": "2026-12-20-18-00-gran-quina-bescano",
-      "date": "2026-12-20",
-      "start_time": "18:00",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "title": "La Gran Quina de Bescanó",
-      "venue": "Pavelló municipal",
-      "municipality": "Bescanó",
-      "comarca": "Gironès",
-      "price": "20 € el cartró diari (només efectiu)",
-      "description": "Premis grossos per les festes de Nadal. Portes obertes una hora abans.",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/la-gran-quina-de-bescano/272602",
-      "source_label": "surtdecasa.cat",
-      "id": "2026-12-25-19-00-gran-quina-bescano",
-      "date": "2026-12-25",
-      "start_time": "19:00",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "title": "La Gran Quina de Bescanó",
-      "venue": "Pavelló municipal",
-      "municipality": "Bescanó",
-      "comarca": "Gironès",
-      "price": "20 € el cartró diari (només efectiu)",
-      "description": "Premis grossos per les festes de Nadal. Portes obertes una hora abans.",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/la-gran-quina-de-bescano/272602",
-      "source_label": "surtdecasa.cat",
-      "id": "2026-12-26-18-00-gran-quina-bescano",
-      "date": "2026-12-26",
-      "start_time": "18:00",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "title": "La Gran Quina de Bescanó",
-      "venue": "Pavelló municipal",
-      "municipality": "Bescanó",
-      "comarca": "Gironès",
-      "price": "20 € el cartró diari (només efectiu)",
-      "description": "Premis grossos per les festes de Nadal. Portes obertes una hora abans.",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/la-gran-quina-de-bescano/272602",
-      "source_label": "surtdecasa.cat",
-      "id": "2026-12-27-18-00-gran-quina-bescano",
-      "date": "2026-12-27",
-      "start_time": "18:00",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "title": "La Gran Quina de Bescanó",
-      "venue": "Pavelló municipal",
-      "municipality": "Bescanó",
-      "comarca": "Gironès",
-      "price": "20 € el cartró diari (només efectiu)",
-      "description": "Premis grossos per les festes de Nadal. Portes obertes una hora abans.",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/la-gran-quina-de-bescano/272602",
-      "source_label": "surtdecasa.cat",
-      "id": "2027-01-01-18-00-gran-quina-bescano",
-      "date": "2027-01-01",
-      "start_time": "18:00",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "title": "La Gran Quina de Bescanó",
-      "venue": "Pavelló municipal",
-      "municipality": "Bescanó",
-      "comarca": "Gironès",
-      "price": "20 € el cartró diari (només efectiu)",
-      "description": "Premis grossos per les festes de Nadal. Portes obertes una hora abans.",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/la-gran-quina-de-bescano/272602",
-      "source_label": "surtdecasa.cat",
-      "id": "2027-01-03-18-00-gran-quina-bescano",
-      "date": "2027-01-03",
-      "start_time": "18:00",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "title": "La Gran Quina de Bescanó",
-      "venue": "Pavelló municipal",
-      "municipality": "Bescanó",
-      "comarca": "Gironès",
-      "price": "20 € el cartró diari (només efectiu)",
-      "description": "Premis grossos per les festes de Nadal. Portes obertes una hora abans.",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/la-gran-quina-de-bescano/272602",
-      "source_label": "surtdecasa.cat",
-      "id": "2027-01-06-18-00-gran-quina-bescano",
-      "date": "2027-01-06",
-      "start_time": "18:00",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "title": "Els Pastorets dels Showboys: «20 anys no han estat res! La saga continua»",
-      "start_time": "20:00",
-      "venue": "Per confirmar (habitualment Teatre La Gorga)",
-      "municipality": "Palamós",
-      "comarca": "Baix Empordà",
-      "artists": [
-        "Showboys"
-      ],
-      "description": "Els Pastorets més gamberros i palamosins, plens d'humor local.",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-palamos/272346",
-      "source_label": "surtdecasa.cat",
-      "id": "2026-12-28-20-00-pastorets-showboys-palamos",
-      "date": "2026-12-28",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "title": "Els Pastorets dels Showboys: «20 anys no han estat res! La saga continua»",
-      "start_time": "20:00",
-      "venue": "Per confirmar (habitualment Teatre La Gorga)",
-      "municipality": "Palamós",
-      "comarca": "Baix Empordà",
-      "artists": [
-        "Showboys"
-      ],
-      "description": "Els Pastorets més gamberros i palamosins, plens d'humor local.",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-palamos/272346",
-      "source_label": "surtdecasa.cat",
-      "id": "2026-12-29-20-00-pastorets-showboys-palamos",
-      "date": "2026-12-29",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "title": "Els Pastorets dels Showboys: «20 anys no han estat res! La saga continua»",
-      "start_time": "20:00",
-      "venue": "Per confirmar (habitualment Teatre La Gorga)",
-      "municipality": "Palamós",
-      "comarca": "Baix Empordà",
-      "artists": [
-        "Showboys"
-      ],
-      "description": "Els Pastorets més gamberros i palamosins, plens d'humor local.",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-palamos/272346",
-      "source_label": "surtdecasa.cat",
-      "id": "2026-12-30-20-00-pastorets-showboys-palamos",
-      "date": "2026-12-30",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "venue": "Ultraclub Millennium (Sala WhyNot)",
-      "municipality": "Sils",
-      "comarca": "Selva",
-      "source_label": "Xceed",
-      "id": "2027-01-01-nit-cap-dany-80s-90s-2000s-whynot-millennium-sils",
-      "title": "Cap d'Any 80s-90s-2000s (Sala WhyNot)",
-      "date": "2027-01-01",
-      "time_label": "Després de les campanades",
-      "artists": [
-        "La Cassette DJs"
-      ],
-      "price": "Des de 12 €",
-      "description": "Nit del 31/12: Cap d'Any de temes dels 80, 90 i 2000.",
-      "source_url": "https://xceed.me/en/girona/event/31-12-cap-dany-80s-90s-2000s-sala-whynot-2/253899",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "venue": "Ultraclub Millennium",
-      "municipality": "Sils",
-      "comarca": "Selva",
-      "source_label": "Xceed",
-      "id": "2027-01-02-23-59-reggaeton-remember-millennium-sils",
-      "title": "Reggaeton Remember",
-      "date": "2027-01-02",
-      "start_time": "23:59",
-      "artists": [
-        "AARPA",
-        "Daniel Pintado"
-      ],
-      "price": "Des de 0 € (llista)",
-      "source_url": "https://xceed.me/en/girona/event/02-01-reggaeton-remember/256190",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
-    },
-    {
-      "venue": "Ultraclub Millennium",
-      "municipality": "Sils",
-      "comarca": "Selva",
-      "source_label": "Xceed",
-      "id": "2027-01-30-22-00-nightmare-in-madhouse-millennium-sils",
-      "title": "A Nightmare in Madhouse",
-      "date": "2027-01-30",
-      "start_time": "22:00",
-      "price": "Des de 20 €",
-      "source_url": "https://xceed.me/en/girona/event/30-01-a-nightmare-in-madhouse/256192",
-      "status": "confirmed",
-      "checked_on": "2026-12-17"
     }
   ]
 }
