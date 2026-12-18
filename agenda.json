@@ -9339,17 +9339,20 @@
     },
     {
       "id": "2026-12-25-01-30-lapaca-nadal-rowsi-didixx-sala-del-cel-girona",
-      "title": "LaPaca Nadal: Rowsi & Didixx + Friends",
-      "date": "2026-12-25",
+      "title": "LaPaca Nadal: Yusket (Rowsi & Didixx presenten)",
+      "date": "2026-12-24",
       "venue": "Sala del Cel",
       "municipality": "Girona",
       "comarca": "Gironès",
       "status": "confirmed",
-      "source_url": "https://www.instagram.com/saladelcelgirona/",
-      "source_label": "@saladelcelgirona",
-      "checked_on": "2026-12-02",
-      "start_time": "01:30",
-      "description": "Nit de Nadal (24 a 25/12). Entrades a NoCashMarket.com"
+      "source_url": "https://www.instagram.com/stories/saladelcelgirona/",
+      "source_label": "Story @saladelcelgirona",
+      "checked_on": "2026-12-18",
+      "start_time": "01:00",
+      "description": "Nit de Nadal (24 a 25/12). Entrades a NoCashMarket.com Entrades a NoCashMarket.com.",
+      "artists": [
+        "Yusket"
+      ]
     },
     {
       "id": "2026-12-25-17-00-sundown-christmas-edition-girona",
