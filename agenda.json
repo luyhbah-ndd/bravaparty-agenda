@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T16:55:23Z",
+  "updated_at": "2026-12-18T17:50:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -6812,6 +6812,23 @@
       "checked_on": "2026-12-04"
     },
     {
+      "id": "2026-12-18-20-30-carlos-garcia-benitez-bar-la-cate-figueres",
+      "title": "Carlos García-Benítez: guitarra clàssica",
+      "date": "2026-12-18",
+      "start_time": "20:30",
+      "venue": "El Bar de La Cate",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "Carlos García-Benítez"
+      ],
+      "description": "Concert íntim, del Renaixement a avui.",
+      "source_url": "https://www.instagram.com/p/DhBUmx3yprJ/",
+      "source_label": "@barlacate",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "municipality": "Roses",
       "comarca": "Alt Empordà",
       "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
@@ -7035,6 +7052,171 @@
       "checked_on": "2026-12-11"
     },
     {
+      "id": "2026-12-18-00-00-mercat-de-nadal-figueres",
+      "title": "Mercat de Nadal",
+      "date": "2026-12-18",
+      "venue": "La Rambla",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/mercat-de-nadal-de-figueres/271943",
+      "source_label": "surtdecasa.cat",
+      "checked_on": "2026-12-18",
+      "time_label": "11–14 h i 16.30–20.30 h (fins al 24/12)"
+    },
+    {
+      "id": "2026-12-18-00-00-mercat-de-nadal-girona",
+      "title": "Mercat de Nadal",
+      "date": "2026-12-18",
+      "venue": "Plaça de la Independència",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://surtdecasa.cat/girona/agenda/2026/mercat-de-nadal-girona/272358",
+      "source_label": "surtdecasa.cat",
+      "checked_on": "2026-12-18",
+      "time_label": "Cada dia 10.30–21 h · tancat 25 i 26/12 i 1/1 (fins al 5/1)",
+      "price": "Gratuït"
+    },
+    {
+      "id": "2026-12-18-00-00-gran-pista-de-gel-figueres",
+      "title": "Gran Pista de Gel",
+      "date": "2026-12-18",
+      "venue": "Plaça Josep Pla",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/gran-pista-de-gel-de-figueres/272040",
+      "source_label": "surtdecasa.cat",
+      "checked_on": "2026-12-18",
+      "time_label": "10–14 h i 16–21 h (fins al 6/1)"
+    },
+    {
+      "id": "2026-12-18-00-00-fira-de-nadal-casetes-i-tobogan-gegant-lloret-de-mar",
+      "title": "Fira de Nadal (casetes i tobogan gegant)",
+      "date": "2026-12-18",
+      "venue": "Passeig Jacint Verdaguer",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://www.lloret.cat/sites/nadal/",
+      "source_label": "lloret.cat",
+      "checked_on": "2026-12-18",
+      "time_label": "Casetes 10.30–21.30 h (obertes 27–29/11, 4–8, 11–13, 18–20 i 22–27/12 i 1–10/1) · tobogan des de l'1/12 (fins al 10/1)",
+      "price": "Tobogan 5 € (3 baixades)"
+    },
+    {
+      "id": "2026-12-18-00-00-pista-de-gel-davant-del-mar-lloret-de-mar",
+      "title": "Pista de gel davant del mar",
+      "date": "2026-12-18",
+      "venue": "Passeig Jacint Verdaguer",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://www.lloret.cat/sites/nadal/",
+      "source_label": "lloret.cat",
+      "checked_on": "2026-12-18",
+      "time_label": "11–22 h · 24 i 31/12 11–19 h · 25/12, 1 i 6/1 17–22 h · 5/1 11–18 h (fins al 10/1)",
+      "price": "8 € / 30 min"
+    },
+    {
+      "id": "2026-12-18-00-00-xxiii-mostra-de-pessebres-i-diorames-mont-ras",
+      "title": "XXIII Mostra de Pessebres i Diorames",
+      "date": "2026-12-18",
+      "venue": "Sala Polivalent de l'Ajuntament",
+      "municipality": "Mont-ras",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://mont-ras.cat/viu-el-nadal-a-mont-ras-3/",
+      "source_label": "mont-ras.cat",
+      "checked_on": "2026-12-18",
+      "time_label": "D'11 a 13 h i de 17 a 20 h; del 8 al 24/1, només caps de setmana (fins al 24/1)"
+    },
+    {
+      "id": "2026-12-18-00-00-pessebre-a-la-fundacio-josep-pla-palafrugell",
+      "title": "Pessebre a la Fundació Josep Pla",
+      "date": "2026-12-18",
+      "venue": "Fundació Josep Pla",
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://nadal.palafrugell.cat/agenda.html",
+      "source_label": "nadal.palafrugell.cat",
+      "checked_on": "2026-12-18",
+      "time_label": "Horari de la Fundació (fins al 9/1)"
+    },
+    {
+      "id": "2026-12-18-00-00-els-pessebres-del-museu-palafrugell",
+      "title": "Els Pessebres del Museu",
+      "date": "2026-12-18",
+      "venue": "Museu del Suro de Catalunya",
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://nadal.palafrugell.cat/agenda.html",
+      "source_label": "nadal.palafrugell.cat",
+      "checked_on": "2026-12-18",
+      "time_label": "Horari del museu (fins al 2/2)"
+    },
+    {
+      "id": "2026-12-18-00-00-pessebre-municipal-de-joan-carles-osuna-hostalric",
+      "title": "Pessebre municipal (de Joan Carles Osuna)",
+      "date": "2026-12-18",
+      "venue": "Centre Cultural Serafí Pitarra",
+      "municipality": "Hostalric",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
+      "source_label": "femturisme.cat",
+      "checked_on": "2026-12-18",
+      "time_label": "Horari del centre (fins al 7/1)"
+    },
+    {
+      "id": "2026-12-18-00-00-exposicio-de-pessebres-de-lluis-lloveras-hostalric",
+      "title": "Exposició de pessebres de Lluís Lloveras",
+      "date": "2026-12-18",
+      "venue": "Oficina de Turisme d'Hostalric",
+      "municipality": "Hostalric",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
+      "source_label": "femturisme.cat",
+      "checked_on": "2026-12-18",
+      "time_label": "Tancat 24, 25, 26 i 31/12 i 1 i 6/1 (fins al 7/1)"
+    },
+    {
+      "id": "2026-12-18-nit-dj-patio-six-nine-club-girona",
+      "title": "DJ Patio",
+      "date": "2026-12-18",
+      "time_label": "Nit",
+      "venue": "Six Nine Club",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "DJ Patio"
+      ],
+      "source_url": "https://www.instagram.com/p/DhD9AqAkRyS/",
+      "source_label": "@djpatiomusic",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-nit-dj-kiddlein-different-pub-empuriabrava",
+      "title": "Divendres amb DJ Kiddlein",
+      "date": "2026-12-18",
+      "time_label": "Nit",
+      "venue": "Different Pub",
+      "municipality": "Empuriabrava",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "DJ Kiddlein"
+      ],
+      "source_url": "https://www.instagram.com/p/DhFUW3CxycV/",
+      "source_label": "@differentempuriabrava",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "venue": "Lola Cafè",
       "municipality": "Girona",
       "comarca": "Gironès",
@@ -7050,6 +7232,26 @@
       "description": "Música en directe a mitjanit.",
       "status": "confirmed",
       "checked_on": "2026-12-15"
+    },
+    {
+      "id": "2026-12-19-nit-la-mona-ngel-vs-dimoni-salt",
+      "title": "La Mona: Àngel vs dimoni",
+      "date": "2026-12-19",
+      "venue": "La Mirona (Mirona Clubs)",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "checked_on": "2026-12-04",
+      "time_label": "Nit",
+      "artists": [
+        "DJ Office",
+        "DJ Carrasco"
+      ],
+      "start_time": "00:30",
+      "end_time": "06:00",
+      "price": "Gratis fins a les 02:00 amb la samarreta de La Mirona"
     },
     {
       "id": "2026-12-19-nit-desmayo-xmas-platja-d-aro",
@@ -7173,6 +7375,22 @@
       "price": "Gratuït"
     },
     {
+      "id": "2026-12-19-11-00-gran-tio-la-bisbal",
+      "title": "Gran Tió de la Bisbal",
+      "date": "2026-12-19",
+      "start_time": "11:00",
+      "end_time": "20:00",
+      "venue": "Plaça del Castell",
+      "municipality": "La Bisbal d'Empordà",
+      "comarca": "Baix Empordà",
+      "price": "2 € solidaris (tiquet reservat abans del 18/12)",
+      "description": "11 h cercavila i xocolatada; de 17 a 20 h, a fer cagar el Tió gegant.",
+      "source_url": "https://www.instagram.com/p/DhD10s1MRLF/",
+      "source_label": "@activitats_baixemporda",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "2026-12-19-11-30-xocolatada-storytelling-i-visita-d-en-sa-palafrugell",
       "title": "Xocolatada, storytelling i visita d'en Santa",
       "date": "2026-12-19",
@@ -7228,6 +7446,22 @@
       "source_label": "@escola_musica_castelloempuries",
       "status": "confirmed",
       "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2026-12-19-16-00-xocolatada-tennis-padel-calonge",
+      "title": "Xocolatada Tennis & Pàdel (4-12 anys)",
+      "date": "2026-12-19",
+      "start_time": "16:00",
+      "end_time": "18:00",
+      "venue": "Club Tennis Calonge",
+      "municipality": "Calonge i Sant Antoni",
+      "comarca": "Baix Empordà",
+      "price": "10 € (5 € alumnes de l'escola)",
+      "status": "confirmed",
+      "description": "Tarda nadalenca de tennis, pàdel i xocolata calenta per a la canalla. Places limitades, reserva per WhatsApp.",
+      "source_url": "https://www.instagram.com/p/Dg-wAyiMwaF/",
+      "source_label": "@tenniscalonge",
+      "checked_on": "2026-12-18"
     },
     {
       "id": "2026-12-19-16-30-benvinguda-nadal-fornells-de-la-selva",
@@ -7590,6 +7824,41 @@
       "featured": true
     },
     {
+      "id": "2026-12-19-nit-uuhquina-experience-guixols-arena",
+      "title": "UUHQUINA Experience",
+      "date": "2026-12-19",
+      "venue": "Guíxols Arena",
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "artists": [],
+      "price": "Entrada online (entrapol.is)",
+      "description": "7 quines + obsequi, premis i ambient de festa. Dos foodtrucks per sopar allà (La Kimeta i Tximeleta). Portes a les 20 h i quines a les 21.15 h; 14 € (7 quines + obsequi).",
+      "source_url": "https://www.instagram.com/p/DguXpghNMhi/",
+      "source_label": "@uuhquexungu / @activitats_baixemporda",
+      "status": "confirmed",
+      "checked_on": "2026-12-18",
+      "start_time": "20:00"
+    },
+    {
+      "id": "2026-12-19-20-00-fiesta-salsera-comtat-sant-jordi-platja-d-aro",
+      "title": "Gran festa salsera a lo cubano",
+      "date": "2026-12-19",
+      "start_time": "20:00",
+      "end_time": "00:00",
+      "venue": "Aparthotel Comtat Sant Jordi",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Salsa El Papi Mayimbe"
+      ],
+      "price": "15 € (2 begudes o 1 combinat) · 20 € amb pizza i beguda",
+      "description": "Social de salsa. Reserves: 620 129 457.",
+      "source_url": "https://www.instagram.com/p/DhGCdNRDT9I/",
+      "source_label": "@salsa_elpapi_mayimbe",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "2026-12-19-20-15-quina-descarrilats-castell-d-aro",
       "title": "Quina dels Descarrilats: «Qui ens ha enredat?»",
       "date": "2026-12-19",
@@ -7632,6 +7901,26 @@
       "source_label": "@cafecasino_figueres",
       "status": "confirmed",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2026-12-19-22-30-festival-sacalla-camallera",
+      "title": "Festival Sacalla (3a edició)",
+      "date": "2026-12-19",
+      "start_time": "22:30",
+      "venue": "Pavelló Municipal",
+      "municipality": "Camallera",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "Ceaxe",
+        "Juls",
+        "Relive",
+        "Kike"
+      ],
+      "price": "Gratuït",
+      "source_url": "https://www.instagram.com/p/Dg5XZuDkWNt/",
+      "source_label": "@festesmajors",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
     },
     {
       "status": "confirmed",
@@ -7818,26 +8107,6 @@
       "price": "Entrades exhaurides"
     },
     {
-      "id": "2026-12-19-nit-la-mona-ngel-vs-dimoni-salt",
-      "title": "La Mona: Àngel vs dimoni",
-      "date": "2026-12-19",
-      "venue": "La Mirona (Mirona Clubs)",
-      "municipality": "Salt",
-      "comarca": "Gironès",
-      "status": "confirmed",
-      "source_url": "https://lamirona.cat/",
-      "source_label": "lamirona.cat",
-      "checked_on": "2026-12-04",
-      "time_label": "Nit",
-      "artists": [
-        "DJ Office",
-        "DJ Carrasco"
-      ],
-      "start_time": "00:30",
-      "end_time": "06:00",
-      "price": "Gratis fins a les 02:00 amb la samarreta de La Mirona"
-    },
-    {
       "venue": "Kandinsky Lounge Club",
       "municipality": "Figueres",
       "comarca": "Alt Empordà",
@@ -7855,22 +8124,6 @@
       ],
       "status": "confirmed",
       "checked_on": "2026-12-07"
-    },
-    {
-      "id": "2026-12-19-nit-uuhquina-experience-guixols-arena",
-      "title": "UUHQUINA Experience",
-      "date": "2026-12-19",
-      "time_label": "Nit",
-      "venue": "Guíxols Arena",
-      "municipality": "Sant Feliu de Guíxols",
-      "comarca": "Baix Empordà",
-      "artists": [],
-      "price": "Entrada online (entrapol.is)",
-      "description": "7 quines + obsequi, premis i ambient de festa. Dos foodtrucks per sopar allà (La Kimeta i Tximeleta).",
-      "source_url": "https://www.instagram.com/p/DguXpghNMhi/",
-      "source_label": "@uuhquexungu / @activitats_baixemporda",
-      "status": "confirmed",
-      "checked_on": "2026-12-10"
     },
     {
       "id": "2026-12-19-nit-satelital-club-sivas-tossa-de-mar",
@@ -8389,6 +8642,21 @@
       "time_label": "De 8 a 18 h (fins al 11/1)"
     },
     {
+      "id": "2026-12-21-16-30-festa-familiar-nadal-castell-d-aro",
+      "title": "Festa popular de Nadal (familiar)",
+      "date": "2026-12-21",
+      "start_time": "16:30",
+      "end_time": "20:00",
+      "venue": "Sala Polivalent",
+      "municipality": "Castell d'Aro",
+      "comarca": "Baix Empordà",
+      "description": "Tallers, jocs de taula, rocòdrom, escacs, xocolatada, màgia amb el Mag Nil i circ amb Los Herrerita.",
+      "source_url": "https://www.instagram.com/p/Dg-D-gaB61D/",
+      "source_label": "@femplatjadaro",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "2026-12-21-17-00-quina-jove-de-nadal-santa-cristina-d-aro",
       "title": "Quina Jove de Nadal",
       "date": "2026-12-21",
@@ -8648,6 +8916,19 @@
       "checked_on": "2026-12-04"
     },
     {
+      "id": "2026-12-24-12-30-cagatio-infantil-santa-cristina-d-aro",
+      "title": "Cagatió infantil",
+      "date": "2026-12-24",
+      "start_time": "12:30",
+      "venue": "Plaça Mn. Baldiri Reixac",
+      "municipality": "Santa Cristina d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/DhAzGY8hyLe/",
+      "source_label": "@santacristina_aj",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "2026-12-24-17-00-el-nadal-arriba-a-la-placa-patge-reial-i-massanes",
       "title": "El Nadal arriba a la plaça: Patge Reial i cagada del tió",
       "date": "2026-12-24",
@@ -8706,6 +8987,22 @@
         "Oliu"
       ],
       "description": "Housete per Nadal, des de les 23:30 fins tard."
+    },
+    {
+      "venue": "La Sonora (Ronda Sud, 17)",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/Dg8eT1QBAf-/",
+      "source_label": "@lasonoradefigueres",
+      "id": "2026-12-24-23-45-nit-de-nadal-la-sonora-figueres",
+      "title": "Nit de Nadal amb DJ Luis de Frutos",
+      "date": "2026-12-24",
+      "start_time": "23:45",
+      "artists": [
+        "Luis de Frutos"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
     },
     {
       "status": "confirmed",
@@ -8909,6 +9206,23 @@
       "source_url": "https://www.instagram.com/p/DhFwZooEeWy/",
       "source_label": "@tzvrclub",
       "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2026-12-25-nit-supernadal-cayena-sergimarty-girona",
+      "title": "Supernadal (Cayena + Sergimarty)",
+      "date": "2026-12-25",
+      "venue": "Al carrer (Cerveseria del Barri Vell)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Toni Cayena",
+        "Sergi Marty"
+      ],
+      "source_url": "https://www.instagram.com/cerveseria.barrivell/",
+      "source_label": "@cerveseria.barrivell",
+      "status": "confirmed",
+      "checked_on": "2026-12-09",
+      "start_time": "18:00"
     },
     {
       "id": "2026-12-25-18-30-pessebre-vivent-macanet-de-la-selva",
@@ -9145,23 +9459,6 @@
       "checked_on": "2026-12-12"
     },
     {
-      "id": "2026-12-25-nit-supernadal-cayena-sergimarty-girona",
-      "title": "Supernadal (Cayena + Sergimarty)",
-      "date": "2026-12-25",
-      "venue": "Al carrer (Cerveseria del Barri Vell)",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "artists": [
-        "Toni Cayena",
-        "Sergi Marty"
-      ],
-      "source_url": "https://www.instagram.com/cerveseria.barrivell/",
-      "source_label": "@cerveseria.barrivell",
-      "status": "confirmed",
-      "checked_on": "2026-12-09",
-      "start_time": "18:00"
-    },
-    {
       "id": "2026-12-25-nit-krasi-friends-el-club-girona",
       "title": "Krasi & Friends",
       "date": "2026-12-25",
@@ -9243,6 +9540,58 @@
       "source_label": "@beatsgirona",
       "status": "confirmed",
       "checked_on": "2026-12-10"
+    },
+    {
+      "venue": "La Sonora (Ronda Sud, 17)",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/Dg-2i6EBZiY/",
+      "source_label": "@lasonoradefigueres",
+      "id": "2026-12-25-nit-nadal-dj-office-la-sonora-figueres",
+      "title": "Nadal amb DJ Office",
+      "date": "2026-12-25",
+      "time_label": "Nit",
+      "artists": [
+        "DJ Office"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2026-12-25-nit-karaoke-nadal-sant-antoni-pub-tossa",
+      "title": "Karaoke especial de Nadal",
+      "date": "2026-12-25",
+      "time_label": "Nit",
+      "venue": "Sant Antoni Pub",
+      "municipality": "Tossa de Mar",
+      "comarca": "Selva",
+      "description": "Karaoke nadalenc amb l'Amore: decoració de Nadal i regals temàtics amb cada consumició.",
+      "source_url": "https://www.instagram.com/p/Dg--wRaNqRt/",
+      "source_label": "@farratossenca",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2026-12-26-nit-haus-of-beat-el-club-girona",
+      "title": "Haus of Beat",
+      "date": "2026-12-26",
+      "time_label": "Nit",
+      "venue": "El Club (sala de dalt de Platea)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "price": "Gratis per llista abans de la 1:30",
+      "description": "Programació de desembre de la sala de dalt de Platea (techno i electrònica).",
+      "source_url": "https://www.instagram.com/p/DgiU5PiqcpQ/",
+      "source_label": "@elclubgirona",
+      "checked_on": "2026-12-04",
+      "artists": [
+        "Eli Kapowski",
+        "Rubenhit",
+        "Yotu Meneo"
+      ],
+      "start_time": "00:30",
+      "end_time": "06:00"
     },
     {
       "id": "2026-12-26-10-30-recepcio-del-patge-reial-i-taller-de-fan-hostalric",
@@ -9579,6 +9928,26 @@
       "description": "Servei de bar i sopar durant la quina per 8 €."
     },
     {
+      "id": "2026-12-26-19-00-karaoke-superstars-nadal-teatre-fontova-calonge",
+      "title": "Karaoke Superstars de Nadal",
+      "date": "2026-12-26",
+      "start_time": "19:00",
+      "venue": "Teatre Fontova",
+      "municipality": "Calonge i Sant Antoni",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Laura Andrés",
+        "La desBANDAda",
+        "DJ Intrèpid"
+      ],
+      "price": "Entrades a culturaifesta.cat i a la llibreria La Fàbrica",
+      "description": "Karaoke amb banda en directe per pair els canelons, i després festa amb DJ Intrèpid.",
+      "source_url": "https://www.instagram.com/p/DhFh6I-APbn/",
+      "source_label": "@lafabrica.calonge",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "title": "Quines de Nadal de Peralada",
       "start_time": "20:00",
       "venue": "Pavelló d'Esports",
@@ -9649,28 +10018,6 @@
       "description": "Social de salsa i bachata a l'escenari principal.",
       "status": "confirmed",
       "checked_on": "2026-12-15"
-    },
-    {
-      "id": "2026-12-26-nit-haus-of-beat-el-club-girona",
-      "title": "Haus of Beat",
-      "date": "2026-12-26",
-      "time_label": "Nit",
-      "venue": "El Club (sala de dalt de Platea)",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "status": "confirmed",
-      "price": "Gratis per llista abans de la 1:30",
-      "description": "Programació de desembre de la sala de dalt de Platea (techno i electrònica).",
-      "source_url": "https://www.instagram.com/p/DgiU5PiqcpQ/",
-      "source_label": "@elclubgirona",
-      "checked_on": "2026-12-04",
-      "artists": [
-        "Eli Kapowski",
-        "Rubenhit",
-        "Yotu Meneo"
-      ],
-      "start_time": "00:30",
-      "end_time": "06:00"
     },
     {
       "id": "2026-12-26-nit-mishima-concert-de-nadal-salt",
@@ -9747,6 +10094,22 @@
       "source_label": "surtdecasa.cat",
       "status": "confirmed",
       "checked_on": "2026-12-17"
+    },
+    {
+      "venue": "La Sonora (Ronda Sud, 17)",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/Dg-2i6EBZiY/",
+      "source_label": "@lasonoradefigueres",
+      "id": "2026-12-26-nit-sant-esteve-dj-carrasco-la-sonora-figueres",
+      "title": "Sant Esteve amb DJ Carrasco",
+      "date": "2026-12-26",
+      "time_label": "Nit",
+      "artists": [
+        "DJ Carrasco"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
     },
     {
       "municipality": "Palafrugell",
@@ -9980,6 +10343,21 @@
       "start_time": "18:00",
       "status": "confirmed",
       "checked_on": "2026-12-17"
+    },
+    {
+      "id": "2026-12-27-18-00-quina-poetica-cassa-de-la-selva",
+      "title": "Quina poètica",
+      "date": "2026-12-27",
+      "start_time": "18:00",
+      "venue": "Auditori Sala Galà",
+      "municipality": "Cassà de la Selva",
+      "comarca": "Gironès",
+      "price": "Gratuït",
+      "description": "La quina de sempre, però amb versos: Vadepoesia i Marxants de Paraules.",
+      "source_url": "https://www.instagram.com/p/DhFOXSuFJ1g/",
+      "source_label": "@ajcassa",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
     },
     {
       "municipality": "Roses",
@@ -11271,6 +11649,25 @@
       "source_label": "@sttroplloret"
     },
     {
+      "id": "2027-01-01-01-00-happy-new-year-planta-baixa-ultramar-l-escala",
+      "title": "Happy New Year by Planta Baixa",
+      "date": "2027-01-01",
+      "start_time": "01:00",
+      "venue": "Ultramar Club (C/ de la Torre, 1)",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "This Order",
+        "DJ Miguelito Superstar"
+      ],
+      "price": "Entrades anticipades al web",
+      "description": "Nit de Cap d'Any (31/12) a partir de la 1 h.",
+      "source_url": "https://www.instagram.com/p/DhGJTgHuehF/",
+      "source_label": "@ultramarclub",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "municipality": "Palafrugell",
       "comarca": "Baix Empordà",
       "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
@@ -11775,6 +12172,26 @@
       "description": "El primer reggaeton del 2027: Daddy Yankee, Don Omar, Wisin & Yandel..."
     },
     {
+      "venue": "Zsa Zsa Discotheque",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "id": "2027-01-02-nit-fino-is-back-zsa-zsa",
+      "title": "Fino Is Back",
+      "date": "2027-01-02",
+      "time_label": "Nit",
+      "artists": [
+        "Fino CB",
+        "Ruggy",
+        "Alecs RL",
+        "Sanabraas"
+      ],
+      "price": "Entrades anticipades i VIP",
+      "source_url": "https://www.instagram.com/p/DhDgrr0osrT/",
+      "source_label": "@zsazsadiscotheque",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "2027-01-03-10-30-espai-ludic-amb-inflables-tallers-i-jocs-palafrugell",
       "title": "Espai lúdic amb inflables, tallers i jocs de fusta",
       "date": "2027-01-03",
@@ -11952,6 +12369,22 @@
       "checked_on": "2026-12-17"
     },
     {
+      "venue": "Espai Ridaura",
+      "municipality": "Santa Cristina d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/Dg9-Zm-xvwZ/",
+      "source_label": "@santacristina_aj",
+      "id": "2027-01-03-18-00-concert-cap-d-any-osv-ridaura",
+      "title": "Concert de Cap d'Any: Orquestra Simfònica del Vallès",
+      "date": "2027-01-03",
+      "start_time": "18:00",
+      "artists": [
+        "Orquestra Simfònica del Vallès"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "2027-01-03-18-30-43e-pessebre-vivent-peralada",
       "title": "43è Pessebre Vivent",
       "date": "2027-01-03",
@@ -12067,6 +12500,20 @@
       "checked_on": "2026-12-06",
       "start_time": "17:30",
       "description": "De 17.30 a 20 h; cavalcada el 5/1 a les 17.30 h a la pl. Major"
+    },
+    {
+      "venue": "Zsa Zsa Discotheque",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "id": "2027-01-05-01-00-whynot-opening-zsa-zsa",
+      "title": "Opening WhyNot x Zsa Zsa",
+      "date": "2027-01-05",
+      "start_time": "01:00",
+      "description": "Nit del 4 al 5 de gener, fins tard.",
+      "source_url": "https://www.instagram.com/p/Dg-jVAbgg6x/",
+      "source_label": "@whynot.fest",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
     },
     {
       "id": "2027-01-05-17-00-campament-reial-i-cavalcada-de-reis-quart",
@@ -12245,6 +12692,29 @@
       "source_label": "vilabertran.cat",
       "checked_on": "2026-12-06",
       "start_time": "19:00"
+    },
+    {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "id": "2027-01-05-23-00-reis-up-rise-up-la-mirona-salt",
+      "title": "Reis Up 2027 (Rise Up)",
+      "date": "2027-01-05",
+      "start_time": "23:00",
+      "end_time": "05:30",
+      "artists": [
+        "Rise Up Sound System",
+        "W33dax",
+        "DJ Rambla",
+        "Sharinskank",
+        "DJ Campa"
+      ],
+      "price": "5 € anticipada · 7 € taquilla",
+      "description": "La nit de Reis amb so de Rise Up.",
+      "source_url": "https://www.instagram.com/p/Dg5uRMTNIyQ/",
+      "source_label": "@riseupgirona",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
     },
     {
       "status": "confirmed",
@@ -12499,6 +12969,21 @@
       "checked_on": "2026-12-11"
     },
     {
+      "id": "2027-01-22-10-00-neu-pro-auditori-girona",
+      "title": "NEU! PRO: jornada de la indústria musical",
+      "date": "2027-01-22",
+      "start_time": "10:00",
+      "venue": "Auditori de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "price": "Gratuït amb inscripció (aforament limitat)",
+      "description": "5a edició: formació i contactes per a creadors i professionals de la música. Inscripcions a neuhome.org/pro.",
+      "source_url": "https://www.instagram.com/p/DhAcjt4kVWX/",
+      "source_label": "@neuhome",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "venue": "La Mirona",
       "municipality": "Salt",
       "comarca": "Gironès",
@@ -12530,6 +13015,24 @@
       "description": "Concert tribut a l'escenari principal.",
       "status": "confirmed",
       "checked_on": "2026-12-15"
+    },
+    {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "id": "2027-01-23-vespre-vespreig-la-mirona-salt",
+      "title": "Vespreig de La Mirona",
+      "date": "2027-01-23",
+      "time_label": "Vespre",
+      "artists": [
+        "DJ Tarada",
+        "DJ Enka"
+      ],
+      "description": "Cinc hores de temes dels 80, 90 i 2000, a l'interior i amb terrassa oberta.",
+      "source_url": "https://www.instagram.com/p/DhAuyOaCNE1/",
+      "source_label": "@salalamirona",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
     },
     {
       "id": "2027-01-24-18-00-dona-negra-canta-bescano",
@@ -12710,6 +13213,23 @@
       "source_label": "@salamariscal",
       "status": "confirmed",
       "checked_on": "2026-12-13"
+    },
+    {
+      "venue": "Espai Ridaura",
+      "municipality": "Santa Cristina d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/DhDOR6HBgVF/",
+      "source_label": "@santacristina_aj",
+      "price": "Entrades a santacristina.cat",
+      "id": "2027-01-31-18-00-mag-lari-strafalari-ridaura",
+      "title": "Mag Lari: «Strafalari»",
+      "date": "2027-01-31",
+      "start_time": "18:00",
+      "artists": [
+        "Mag Lari"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
     },
     {
       "id": "2027-02-05-19-00-febrefest-heura-coloma-bertran-blanes",
@@ -13223,6 +13743,20 @@
       "checked_on": "2026-12-11"
     },
     {
+      "venue": "Espai Ridaura",
+      "municipality": "Santa Cristina d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/DhDOR6HBgVF/",
+      "source_label": "@santacristina_aj",
+      "price": "Entrades a santacristina.cat",
+      "id": "2027-03-13-19-00-la-jaula-de-las-locas-ridaura",
+      "title": "«La Jaula de las Locas»",
+      "date": "2027-03-13",
+      "start_time": "19:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "2027-03-14-12-00-kodama-girona",
       "title": "Kodama",
       "date": "2027-03-14",
@@ -13258,6 +13792,20 @@
       "source_label": "Teatre Municipal de Girona (web)",
       "status": "confirmed",
       "checked_on": "2026-12-11"
+    },
+    {
+      "venue": "Espai Ridaura",
+      "municipality": "Santa Cristina d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/DhDOR6HBgVF/",
+      "source_label": "@santacristina_aj",
+      "price": "Entrades a santacristina.cat",
+      "id": "2027-03-20-18-00-operacio-opera-ridaura",
+      "title": "«Operació Òpera»",
+      "date": "2027-03-20",
+      "start_time": "18:00",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
     },
     {
       "id": "2027-04-02-nit-strenes-raul-refree-i-nino-de-elche-girona",
@@ -13712,6 +14260,23 @@
       "checked_on": "2026-12-10"
     },
     {
+      "venue": "Espai Ridaura",
+      "municipality": "Santa Cristina d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/p/DhDOR6HBgVF/",
+      "source_label": "@santacristina_aj",
+      "price": "Entrades a santacristina.cat",
+      "id": "2027-05-02-17-00-bona-gent-quim-masferrer-ridaura",
+      "title": "«Bona Gent», amb Quim Masferrer",
+      "date": "2027-05-02",
+      "start_time": "17:00",
+      "artists": [
+        "Quim Masferrer"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "2027-05-02-nit-strenes-miki-nunez-girona",
       "title": "Miki Núñez · Festival Strenes",
       "date": "2027-05-02",
@@ -13903,555 +14468,6 @@
       "source_label": "Teatre Municipal de Girona (web)",
       "status": "confirmed",
       "checked_on": "2026-12-11"
-    },
-    {
-      "venue": "Espai Ridaura",
-      "municipality": "Santa Cristina d'Aro",
-      "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/p/DhDOR6HBgVF/",
-      "source_label": "@santacristina_aj",
-      "price": "Entrades a santacristina.cat",
-      "id": "2027-01-31-18-00-mag-lari-strafalari-ridaura",
-      "title": "Mag Lari: «Strafalari»",
-      "date": "2027-01-31",
-      "start_time": "18:00",
-      "artists": [
-        "Mag Lari"
-      ],
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "venue": "Espai Ridaura",
-      "municipality": "Santa Cristina d'Aro",
-      "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/p/DhDOR6HBgVF/",
-      "source_label": "@santacristina_aj",
-      "price": "Entrades a santacristina.cat",
-      "id": "2027-03-13-19-00-la-jaula-de-las-locas-ridaura",
-      "title": "«La Jaula de las Locas»",
-      "date": "2027-03-13",
-      "start_time": "19:00",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "venue": "Espai Ridaura",
-      "municipality": "Santa Cristina d'Aro",
-      "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/p/DhDOR6HBgVF/",
-      "source_label": "@santacristina_aj",
-      "price": "Entrades a santacristina.cat",
-      "id": "2027-03-20-18-00-operacio-opera-ridaura",
-      "title": "«Operació Òpera»",
-      "date": "2027-03-20",
-      "start_time": "18:00",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "venue": "Espai Ridaura",
-      "municipality": "Santa Cristina d'Aro",
-      "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/p/DhDOR6HBgVF/",
-      "source_label": "@santacristina_aj",
-      "price": "Entrades a santacristina.cat",
-      "id": "2027-05-02-17-00-bona-gent-quim-masferrer-ridaura",
-      "title": "«Bona Gent», amb Quim Masferrer",
-      "date": "2027-05-02",
-      "start_time": "17:00",
-      "artists": [
-        "Quim Masferrer"
-      ],
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "id": "2026-12-24-12-30-cagatio-infantil-santa-cristina-d-aro",
-      "title": "Cagatió infantil",
-      "date": "2026-12-24",
-      "start_time": "12:30",
-      "venue": "Plaça Mn. Baldiri Reixac",
-      "municipality": "Santa Cristina d'Aro",
-      "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/p/DhAzGY8hyLe/",
-      "source_label": "@santacristina_aj",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "venue": "Espai Ridaura",
-      "municipality": "Santa Cristina d'Aro",
-      "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/p/Dg9-Zm-xvwZ/",
-      "source_label": "@santacristina_aj",
-      "id": "2027-01-03-18-00-concert-cap-d-any-osv-ridaura",
-      "title": "Concert de Cap d'Any: Orquestra Simfònica del Vallès",
-      "date": "2027-01-03",
-      "start_time": "18:00",
-      "artists": [
-        "Orquestra Simfònica del Vallès"
-      ],
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "id": "2027-01-22-10-00-neu-pro-auditori-girona",
-      "title": "NEU! PRO: jornada de la indústria musical",
-      "date": "2027-01-22",
-      "start_time": "10:00",
-      "venue": "Auditori de Girona",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "price": "Gratuït amb inscripció (aforament limitat)",
-      "description": "5a edició: formació i contactes per a creadors i professionals de la música. Inscripcions a neuhome.org/pro.",
-      "source_url": "https://www.instagram.com/p/DhAcjt4kVWX/",
-      "source_label": "@neuhome",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "venue": "La Mirona",
-      "municipality": "Salt",
-      "comarca": "Gironès",
-      "id": "2027-01-23-vespre-vespreig-la-mirona-salt",
-      "title": "Vespreig de La Mirona",
-      "date": "2027-01-23",
-      "time_label": "Vespre",
-      "artists": [
-        "DJ Tarada",
-        "DJ Enka"
-      ],
-      "description": "Cinc hores de temes dels 80, 90 i 2000, a l'interior i amb terrassa oberta.",
-      "source_url": "https://www.instagram.com/p/DhAuyOaCNE1/",
-      "source_label": "@salalamirona",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "venue": "La Mirona",
-      "municipality": "Salt",
-      "comarca": "Gironès",
-      "id": "2027-01-05-23-00-reis-up-rise-up-la-mirona-salt",
-      "title": "Reis Up 2027 (Rise Up)",
-      "date": "2027-01-05",
-      "start_time": "23:00",
-      "end_time": "05:30",
-      "artists": [
-        "Rise Up Sound System",
-        "W33dax",
-        "DJ Rambla",
-        "Sharinskank",
-        "DJ Campa"
-      ],
-      "price": "5 € anticipada · 7 € taquilla",
-      "description": "La nit de Reis amb so de Rise Up.",
-      "source_url": "https://www.instagram.com/p/Dg5uRMTNIyQ/",
-      "source_label": "@riseupgirona",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "id": "2026-12-18-20-30-carlos-garcia-benitez-bar-la-cate-figueres",
-      "title": "Carlos García-Benítez: guitarra clàssica",
-      "date": "2026-12-18",
-      "start_time": "20:30",
-      "venue": "El Bar de La Cate",
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "artists": [
-        "Carlos García-Benítez"
-      ],
-      "description": "Concert íntim, del Renaixement a avui.",
-      "source_url": "https://www.instagram.com/p/DhBUmx3yprJ/",
-      "source_label": "@barlacate",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "id": "2026-12-18-00-00-mercat-de-nadal-figueres",
-      "title": "Mercat de Nadal",
-      "date": "2026-12-18",
-      "venue": "La Rambla",
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/mercat-de-nadal-de-figueres/271943",
-      "source_label": "surtdecasa.cat",
-      "checked_on": "2026-12-18",
-      "time_label": "11–14 h i 16.30–20.30 h (fins al 24/12)"
-    },
-    {
-      "id": "2026-12-18-00-00-mercat-de-nadal-girona",
-      "title": "Mercat de Nadal",
-      "date": "2026-12-18",
-      "venue": "Plaça de la Independència",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "status": "confirmed",
-      "source_url": "https://surtdecasa.cat/girona/agenda/2026/mercat-de-nadal-girona/272358",
-      "source_label": "surtdecasa.cat",
-      "checked_on": "2026-12-18",
-      "time_label": "Cada dia 10.30–21 h · tancat 25 i 26/12 i 1/1 (fins al 5/1)",
-      "price": "Gratuït"
-    },
-    {
-      "id": "2026-12-18-00-00-gran-pista-de-gel-figueres",
-      "title": "Gran Pista de Gel",
-      "date": "2026-12-18",
-      "venue": "Plaça Josep Pla",
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/gran-pista-de-gel-de-figueres/272040",
-      "source_label": "surtdecasa.cat",
-      "checked_on": "2026-12-18",
-      "time_label": "10–14 h i 16–21 h (fins al 6/1)"
-    },
-    {
-      "id": "2026-12-18-00-00-fira-de-nadal-casetes-i-tobogan-gegant-lloret-de-mar",
-      "title": "Fira de Nadal (casetes i tobogan gegant)",
-      "date": "2026-12-18",
-      "venue": "Passeig Jacint Verdaguer",
-      "municipality": "Lloret de Mar",
-      "comarca": "Selva",
-      "status": "confirmed",
-      "source_url": "https://www.lloret.cat/sites/nadal/",
-      "source_label": "lloret.cat",
-      "checked_on": "2026-12-18",
-      "time_label": "Casetes 10.30–21.30 h (obertes 27–29/11, 4–8, 11–13, 18–20 i 22–27/12 i 1–10/1) · tobogan des de l'1/12 (fins al 10/1)",
-      "price": "Tobogan 5 € (3 baixades)"
-    },
-    {
-      "id": "2026-12-18-00-00-pista-de-gel-davant-del-mar-lloret-de-mar",
-      "title": "Pista de gel davant del mar",
-      "date": "2026-12-18",
-      "venue": "Passeig Jacint Verdaguer",
-      "municipality": "Lloret de Mar",
-      "comarca": "Selva",
-      "status": "confirmed",
-      "source_url": "https://www.lloret.cat/sites/nadal/",
-      "source_label": "lloret.cat",
-      "checked_on": "2026-12-18",
-      "time_label": "11–22 h · 24 i 31/12 11–19 h · 25/12, 1 i 6/1 17–22 h · 5/1 11–18 h (fins al 10/1)",
-      "price": "8 € / 30 min"
-    },
-    {
-      "id": "2026-12-18-00-00-xxiii-mostra-de-pessebres-i-diorames-mont-ras",
-      "title": "XXIII Mostra de Pessebres i Diorames",
-      "date": "2026-12-18",
-      "venue": "Sala Polivalent de l'Ajuntament",
-      "municipality": "Mont-ras",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://mont-ras.cat/viu-el-nadal-a-mont-ras-3/",
-      "source_label": "mont-ras.cat",
-      "checked_on": "2026-12-18",
-      "time_label": "D'11 a 13 h i de 17 a 20 h; del 8 al 24/1, només caps de setmana (fins al 24/1)"
-    },
-    {
-      "id": "2026-12-18-00-00-pessebre-a-la-fundacio-josep-pla-palafrugell",
-      "title": "Pessebre a la Fundació Josep Pla",
-      "date": "2026-12-18",
-      "venue": "Fundació Josep Pla",
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://nadal.palafrugell.cat/agenda.html",
-      "source_label": "nadal.palafrugell.cat",
-      "checked_on": "2026-12-18",
-      "time_label": "Horari de la Fundació (fins al 9/1)"
-    },
-    {
-      "id": "2026-12-18-00-00-els-pessebres-del-museu-palafrugell",
-      "title": "Els Pessebres del Museu",
-      "date": "2026-12-18",
-      "venue": "Museu del Suro de Catalunya",
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://nadal.palafrugell.cat/agenda.html",
-      "source_label": "nadal.palafrugell.cat",
-      "checked_on": "2026-12-18",
-      "time_label": "Horari del museu (fins al 2/2)"
-    },
-    {
-      "id": "2026-12-18-00-00-pessebre-municipal-de-joan-carles-osuna-hostalric",
-      "title": "Pessebre municipal (de Joan Carles Osuna)",
-      "date": "2026-12-18",
-      "venue": "Centre Cultural Serafí Pitarra",
-      "municipality": "Hostalric",
-      "comarca": "Selva",
-      "status": "confirmed",
-      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
-      "source_label": "femturisme.cat",
-      "checked_on": "2026-12-18",
-      "time_label": "Horari del centre (fins al 7/1)"
-    },
-    {
-      "id": "2026-12-18-00-00-exposicio-de-pessebres-de-lluis-lloveras-hostalric",
-      "title": "Exposició de pessebres de Lluís Lloveras",
-      "date": "2026-12-18",
-      "venue": "Oficina de Turisme d'Hostalric",
-      "municipality": "Hostalric",
-      "comarca": "Selva",
-      "status": "confirmed",
-      "source_url": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
-      "source_label": "femturisme.cat",
-      "checked_on": "2026-12-18",
-      "time_label": "Tancat 24, 25, 26 i 31/12 i 1 i 6/1 (fins al 7/1)"
-    },
-    {
-      "venue": "Zsa Zsa Discotheque",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "id": "2027-01-02-nit-fino-is-back-zsa-zsa",
-      "title": "Fino Is Back",
-      "date": "2027-01-02",
-      "time_label": "Nit",
-      "artists": [
-        "Fino CB",
-        "Ruggy",
-        "Alecs RL",
-        "Sanabraas"
-      ],
-      "price": "Entrades anticipades i VIP",
-      "source_url": "https://www.instagram.com/p/DhDgrr0osrT/",
-      "source_label": "@zsazsadiscotheque",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "venue": "Zsa Zsa Discotheque",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "id": "2027-01-05-01-00-whynot-opening-zsa-zsa",
-      "title": "Opening WhyNot x Zsa Zsa",
-      "date": "2027-01-05",
-      "start_time": "01:00",
-      "description": "Nit del 4 al 5 de gener, fins tard.",
-      "source_url": "https://www.instagram.com/p/Dg-jVAbgg6x/",
-      "source_label": "@whynot.fest",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "id": "2026-12-19-22-30-festival-sacalla-camallera",
-      "title": "Festival Sacalla (3a edició)",
-      "date": "2026-12-19",
-      "start_time": "22:30",
-      "venue": "Pavelló Municipal",
-      "municipality": "Camallera",
-      "comarca": "Alt Empordà",
-      "artists": [
-        "Ceaxe",
-        "Juls",
-        "Relive",
-        "Kike"
-      ],
-      "price": "Gratuït",
-      "source_url": "https://www.instagram.com/p/Dg5XZuDkWNt/",
-      "source_label": "@festesmajors",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "id": "2026-12-21-16-30-festa-familiar-nadal-castell-d-aro",
-      "title": "Festa popular de Nadal (familiar)",
-      "date": "2026-12-21",
-      "start_time": "16:30",
-      "end_time": "20:00",
-      "venue": "Sala Polivalent",
-      "municipality": "Castell d'Aro",
-      "comarca": "Baix Empordà",
-      "description": "Tallers, jocs de taula, rocòdrom, escacs, xocolatada, màgia amb el Mag Nil i circ amb Los Herrerita.",
-      "source_url": "https://www.instagram.com/p/Dg-D-gaB61D/",
-      "source_label": "@femplatjadaro",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "venue": "La Sonora (Ronda Sud, 17)",
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "source_url": "https://www.instagram.com/p/Dg8eT1QBAf-/",
-      "source_label": "@lasonoradefigueres",
-      "id": "2026-12-24-23-45-nit-de-nadal-la-sonora-figueres",
-      "title": "Nit de Nadal amb DJ Luis de Frutos",
-      "date": "2026-12-24",
-      "start_time": "23:45",
-      "artists": [
-        "Luis de Frutos"
-      ],
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "venue": "La Sonora (Ronda Sud, 17)",
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "source_url": "https://www.instagram.com/p/Dg-2i6EBZiY/",
-      "source_label": "@lasonoradefigueres",
-      "id": "2026-12-25-nit-nadal-dj-office-la-sonora-figueres",
-      "title": "Nadal amb DJ Office",
-      "date": "2026-12-25",
-      "time_label": "Nit",
-      "artists": [
-        "DJ Office"
-      ],
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "venue": "La Sonora (Ronda Sud, 17)",
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "source_url": "https://www.instagram.com/p/Dg-2i6EBZiY/",
-      "source_label": "@lasonoradefigueres",
-      "id": "2026-12-26-nit-sant-esteve-dj-carrasco-la-sonora-figueres",
-      "title": "Sant Esteve amb DJ Carrasco",
-      "date": "2026-12-26",
-      "time_label": "Nit",
-      "artists": [
-        "DJ Carrasco"
-      ],
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "id": "2026-12-25-nit-karaoke-nadal-sant-antoni-pub-tossa",
-      "title": "Karaoke especial de Nadal",
-      "date": "2026-12-25",
-      "time_label": "Nit",
-      "venue": "Sant Antoni Pub",
-      "municipality": "Tossa de Mar",
-      "comarca": "Selva",
-      "description": "Karaoke nadalenc amb l'Amore: decoració de Nadal i regals temàtics amb cada consumició.",
-      "source_url": "https://www.instagram.com/p/Dg--wRaNqRt/",
-      "source_label": "@farratossenca",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "id": "2026-12-26-19-00-karaoke-superstars-nadal-teatre-fontova-calonge",
-      "title": "Karaoke Superstars de Nadal",
-      "date": "2026-12-26",
-      "start_time": "19:00",
-      "venue": "Teatre Fontova",
-      "municipality": "Calonge i Sant Antoni",
-      "comarca": "Baix Empordà",
-      "artists": [
-        "Laura Andrés",
-        "La desBANDAda",
-        "DJ Intrèpid"
-      ],
-      "price": "Entrades a culturaifesta.cat i a la llibreria La Fàbrica",
-      "description": "Karaoke amb banda en directe per pair els canelons, i després festa amb DJ Intrèpid.",
-      "source_url": "https://www.instagram.com/p/DhFh6I-APbn/",
-      "source_label": "@lafabrica.calonge",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "id": "2027-01-01-01-00-happy-new-year-planta-baixa-ultramar-l-escala",
-      "title": "Happy New Year by Planta Baixa",
-      "date": "2027-01-01",
-      "start_time": "01:00",
-      "venue": "Ultramar Club (C/ de la Torre, 1)",
-      "municipality": "L'Escala",
-      "comarca": "Alt Empordà",
-      "artists": [
-        "This Order",
-        "DJ Miguelito Superstar"
-      ],
-      "price": "Entrades anticipades al web",
-      "description": "Nit de Cap d'Any (31/12) a partir de la 1 h.",
-      "source_url": "https://www.instagram.com/p/DhGJTgHuehF/",
-      "source_label": "@ultramarclub",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "id": "2026-12-27-18-00-quina-poetica-cassa-de-la-selva",
-      "title": "Quina poètica",
-      "date": "2026-12-27",
-      "start_time": "18:00",
-      "venue": "Auditori Sala Galà",
-      "municipality": "Cassà de la Selva",
-      "comarca": "Gironès",
-      "price": "Gratuït",
-      "description": "La quina de sempre, però amb versos: Vadepoesia i Marxants de Paraules.",
-      "source_url": "https://www.instagram.com/p/DhFOXSuFJ1g/",
-      "source_label": "@ajcassa",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "id": "2026-12-19-20-00-fiesta-salsera-comtat-sant-jordi-platja-d-aro",
-      "title": "Gran festa salsera a lo cubano",
-      "date": "2026-12-19",
-      "start_time": "20:00",
-      "end_time": "00:00",
-      "venue": "Aparthotel Comtat Sant Jordi",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "artists": [
-        "Salsa El Papi Mayimbe"
-      ],
-      "price": "15 € (2 begudes o 1 combinat) · 20 € amb pizza i beguda",
-      "description": "Social de salsa. Reserves: 620 129 457.",
-      "source_url": "https://www.instagram.com/p/DhGCdNRDT9I/",
-      "source_label": "@salsa_elpapi_mayimbe",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "id": "2026-12-18-nit-dj-patio-six-nine-club-girona",
-      "title": "DJ Patio",
-      "date": "2026-12-18",
-      "time_label": "Nit",
-      "venue": "Six Nine Club",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "artists": [
-        "DJ Patio"
-      ],
-      "source_url": "https://www.instagram.com/p/DhD9AqAkRyS/",
-      "source_label": "@djpatiomusic",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "id": "2026-12-19-11-00-gran-tio-la-bisbal",
-      "title": "Gran Tió de la Bisbal",
-      "date": "2026-12-19",
-      "start_time": "11:00",
-      "end_time": "20:00",
-      "venue": "Plaça del Castell",
-      "municipality": "La Bisbal d'Empordà",
-      "comarca": "Baix Empordà",
-      "price": "2 € solidaris (tiquet reservat abans del 18/12)",
-      "description": "11 h cercavila i xocolatada; de 17 a 20 h, a fer cagar el Tió gegant.",
-      "source_url": "https://www.instagram.com/p/DhD10s1MRLF/",
-      "source_label": "@activitats_baixemporda",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "id": "2026-12-18-nit-dj-kiddlein-different-pub-empuriabrava",
-      "title": "Divendres amb DJ Kiddlein",
-      "date": "2026-12-18",
-      "time_label": "Nit",
-      "venue": "Different Pub",
-      "municipality": "Empuriabrava",
-      "comarca": "Alt Empordà",
-      "artists": [
-        "DJ Kiddlein"
-      ],
-      "source_url": "https://www.instagram.com/p/DhFUW3CxycV/",
-      "source_label": "@differentempuriabrava",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
     }
   ]
 }
