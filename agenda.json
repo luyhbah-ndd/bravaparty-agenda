@@ -12344,7 +12344,7 @@
     },
     {
       "status": "confirmed",
-      "checked_on": "2026-12-04",
+      "checked_on": "2026-12-18",
       "id": "2027-01-01-nit-cap-dany-millennium-sils",
       "title": "Cap d'Any 2027 a Millennium",
       "date": "2027-01-01",
@@ -12354,8 +12354,7 @@
       "source_url": "https://xceed.me/pt/girona/event/31-12-cap-dany-millennium-2027/251036",
       "source_label": "Xceed",
       "time_label": "Després de les campanades",
-      "description": "Nit del 31/12 a la sala principal (la sala WhyNot fa Cap d'Any 80s-90s-2000s). Entrades a Xceed.",
-      "start_time": "23:59",
+      "description": "Nit del 31/12 a la sala principal (la sala WhyNot fa Cap d'Any 80s-90s-2000s). Entrades a Xceed. Bus anada i tornada des de Girona (pl. Poeta Marquina, 01:40; tornada 07:00), segons demanda.",
       "artists": [
         "AARPA",
         "Dani Pintado"
