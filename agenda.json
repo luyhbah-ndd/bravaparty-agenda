@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T19:03:04Z",
+  "updated_at": "2026-12-18T19:04:31Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -15134,6 +15134,33 @@
       "description": "Fins tard. Entrades i reserves VIP a plateagirona.com.",
       "status": "confirmed",
       "checked_on": "2026-12-18"
+    },
+    {
+      "venue": "Casa Club",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/stories/casaclubpda/",
+      "source_label": "Story @casaclubpda",
+      "id": "2026-12-26-nit-casa-club-platja-d-aro",
+      "title": "Nit de Sant Esteve a Casa Club",
+      "date": "2026-12-26",
+      "status": "confirmed",
+      "checked_on": "2026-12-18",
+      "time_label": "Nit"
+    },
+    {
+      "venue": "Casa Club",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/stories/casaclubpda/",
+      "source_label": "Story @casaclubpda",
+      "id": "2026-12-31-nit-casa-club-cap-d-any-platja-d-aro",
+      "title": "Cap d'Any a Casa Club",
+      "date": "2026-12-31",
+      "description": "També amb el Pack Tam + Casa Club del TamTam (30 €, venda anticipada).",
+      "status": "confirmed",
+      "checked_on": "2026-12-18",
+      "time_label": "Nit"
     }
   ]
 }
