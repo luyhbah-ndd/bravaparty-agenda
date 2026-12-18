@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-18T18:11:14Z",
+  "updated_at": "2026-12-18T18:30:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -6705,6 +6705,20 @@
       "checked_on": "2026-12-15"
     },
     {
+      "id": "2026-12-18-nit-orquestra-di-versiones-salt",
+      "title": "Orquestra Di-Versiones",
+      "date": "2026-12-18",
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "checked_on": "2026-12-04",
+      "start_time": "00:00",
+      "description": "Portes a les 23:15 i concert a mitjanit. Últimes entrades a lamirona.cat. Furgoneta de menjar de Monkey Burger des de l'obertura."
+    },
+    {
       "id": "2026-12-18-nit-festa-dels-petats-zsa-zsa-platja-d-aro",
       "title": "Red Xmas + Primera festa dels Petats",
       "date": "2026-12-18",
@@ -6795,6 +6809,22 @@
       "checked_on": "2026-12-18"
     },
     {
+      "id": "2026-12-18-nit-sons-al-parc-girona",
+      "title": "Sons al Parc",
+      "date": "2026-12-18",
+      "venue": "Cerveseria del Barri Vell",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/cerveseria.barrivell/",
+      "source_label": "@cerveseria.barrivell",
+      "checked_on": "2026-12-09",
+      "start_time": "19:00",
+      "artists": [
+        "UFO Space Berlin (Kev Mored)"
+      ]
+    },
+    {
       "municipality": "Palafrugell",
       "comarca": "Baix Empordà",
       "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
@@ -6855,6 +6885,25 @@
       "checked_on": "2026-12-03",
       "start_time": "22:00",
       "description": "Entrades a sunsetjazzclub.com"
+    },
+    {
+      "id": "2026-12-18-22-00-la-previa-black-white-platja-d-aro",
+      "title": "La Prèvia amb Els Petats",
+      "date": "2026-12-18",
+      "start_time": "22:00",
+      "end_time": "03:00",
+      "venue": "Black & White (Av. del Cavall Bernat, 70)",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "DJ Albertí"
+      ],
+      "price": "Fins a les 00 h: gerres 10 € · copes 6 €",
+      "description": "Prèvia de divendres amb la Colla Els Petats.",
+      "source_url": "https://www.instagram.com/blackandwhite_platjadaro/",
+      "source_label": "@blackandwhite_platjadaro (story via @arionpda)",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
     },
     {
       "id": "2026-12-18-23-00-10-anys-grand-cafe-latino-lloret-de-mar",
@@ -6925,22 +6974,6 @@
       "checked_on": "2026-12-17"
     },
     {
-      "id": "2026-12-18-nit-sons-al-parc-girona",
-      "title": "Sons al Parc",
-      "date": "2026-12-18",
-      "venue": "Cerveseria del Barri Vell",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/cerveseria.barrivell/",
-      "source_label": "@cerveseria.barrivell",
-      "checked_on": "2026-12-09",
-      "start_time": "19:00",
-      "artists": [
-        "UFO Space Berlin (Kev Mored)"
-      ]
-    },
-    {
       "id": "2026-12-18-nit-obsesion-can-shelabi-cadaques",
       "title": "Obsesión en directe",
       "date": "2026-12-18",
@@ -6981,20 +7014,6 @@
       "source_label": "@elclubgirona",
       "checked_on": "2026-12-04",
       "artists": "Ricard Garroset, Licco, De Leonardo"
-    },
-    {
-      "id": "2026-12-18-nit-orquestra-di-versiones-salt",
-      "title": "Orquestra Di-Versiones",
-      "date": "2026-12-18",
-      "venue": "La Mirona",
-      "municipality": "Salt",
-      "comarca": "Gironès",
-      "status": "confirmed",
-      "source_url": "https://lamirona.cat/",
-      "source_label": "lamirona.cat",
-      "checked_on": "2026-12-04",
-      "start_time": "00:00",
-      "description": "Portes a les 23:15 i concert a mitjanit. Últimes entrades a lamirona.cat. Furgoneta de menjar de Monkey Burger des de l'obertura."
     },
     {
       "id": "2026-12-18-nit-festa-sopars-d-empresa-dj-tarada-dj-genkie-salt",
@@ -7225,6 +7244,20 @@
       "checked_on": "2026-12-18"
     },
     {
+      "title": "Especial sopars d'empresa i amics",
+      "time_label": "Nit",
+      "venue": "Gotham",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "description": "Final de festa per a colles i sopars d'empresa. Promocions per a grups per Instagram.",
+      "source_url": "https://www.instagram.com/gotham_lloret/",
+      "source_label": "@gotham_lloret (story)",
+      "id": "2026-12-18-nit-sopars-empresa-gotham-lloret",
+      "date": "2026-12-18",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "venue": "Lola Cafè",
       "municipality": "Girona",
       "comarca": "Gironès",
@@ -7240,6 +7273,24 @@
       "description": "Música en directe a mitjanit.",
       "status": "confirmed",
       "checked_on": "2026-12-15"
+    },
+    {
+      "id": "2026-12-19-00-00-reggaeton-mark-seijas-arena-blanes",
+      "title": "Nit de reggaeton amb DJ Mark Seijas",
+      "date": "2026-12-19",
+      "start_time": "00:00",
+      "end_time": "06:00",
+      "venue": "Arena Blanes",
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "artists": [
+        "DJ Mark Seijas"
+      ],
+      "status": "confirmed",
+      "description": "Reggaeton de dalt a baix fins a les sis. +21, entrades online.",
+      "source_url": "https://www.instagram.com/p/Dg2T9nfIpld/",
+      "source_label": "@bravva.events / @arena_blanes",
+      "checked_on": "2026-12-18"
     },
     {
       "id": "2026-12-19-nit-la-mona-ngel-vs-dimoni-salt",
@@ -8182,6 +8233,20 @@
       "price": "Anticipades 10 € amb consumició",
       "description": "Regal per als 500 primers. Info i VIP al 650 538 361.",
       "source_label": "@beoutdisco via @arionpda"
+    },
+    {
+      "title": "Especial sopars d'empresa i amics",
+      "time_label": "Nit",
+      "venue": "Gotham",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "description": "Final de festa per a colles i sopars d'empresa. Promocions per a grups per Instagram.",
+      "source_url": "https://www.instagram.com/gotham_lloret/",
+      "source_label": "@gotham_lloret (story)",
+      "id": "2026-12-19-nit-sopars-empresa-gotham-lloret",
+      "date": "2026-12-19",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
     },
     {
       "id": "2026-12-20-10-00-fira-de-nadal-d-artesania-palafrugell",
@@ -12257,6 +12322,20 @@
       "checked_on": "2026-12-04"
     },
     {
+      "id": "2027-01-01-nit-cap-d-any-tamtam-dance-bar-platja-d-aro",
+      "title": "Cap d'Any 2027 al TamTam",
+      "date": "2027-01-01",
+      "time_label": "Després de les campanades",
+      "venue": "TamTam Dance Bar (C/ Església, 58)",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "Entrada lliure tota la nit · Pack Tam 25 € (3 copes) · Pack Tam + Casa Club 30 € (2 copes al Tam + entrada i copa a Casa Club), només venda anticipada",
+      "source_url": "https://www.instagram.com/tamtambar/",
+      "source_label": "@tamtambar (story via @arionpda)",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "2027-01-02-10-30-espai-ludic-amb-inflables-tallers-i-jocs-palafrugell",
       "title": "Espai lúdic amb inflables, tallers i jocs de fusta",
       "date": "2027-01-02",
@@ -14869,67 +14948,6 @@
       "source_label": "Teatre Municipal de Girona (web)",
       "status": "confirmed",
       "checked_on": "2026-12-11"
-    },
-    {
-      "id": "2027-01-01-nit-cap-d-any-tamtam-dance-bar-platja-d-aro",
-      "title": "Cap d'Any 2027 al TamTam",
-      "date": "2027-01-01",
-      "time_label": "Després de les campanades",
-      "venue": "TamTam Dance Bar (C/ Església, 58)",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "price": "Entrada lliure tota la nit · Pack Tam 25 € (3 copes) · Pack Tam + Casa Club 30 € (2 copes al Tam + entrada i copa a Casa Club), només venda anticipada",
-      "source_url": "https://www.instagram.com/tamtambar/",
-      "source_label": "@tamtambar (story via @arionpda)",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "id": "2026-12-18-22-00-la-previa-black-white-platja-d-aro",
-      "title": "La Prèvia amb Els Petats",
-      "date": "2026-12-18",
-      "start_time": "22:00",
-      "end_time": "03:00",
-      "venue": "Black & White (Av. del Cavall Bernat, 70)",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "artists": [
-        "DJ Albertí"
-      ],
-      "price": "Fins a les 00 h: gerres 10 € · copes 6 €",
-      "description": "Prèvia de divendres amb la Colla Els Petats.",
-      "source_url": "https://www.instagram.com/blackandwhite_platjadaro/",
-      "source_label": "@blackandwhite_platjadaro (story via @arionpda)",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "title": "Especial sopars d'empresa i amics",
-      "time_label": "Nit",
-      "venue": "Gotham",
-      "municipality": "Lloret de Mar",
-      "comarca": "Selva",
-      "description": "Final de festa per a colles i sopars d'empresa. Promocions per a grups per Instagram.",
-      "source_url": "https://www.instagram.com/gotham_lloret/",
-      "source_label": "@gotham_lloret (story)",
-      "id": "2026-12-18-nit-sopars-empresa-gotham-lloret",
-      "date": "2026-12-18",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "title": "Especial sopars d'empresa i amics",
-      "time_label": "Nit",
-      "venue": "Gotham",
-      "municipality": "Lloret de Mar",
-      "comarca": "Selva",
-      "description": "Final de festa per a colles i sopars d'empresa. Promocions per a grups per Instagram.",
-      "source_url": "https://www.instagram.com/gotham_lloret/",
-      "source_label": "@gotham_lloret (story)",
-      "id": "2026-12-19-nit-sopars-empresa-gotham-lloret",
-      "date": "2026-12-19",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
     }
   ]
 }
