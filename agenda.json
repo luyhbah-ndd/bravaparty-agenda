@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T10:52:26Z",
+  "updated_at": "2026-12-23T10:53:42Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -16248,6 +16248,60 @@
       "source_url": "https://www.instagram.com/p/DhSb7AhAOS_/",
       "source_label": "@ajcalongeisantantoni",
       "checked_on": "2026-12-23",
+      "status": "confirmed"
+    },
+    {
+      "venue": "Platea",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "start_time": "00:30",
+      "source_url": "https://www.instagram.com/stories/platea_girona/",
+      "source_label": "Story @platea_girona",
+      "checked_on": "2026-12-23",
+      "description": "Fins tard. Entrades a plateagirona.cat.",
+      "id": "2026-12-24-00-30-la-santa-casa-brunz-deddi-platea-girona",
+      "title": "La Santa Casa: Brunz & Deddi",
+      "date": "2026-12-24",
+      "artists": [
+        "Brunz",
+        "Deddi"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "venue": "Platea",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "start_time": "00:30",
+      "source_url": "https://www.instagram.com/stories/platea_girona/",
+      "source_label": "Story @platea_girona",
+      "checked_on": "2026-12-23",
+      "description": "Fins tard. Entrades a plateagirona.cat.",
+      "id": "2026-12-25-00-30-la-santa-casa-adco-owlow-platea-girona",
+      "title": "La Santa Casa: Adco & Owlow",
+      "date": "2026-12-25",
+      "artists": [
+        "Adco",
+        "Owlow"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "venue": "Platea",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "start_time": "00:30",
+      "source_url": "https://www.instagram.com/stories/platea_girona/",
+      "source_label": "Story @platea_girona",
+      "checked_on": "2026-12-23",
+      "description": "Fins tard. Entrades a plateagirona.cat.",
+      "id": "2026-12-26-00-30-la-santa-casa-brunz-owlow-platea-girona",
+      "title": "La Santa Casa: Brunz & Owlow",
+      "date": "2026-12-26",
+      "artists": [
+        "Brunz",
+        "Owlow"
+      ],
       "status": "confirmed"
     }
   ]
