@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T10:20:23Z",
+  "updated_at": "2026-12-23T10:22:22Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -9691,6 +9691,20 @@
       "checked_on": "2026-12-23"
     },
     {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "id": "2026-12-25-18-00-sessio-de-nadal-replay-banyoles",
+      "title": "Sessió de Nadal a Replay",
+      "date": "2026-12-25",
+      "start_time": "18:00",
+      "venue": "Replay Disco",
+      "municipality": "Banyoles",
+      "comarca": "Pla de l'Estany",
+      "description": "Ball de saló, bachata i remember dels 80 i 90 per pair els canelons ballant.",
+      "source_label": "@replaybanyoles",
+      "source_url": "https://www.instagram.com/p/DhDmRH_t-vp/"
+    },
+    {
       "id": "2026-12-25-18-30-pessebre-vivent-macanet-de-la-selva",
       "title": "Pessebre vivent",
       "date": "2026-12-25",
@@ -12529,6 +12543,24 @@
     {
       "status": "confirmed",
       "checked_on": "2026-12-23",
+      "id": "2027-01-01-00-30-la-festassa-cap-d-any-guixols-arena",
+      "title": "La Festassa de Cap d'Any: La Divand + D-SanDj",
+      "date": "2027-01-01",
+      "start_time": "00:30",
+      "venue": "Guíxols Arena",
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "La Divand",
+        "D-SanDj"
+      ],
+      "description": "La festa de Cap d'Any de les entitats de Sant Feliu, amb banda en directe i DJ.",
+      "source_label": "@santfeliuradio · @uuhquexungu",
+      "source_url": "https://www.instagram.com/p/Dg61Dp8I1au/"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
       "id": "2027-01-01-00-45-cap-d-any-2027-la-mirona-salt",
       "title": "Cap d'Any 2027 a La Mirona",
       "date": "2027-01-01",
@@ -13970,6 +14002,23 @@
       "checked_on": "2026-12-13"
     },
     {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "id": "2027-01-10-20-00-smoking-bambino-sunset-jazz-club",
+      "title": "Smoking Bambino (NEU! Festival)",
+      "date": "2027-01-10",
+      "start_time": "20:00",
+      "venue": "Sunset Jazz Club",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Smoking Bambino"
+      ],
+      "description": "Presenta amb banda el disc doble «Somien els pastors elèctrics amb cantants folk».",
+      "source_label": "@neuhome",
+      "source_url": "https://www.instagram.com/p/DhQpXUnv1ey/"
+    },
+    {
       "municipality": "Sant Feliu de Guíxols",
       "comarca": "Baix Empordà",
       "source_url": "https://www.instagram.com/sala_lasvegas/",
@@ -14025,6 +14074,22 @@
       "checked_on": "2026-12-13"
     },
     {
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "source_url": "https://www.lamirona.cat/",
+      "source_label": "lamirona.cat",
+      "id": "2027-01-16-nit-gran-nit-del-neu-festival-salt",
+      "title": "Gran Nit del NEU! Festival",
+      "date": "2027-01-16",
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "start_time": "18:00",
+      "artists": [
+        "Renaldo & Clara"
+      ]
+    },
+    {
       "id": "2027-01-16-20-00-la-truita-girona",
       "title": "La truita",
       "date": "2027-01-16",
@@ -14042,19 +14107,6 @@
       "source_label": "Teatre Municipal de Girona (web)",
       "status": "confirmed",
       "checked_on": "2026-12-11"
-    },
-    {
-      "venue": "La Mirona",
-      "municipality": "Salt",
-      "comarca": "Gironès",
-      "time_label": "Nit",
-      "source_url": "https://www.lamirona.cat/",
-      "source_label": "lamirona.cat",
-      "id": "2027-01-16-nit-gran-nit-del-neu-festival-salt",
-      "title": "Gran Nit del NEU! Festival",
-      "date": "2027-01-16",
-      "status": "confirmed",
-      "checked_on": "2026-12-09"
     },
     {
       "id": "2027-01-16-nit-cherry-sisters-sala-mariscal-lestartit",
@@ -14796,11 +14848,12 @@
       "source_url": "https://www.instagram.com/p/Dgf8axnRIt4/",
       "source_label": "@salalamirona",
       "artists": [
+        "No Fun At All",
         "Niña Coyote eta Chico Tornado",
         "NÖIA"
       ],
       "status": "confirmed",
-      "checked_on": "2026-12-04",
+      "checked_on": "2026-12-23",
       "time_label": "Nit"
     },
     {
