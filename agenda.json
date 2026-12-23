@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T18:31:09Z",
+  "updated_at": "2026-12-23T22:08:22Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -11352,7 +11352,6 @@
       "venue": "La Mirona",
       "municipality": "Salt",
       "comarca": "Gironès",
-      "time_label": "Nit",
       "source_url": "https://www.lamirona.cat/",
       "source_label": "lamirona.cat",
       "id": "2026-12-26-nit-la-mona-de-nadal-salt",
@@ -11363,7 +11362,10 @@
         "DJ Astra"
       ],
       "status": "confirmed",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-23",
+      "start_time": "00:30",
+      "end_time": "06:00",
+      "price": "Gratuït fins a les 02:00 amb la samarreta de La Mirona F.C.; anticipades a la venda"
     },
     {
       "id": "2026-12-26-dia-pessebre-vivent-fornells-de-la-selva",
@@ -18726,6 +18728,21 @@
       "title": "Taller de Nadal: pintacares",
       "date": "2027-01-09",
       "description": "Taller infantil a la Fira de Nadal, de 17h a 19h.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2027-01-01-00-30-festa-de-cap-d-any-pavello-polivalent-cassa-de-la-selva",
+      "title": "Festa de Cap d'Any de Cassà",
+      "date": "2027-01-01",
+      "start_time": "00:30",
+      "end_time": "06:00",
+      "venue": "Pavelló polivalent",
+      "municipality": "Cassà de la Selva",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/p/DhTcWK-jXT3/",
+      "source_label": "@ajcassa",
+      "description": "Festa de Cap d'Any organitzada per la UD Cassà, de 00:30 a 06:00.",
       "status": "confirmed",
       "checked_on": "2026-12-23"
     }
