@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T16:15:06Z",
+  "updated_at": "2026-12-23T16:16:50Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -17085,6 +17085,119 @@
       "status": "confirmed",
       "checked_on": "2026-12-23",
       "time_label": "Nit"
+    },
+    {
+      "municipality": "Cassà de la Selva",
+      "comarca": "Gironès",
+      "source_url": "https://cassacultura.cat/",
+      "source_label": "cassacultura.cat",
+      "id": "2027-01-09-18-00-cinema-documental-renaixer-cassa-de-la-selva",
+      "title": "Cinema documental: «Renàixer»",
+      "date": "2027-01-09",
+      "start_time": "18:00",
+      "venue": "Teatre Salvador Cristià Barnés",
+      "description": "Documental dirigit per Màrio Pons Múria.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "municipality": "Cassà de la Selva",
+      "comarca": "Gironès",
+      "source_url": "https://cassacultura.cat/",
+      "source_label": "cassacultura.cat",
+      "id": "2027-01-10-18-00-ale-iberian-chants-liberica-cassa-de-la-selva",
+      "title": "ALÉ (Iberian Chants), amb Libérica",
+      "date": "2027-01-10",
+      "start_time": "18:00",
+      "venue": "Teatre Salvador Cristià Barnés",
+      "description": "Concert de Libérica dins la programació de Cassà Cultura.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "municipality": "Cassà de la Selva",
+      "comarca": "Gironès",
+      "source_url": "https://cassacultura.cat/",
+      "source_label": "cassacultura.cat",
+      "id": "2027-01-16-20-00-musicals-de-tots-els-temps-cassa-de-la-selva",
+      "title": "Musicals de tots els temps",
+      "date": "2027-01-16",
+      "start_time": "20:00",
+      "venue": "Teatre Salvador Cristià Barnés",
+      "description": "Espectacle musical dins la programació de Cassà Cultura.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "municipality": "Cassà de la Selva",
+      "comarca": "Gironès",
+      "source_url": "https://cassacultura.cat/",
+      "source_label": "cassacultura.cat",
+      "id": "2027-01-24-18-00-la-solitud-dels-cossos-celestes-cassa-de-la-selva",
+      "title": "«La solitud dels cossos celestes»",
+      "date": "2027-01-24",
+      "start_time": "18:00",
+      "venue": "Teatre Salvador Cristià Barnés",
+      "description": "Teatre amb Belin Boix, Sílvia Escuder i Mireia Vallès.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "municipality": "Cassà de la Selva",
+      "comarca": "Gironès",
+      "source_url": "https://cassacultura.cat/",
+      "source_label": "cassacultura.cat",
+      "id": "2027-01-29-19-00-magia-i-ciencia-dels-eclipsis-cassa-de-la-selva",
+      "title": "Màgia i ciència dels eclipsis, amb Miquel Duran",
+      "date": "2027-01-29",
+      "start_time": "19:00",
+      "venue": "Auditori Sala Galà",
+      "description": "Xerrada a càrrec de Miquel Duran.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "municipality": "Cassà de la Selva",
+      "comarca": "Gironès",
+      "source_url": "https://cassacultura.cat/",
+      "source_label": "cassacultura.cat",
+      "id": "2027-01-30-19-00-teatre-amateur-fuita-cassa-de-la-selva",
+      "title": "Teatre amateur: «Fuita»",
+      "date": "2027-01-30",
+      "start_time": "19:00",
+      "venue": "Teatre Salvador Cristià Barnés",
+      "description": "Amb l'Associació Teatral La Clau.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "municipality": "Cassà de la Selva",
+      "comarca": "Gironès",
+      "source_url": "https://cassacultura.cat/",
+      "source_label": "cassacultura.cat",
+      "id": "2027-01-31-18-00-cinema-gaudi-viatge-al-pais-dels-blancs-cassa-de-la-selva",
+      "title": "Cinema Gaudí: «Viatge al país dels blancs»",
+      "date": "2027-01-31",
+      "start_time": "18:00",
+      "venue": "Teatre Salvador Cristià Barnés",
+      "description": "Pel·lícula dirigida per Dani Sancho, dins el Cicle Gaudí.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-29-18-00-conferencia-sobre-valsos-santa-cristina-d-aro",
+      "title": "Conferència sobre valsos, amb Albert Ferrer Flamarich",
+      "date": "2026-12-29",
+      "start_time": "18:00",
+      "venue": "Biblioteca Baldiri Reixac",
+      "municipality": "Santa Cristina d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "Gratuït",
+      "source_url": "https://www.instagram.com/santacristina_aj/",
+      "source_label": "@santacristina_aj (story 23/12)",
+      "description": "Xerrada sobre valsos a càrrec d'Albert Ferrer Flamarich. Activitat gratuïta.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
     }
   ]
 }
