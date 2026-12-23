@@ -10831,7 +10831,7 @@
     },
     {
       "id": "2026-12-26-nit-soldout-costabrava-x-zsa-zsa-platja-d-aro",
-      "title": "Soldout Costa Brava x Zsa Zsa",
+      "title": "Soldout Costa Brava x Zsa Zsa: Juanpa Claret & Gerard Roig",
       "date": "2026-12-26",
       "time_label": "Nit",
       "venue": "Zsa Zsa",
@@ -10840,7 +10840,11 @@
       "source_url": "https://www.instagram.com/stories/arionpda/",
       "source_label": "@zsazsadiscotheque via @arionpda",
       "status": "confirmed",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-23",
+      "artists": [
+        "Juanpa Claret",
+        "Gerard Roig"
+      ]
     },
     {
       "venue": "La Mirona",
