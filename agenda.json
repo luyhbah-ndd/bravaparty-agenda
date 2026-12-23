@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T16:10:50Z",
+  "updated_at": "2026-12-23T16:15:06Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -17070,6 +17070,21 @@
       "description": "Tardeo de Sant Esteve al Shamrock: obren a les 18h i Andrés Redondo toca en directe a partir de les 20h.",
       "status": "confirmed",
       "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-24-nit-house-party-dj-bielsa-sant-antoni-tossa-de-mar",
+      "title": "Nit de Nadal a Tossa: House Party amb DJ Bielsa",
+      "date": "2026-12-24",
+      "venue": "Sant Antoni",
+      "municipality": "Tossa de Mar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/farratossenca/",
+      "source_label": "@farratossenca (story 22/12)",
+      "artists": "DJ Bielsa",
+      "description": "El Sivas no obre el dijous 24, però hi ha festa: el Beerlin obre fins a les 3h i el Sant Antoni fins a les 5:30h amb House Party de DJ Bielsa.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "time_label": "Nit"
     }
   ]
 }
