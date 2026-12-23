@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T12:26:37Z",
+  "updated_at": "2026-12-23T12:33:38Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -16462,6 +16462,74 @@
       "checked_on": "2026-12-23",
       "start_time": "19:00",
       "price": "Entrades a istiu.com",
+      "status": "confirmed"
+    },
+    {
+      "venue": "Secret · Costa Brava Music Terrace (Pl. Martí Bas, 6)",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "start_time": "22:00",
+      "source_url": "https://www.instagram.com/p/DhSmZNhoHxK/",
+      "source_label": "@secretplatjadaro",
+      "checked_on": "2026-12-23",
+      "description": "De les 22 h fins tard. Reserves: 616 362 106.",
+      "id": "2026-12-24-22-00-nit-de-nadal-secret-platja-d-aro",
+      "title": "Nit de Nadal amb Grrz",
+      "date": "2026-12-24",
+      "artists": [
+        "Grrz"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "venue": "Secret · Costa Brava Music Terrace (Pl. Martí Bas, 6)",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "start_time": "22:00",
+      "source_url": "https://www.instagram.com/p/DhSmZNhoHxK/",
+      "source_label": "@secretplatjadaro",
+      "checked_on": "2026-12-23",
+      "description": "De les 22 h fins tard. Reserves: 616 362 106.",
+      "id": "2026-12-25-22-00-nadal-secret-platja-d-aro",
+      "title": "Nadal amb Anna C.",
+      "date": "2026-12-25",
+      "artists": [
+        "Anna C."
+      ],
+      "status": "confirmed"
+    },
+    {
+      "venue": "Secret · Costa Brava Music Terrace (Pl. Martí Bas, 6)",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "start_time": "22:00",
+      "source_url": "https://www.instagram.com/p/DhSmZNhoHxK/",
+      "source_label": "@secretplatjadaro",
+      "checked_on": "2026-12-23",
+      "description": "De les 22 h fins tard. Reserves: 616 362 106.",
+      "id": "2026-12-26-22-00-sant-esteve-secret-platja-d-aro",
+      "title": "Sant Esteve amb Santo",
+      "date": "2026-12-26",
+      "artists": [
+        "Santo"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "venue": "Secret · Costa Brava Music Terrace (Pl. Martí Bas, 6)",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "start_time": "22:00",
+      "source_url": "https://www.instagram.com/p/DhSmZNhoHxK/",
+      "source_label": "@secretplatjadaro",
+      "checked_on": "2026-12-23",
+      "description": "De les 22 h fins tard. Reserves: 616 362 106.",
+      "id": "2026-12-31-22-00-cap-d-any-secret-platja-d-aro",
+      "title": "Cap d'Any amb Grrz",
+      "date": "2026-12-31",
+      "artists": [
+        "Grrz"
+      ],
       "status": "confirmed"
     }
   ]
