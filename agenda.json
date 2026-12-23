@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T14:36:34Z",
+  "updated_at": "2026-12-23T14:36:52Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -9238,28 +9238,14 @@
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
       "start_time": "00:15",
-      "source_url": "https://www.instagram.com/stories/arionpda/",
-      "source_label": "@charleysbar via @arionpda",
+      "source_url": "https://www.instagram.com/p/DhN_HVEh2cW/",
+      "source_label": "@charleysbar",
       "checked_on": "2026-12-23",
       "description": "Festa de Nadal a Charley's Bar, a partir de les 00:15.",
       "id": "2026-12-24-00-15-nadal-charleys-bar-platja-d-aro",
       "title": "Nit de Nadal a Charley's Bar",
       "date": "2026-12-24",
       "status": "confirmed"
-    },
-    {
-      "status": "confirmed",
-      "checked_on": "2026-12-23",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "venue": "Charley's Bar",
-      "source_label": "@charleysbar",
-      "source_url": "https://www.instagram.com/p/DhN_HVEh2cW/",
-      "id": "2026-12-24-00-15-nit-de-nadal-charleys-bar-platja-d-aro",
-      "title": "Nit de Nadal a Charley's Bar",
-      "date": "2026-12-24",
-      "start_time": "00:15",
-      "description": "El pub de les gerres d'1,7 litres obre després del sopar."
     },
     {
       "status": "confirmed",
@@ -9842,20 +9828,6 @@
       "source_label": "@blitzdisco_"
     },
     {
-      "venue": "Charley's Bar",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "start_time": "00:15",
-      "source_url": "https://www.instagram.com/stories/arionpda/",
-      "source_label": "@charleysbar via @arionpda",
-      "checked_on": "2026-12-23",
-      "description": "Festa de Nadal a Charley's Bar, a partir de les 00:15.",
-      "id": "2026-12-25-00-15-nadal-charleys-bar-platja-d-aro",
-      "title": "Nadal a Charley's Bar",
-      "date": "2026-12-25",
-      "status": "confirmed"
-    },
-    {
       "id": "2026-12-25-00-30-magnetic-xmas-edition-salt",
       "title": "Magnètic · Techno Connection: Xmas Edition",
       "date": "2026-12-25",
@@ -10318,6 +10290,20 @@
       "checked_on": "2026-12-17"
     },
     {
+      "venue": "Charley's Bar",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "start_time": "22:00",
+      "source_url": "https://www.instagram.com/p/DhN_HVEh2cW/",
+      "source_label": "@charleysbar",
+      "checked_on": "2026-12-23",
+      "description": "Pub clàssic de Platja d'Aro, de festa des de 1968.",
+      "id": "2026-12-25-00-15-nadal-charleys-bar-platja-d-aro",
+      "title": "Nadal a Charley's Bar",
+      "date": "2026-12-25",
+      "status": "confirmed"
+    },
+    {
       "id": "2026-12-25-22-00-concert-de-nadal-sunset-rhythm-kings-girona",
       "title": "Concert de Nadal: Sunset Rhythm Kings",
       "date": "2026-12-25",
@@ -10347,20 +10333,6 @@
         "Anna C."
       ],
       "status": "confirmed"
-    },
-    {
-      "status": "confirmed",
-      "checked_on": "2026-12-23",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "venue": "Charley's Bar",
-      "source_label": "@charleysbar",
-      "source_url": "https://www.instagram.com/p/DhN_HVEh2cW/",
-      "id": "2026-12-25-22-00-nadal-charleys-bar-platja-d-aro",
-      "title": "Nadal a Charley's Bar",
-      "date": "2026-12-25",
-      "start_time": "22:00",
-      "description": "Pub clàssic de Platja d'Aro, de festa des de 1968."
     },
     {
       "status": "confirmed",
@@ -10558,20 +10530,6 @@
       "description": "Sessió de tarda a les 18 h i de nit a les 22 h.",
       "status": "confirmed",
       "checked_on": "2026-12-09"
-    },
-    {
-      "venue": "Charley's Bar",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "start_time": "00:15",
-      "source_url": "https://www.instagram.com/stories/arionpda/",
-      "source_label": "@charleysbar via @arionpda",
-      "checked_on": "2026-12-23",
-      "description": "Festa de Nadal a Charley's Bar, a partir de les 00:15.",
-      "id": "2026-12-26-00-15-nadal-charleys-bar-platja-d-aro",
-      "title": "Sant Esteve a Charley's Bar",
-      "date": "2026-12-26",
-      "status": "confirmed"
     },
     {
       "id": "2026-12-26-nit-haus-of-beat-el-club-girona",
@@ -11093,6 +11051,20 @@
       "checked_on": "2026-12-18"
     },
     {
+      "venue": "Charley's Bar",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "start_time": "22:00",
+      "source_url": "https://www.instagram.com/p/DhN_HVEh2cW/",
+      "source_label": "@charleysbar",
+      "checked_on": "2026-12-23",
+      "description": "Pub clàssic de Platja d'Aro, de festa des de 1968.",
+      "id": "2026-12-26-00-15-nadal-charleys-bar-platja-d-aro",
+      "title": "Sant Esteve a Charley's Bar",
+      "date": "2026-12-26",
+      "status": "confirmed"
+    },
+    {
       "id": "2026-12-26-22-00-martin-laportilla-portrait-of-jaco-girona",
       "title": "Martín Laportilla: Portrait of Jaco",
       "date": "2026-12-26",
@@ -11176,20 +11148,6 @@
         "Santo"
       ],
       "status": "confirmed"
-    },
-    {
-      "status": "confirmed",
-      "checked_on": "2026-12-23",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "venue": "Charley's Bar",
-      "source_label": "@charleysbar",
-      "source_url": "https://www.instagram.com/p/DhN_HVEh2cW/",
-      "id": "2026-12-26-22-00-sant-esteve-charleys-bar-platja-d-aro",
-      "title": "Sant Esteve a Charley's Bar",
-      "date": "2026-12-26",
-      "start_time": "22:00",
-      "description": "Pub clàssic de Platja d'Aro, de festa des de 1968."
     },
     {
       "status": "confirmed",
