@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T14:07:33Z",
+  "updated_at": "2026-12-23T14:36:34Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -9250,6 +9250,20 @@
     {
       "status": "confirmed",
       "checked_on": "2026-12-23",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "venue": "Charley's Bar",
+      "source_label": "@charleysbar",
+      "source_url": "https://www.instagram.com/p/DhN_HVEh2cW/",
+      "id": "2026-12-24-00-15-nit-de-nadal-charleys-bar-platja-d-aro",
+      "title": "Nit de Nadal a Charley's Bar",
+      "date": "2026-12-24",
+      "start_time": "00:15",
+      "description": "El pub de les gerres d'1,7 litres obre després del sopar."
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
       "venue": "Grand Café Latino",
       "municipality": "Lloret de Mar",
       "comarca": "Selva",
@@ -9795,6 +9809,20 @@
       "time_label": "Nit"
     },
     {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "id": "2026-12-24-nit-nit-de-nadal-skull-bar-rock-platja-d-aro",
+      "title": "Nit de Nadal a Skull Bar Rock",
+      "date": "2026-12-24",
+      "time_label": "Nit",
+      "venue": "Skull Bar Rock",
+      "description": "Caga tió, xupitos i rock and roll per a qui no vol nadales.",
+      "source_label": "@skull_bar_rock",
+      "source_url": "https://www.instagram.com/p/DhSTz6XocbG/"
+    },
+    {
       "venue": "Blitz Disco (Av. de la Farga, 75)",
       "municipality": "Banyoles",
       "comarca": "Pla de l'Estany",
@@ -10319,6 +10347,20 @@
         "Anna C."
       ],
       "status": "confirmed"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "venue": "Charley's Bar",
+      "source_label": "@charleysbar",
+      "source_url": "https://www.instagram.com/p/DhN_HVEh2cW/",
+      "id": "2026-12-25-22-00-nadal-charleys-bar-platja-d-aro",
+      "title": "Nadal a Charley's Bar",
+      "date": "2026-12-25",
+      "start_time": "22:00",
+      "description": "Pub clàssic de Platja d'Aro, de festa des de 1968."
     },
     {
       "status": "confirmed",
@@ -11138,6 +11180,20 @@
     {
       "status": "confirmed",
       "checked_on": "2026-12-23",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "venue": "Charley's Bar",
+      "source_label": "@charleysbar",
+      "source_url": "https://www.instagram.com/p/DhN_HVEh2cW/",
+      "id": "2026-12-26-22-00-sant-esteve-charleys-bar-platja-d-aro",
+      "title": "Sant Esteve a Charley's Bar",
+      "date": "2026-12-26",
+      "start_time": "22:00",
+      "description": "Pub clàssic de Platja d'Aro, de festa des de 1968."
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
       "venue": "La Lluna",
       "municipality": "Begur",
       "comarca": "Baix Empordà",
@@ -11508,6 +11564,21 @@
       "source_label": "surtdecasa.cat",
       "status": "confirmed",
       "checked_on": "2026-12-17"
+    },
+    {
+      "id": "2026-12-27-17-00-campanades-infantils-lloret",
+      "title": "Nadalia i la llegenda del Capità Carquinyoli + Campanades infantils",
+      "date": "2026-12-27",
+      "venue": "Fira de Nadal (passeig marítim)",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/p/DhSxnyzCHbC/",
+      "source_label": "@ajuntlloret",
+      "start_time": "17:00",
+      "description": "Espectacle familiar i, tot seguit, les primeres campanades infantils de Lloret amb raïm de la sort per als nens. Gratuït.",
+      "price": "Gratuït",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "2026-12-27-17-30-els-pastorets-de-girona-girona",
@@ -16705,21 +16776,6 @@
         "Manel Camp"
       ],
       "description": "Homenatge al concert de Lluís Llach al Palau d'Esports."
-    },
-    {
-      "id": "2026-12-27-17-00-campanades-infantils-lloret",
-      "title": "Nadalia i la llegenda del Capità Carquinyoli + Campanades infantils",
-      "date": "2026-12-27",
-      "venue": "Fira de Nadal (passeig marítim)",
-      "municipality": "Lloret de Mar",
-      "comarca": "Selva",
-      "source_url": "https://www.instagram.com/p/DhSxnyzCHbC/",
-      "source_label": "@ajuntlloret",
-      "start_time": "17:00",
-      "description": "Espectacle familiar i, tot seguit, les primeres campanades infantils de Lloret amb raïm de la sort per als nens. Gratuït.",
-      "price": "Gratuït",
-      "status": "confirmed",
-      "checked_on": "2026-12-23"
     }
   ]
 }
