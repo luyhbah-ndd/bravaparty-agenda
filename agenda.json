@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T15:59:15Z",
+  "updated_at": "2026-12-23T16:02:49Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -13728,7 +13728,7 @@
       "title": "Cap d'Any BeOut",
       "date": "2027-01-01",
       "time_label": "Després de les campanades",
-      "price": "Entrada amb 2 consumicions, cotilló i esmorzar; anticipades a la venda",
+      "price": "Oferta de 20 € amb dues consumicions; cotilló i esmorzar",
       "description": "Nit del 31/12 amb dos ambients (Sala IN i Terrassa climatitzada) i busos des de diversos punts de Catalunya.",
       "source_url": "https://www.instagram.com/p/Dfcy5-vMw_V/"
     },
@@ -16811,6 +16811,38 @@
       "source_label": "@beatsgirona (story 23/12)",
       "start_time": "00:00",
       "description": "El Beats obre la Nit de Nadal a les 00:00.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-25-18-00-nadal-al-carrer-tardeo-carrer-esglesia-platja-d-aro",
+      "title": "Nadal al Carrer: el Tardeo del carrer Església",
+      "date": "2026-12-25",
+      "venue": "Carrer Església (Gib's, TamTam i Mala Vida)",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/gibs_platjadaro/",
+      "source_label": "@gibs_platjadaro (story 23/12)",
+      "start_time": "18:00",
+      "artists": "DCALLE (rumba en directe), Juanpa Claret, Gerard Roig",
+      "price": "Entrada gratuïta",
+      "description": "Després dels torrons, festa al carrer: obren a les 18h, rumba en directe amb DCALLE a les 19h i DJ set de Juanpa Claret i Gerard Roig. Servei de bar i regals, tot a l'aire lliure.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-22-00-bw-tonight-black-and-white-platja-d-aro",
+      "title": "BW Tonight: nit del Grinch",
+      "date": "2026-12-23",
+      "venue": "Black & White",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/blackandwhite_platjadaro/",
+      "source_label": "@blackandwhite_platjadaro (story 23/12)",
+      "start_time": "22:00",
+      "end_time": "03:00",
+      "price": "Fins a les 00h, ensenyant el flyer: copa 6 € i gerra 10 €",
+      "description": "Dimecres de 22h a 03h al Black & White, amb la «gerra Grinch» a 10 € tota la nit.",
       "status": "confirmed",
       "checked_on": "2026-12-23"
     }
