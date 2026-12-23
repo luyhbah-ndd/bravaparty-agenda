@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T16:16:50Z",
+  "updated_at": "2026-12-23T16:17:59Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -17196,6 +17196,35 @@
       "source_url": "https://www.instagram.com/santacristina_aj/",
       "source_label": "@santacristina_aj (story 23/12)",
       "description": "Xerrada sobre valsos a càrrec d'Albert Ferrer Flamarich. Activitat gratuïta.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-19-00-lectura-poema-de-nadal-sagarra-castello-d-empuries",
+      "title": "Lectura del «Poema de Nadal» de Josep M. de Sagarra",
+      "date": "2026-12-23",
+      "start_time": "19:00",
+      "venue": "Capella del Convent de Santa Clara",
+      "municipality": "Castelló d'Empúries",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/aj_castellodempuries/",
+      "source_label": "@aj_castellodempuries (story 22/12)",
+      "description": "Lectura a càrrec del Grup de Teatre Esplais i l'Associació Cultural El Salner, amb acompanyament musical de Raül Marc Portell i la col·laboració d'Elena Timón. Organitza la Biblioteca Ramon Bordas i Estragués.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-17-00-tio-gegant-fira-de-nadal-lloret-de-mar",
+      "title": "Tió gegant a la Fira de Nadal",
+      "date": "2026-12-23",
+      "start_time": "17:00",
+      "end_time": "20:00",
+      "venue": "Espai infantil de la Fira de Nadal (passeig marítim)",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/ajuntlloret/",
+      "source_label": "@ajuntlloret (story 23/12)",
+      "description": "Tió gegant per a la mainada, de 17h a 20h, a l'espai infantil de la Fira de Nadal.",
       "status": "confirmed",
       "checked_on": "2026-12-23"
     }
