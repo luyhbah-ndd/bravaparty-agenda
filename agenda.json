@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T17:57:41Z",
+  "updated_at": "2026-12-23T18:31:09Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -9721,18 +9721,18 @@
       "venue": "Mala Vida",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/stories/arionpda/",
-      "source_label": "@malavida_platjadaro via @arionpda",
+      "source_url": "https://www.instagram.com/p/DhTOgKgqELd/",
+      "source_label": "@malavida_platjadaro",
       "id": "2026-12-24-nit-nadals-de-mala-vida-pau-viaro-platja-d-aro",
-      "title": "Els Nadals de Mala Vida: Deejay Pau Viaro",
+      "title": "Els Nadals de Mala Vida: Deejay Pau Vilaro",
       "date": "2026-12-24",
-      "time_label": "Nit",
       "artists": [
-        "Deejay Pau Viaro"
+        "Deejay Pau Vilaro"
       ],
-      "description": "Sessió de tarda a les 18 h i de nit a les 22 h.",
+      "description": "Reserves de zona privada per WhatsApp 651 840 498.",
       "status": "confirmed",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-23",
+      "start_time": "23:30"
     },
     {
       "id": "2026-12-24-nit-revival-party-sala-mariscal-lestartit",
@@ -10518,18 +10518,18 @@
       "venue": "Mala Vida",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/stories/arionpda/",
-      "source_label": "@malavida_platjadaro via @arionpda",
+      "source_url": "https://www.instagram.com/p/DhTOgKgqELd/",
+      "source_label": "@malavida_platjadaro",
       "id": "2026-12-25-nit-nadals-de-mala-vida-tito-pianas-platja-d-aro",
-      "title": "Els Nadals de Mala Vida: Deejay Tito Pianas",
+      "title": "Els Nadals de Mala Vida: Deejay Tito Planas",
       "date": "2026-12-25",
-      "time_label": "Nit",
       "artists": [
-        "Deejay Tito Pianas"
+        "Deejay Tito Planas"
       ],
-      "description": "Sessió de tarda a les 18 h i de nit a les 22 h.",
+      "description": "Reserves de zona privada per WhatsApp 651 840 498.",
       "status": "confirmed",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-23",
+      "start_time": "23:30"
     },
     {
       "id": "2026-12-26-nit-haus-of-beat-el-club-girona",
@@ -10675,18 +10675,18 @@
       "venue": "Mala Vida",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/stories/arionpda/",
-      "source_label": "@malavida_platjadaro via @arionpda",
+      "source_url": "https://www.instagram.com/p/DhTOgKgqELd/",
+      "source_label": "@malavida_platjadaro",
       "id": "2026-12-26-18-00-tardeo-remix-mala-vida-platja-d-aro",
-      "title": "Tardeo Remix: Mike Platinas vs. Tito Pianas",
+      "title": "Tardeo Remix: Mike Platinas vs. Tito Planas",
       "date": "2026-12-26",
       "start_time": "18:00",
       "artists": [
         "Mike Platinas",
-        "Tito Pianas"
+        "Tito Planas"
       ],
       "status": "confirmed",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-23"
     },
     {
       "status": "confirmed",
@@ -11082,17 +11082,18 @@
       "venue": "Mala Vida",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/stories/arionpda/",
-      "source_label": "@malavida_platjadaro via @arionpda",
+      "source_url": "https://www.instagram.com/p/DhTOgKgqELd/",
+      "source_label": "@malavida_platjadaro",
       "id": "2026-12-26-22-00-marc-dunjo-mala-vida-platja-d-aro",
       "title": "Sessió de nit amb Deejay Marc Dunjo",
       "date": "2026-12-26",
-      "start_time": "22:00",
+      "start_time": "23:30",
       "artists": [
         "Deejay Marc Dunjo"
       ],
       "status": "confirmed",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-23",
+      "description": "Reserves de zona privada per WhatsApp 651 840 498."
     },
     {
       "id": "2026-12-26-22-00-festa-de-nadal-sala-mariscal-lestartit",
@@ -11381,13 +11382,13 @@
       "venue": "Casa Club",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/stories/casaclubpda/",
-      "source_label": "Story @casaclubpda",
+      "source_url": "https://www.instagram.com/casaclubpda/",
+      "source_label": "@casaclubpda",
       "id": "2026-12-26-nit-casa-club-platja-d-aro",
-      "title": "Nit de Sant Esteve a Casa Club",
+      "title": "Casoplón: nit de Sant Esteve a Casa Club",
       "date": "2026-12-26",
       "status": "confirmed",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-23",
       "time_label": "Nit"
     },
     {
@@ -12968,15 +12969,16 @@
       "venue": "Casa Club",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/stories/casaclubpda/",
-      "source_label": "Story @casaclubpda",
+      "source_url": "https://www.instagram.com/p/Dg-iUgEIVWE/",
+      "source_label": "@casaclubpda",
       "id": "2026-12-31-nit-casa-club-cap-d-any-platja-d-aro",
       "title": "Cap d'Any a Casa Club",
       "date": "2026-12-31",
       "description": "També amb el Pack Tam + Casa Club del TamTam (30 €, venda anticipada).",
       "status": "confirmed",
-      "checked_on": "2026-12-18",
-      "time_label": "Nit"
+      "checked_on": "2026-12-23",
+      "start_time": "01:00",
+      "end_time": "07:00"
     },
     {
       "id": "2026-12-31-nit-cap-d-any-don-quijote-platja-d-aro",
@@ -13091,21 +13093,21 @@
     },
     {
       "id": "2027-01-01-00-00-cap-d-any-mala-vida-platja-d-aro",
-      "title": "La nit màgica de Cap d'Any amb Deejay Pau Viaro",
+      "title": "La nit màgica de Cap d'Any amb Deejay Pau Vilaro",
       "date": "2027-01-01",
       "start_time": "00:00",
       "venue": "Mala Vida",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
       "artists": [
-        "Deejay Pau Viaro"
+        "Deejay Pau Vilaro"
       ],
       "price": "Entrada lliure (consumició obligatòria)",
       "description": "Nit del 31. Obren a les 00:00. +25. Reserva de taules privé per WhatsApp 621 040 488.",
       "source_url": "https://www.instagram.com/stories/arionpda/",
       "source_label": "@malavida_platjadaro via @arionpda",
       "status": "confirmed",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-23"
     },
     {
       "status": "confirmed",
