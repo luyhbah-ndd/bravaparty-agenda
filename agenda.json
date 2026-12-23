@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T10:18:30Z",
+  "updated_at": "2026-12-23T10:20:23Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -9130,6 +9130,38 @@
       "checked_on": "2026-12-20"
     },
     {
+      "venue": "Kandinsky Lounge Club",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/DgnKlMaMDo7/",
+      "source_label": "@kandinskyloungeclub",
+      "id": "2026-12-24-nit-navidad-crossover-kandinsky-figueres",
+      "title": "Navidad Crossover",
+      "date": "2026-12-24",
+      "artists": [
+        "DJ Virus",
+        "DJ Adams"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "start_time": "00:00"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "venue": "Grand Café Latino",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "source_label": "@grandcafelatino",
+      "source_url": "https://www.instagram.com/p/DhMX3ftIvNE/",
+      "id": "2026-12-24-00-30-nit-de-nadal-grand-cafe-latino",
+      "title": "Nit de Nadal a Grand Café Latino",
+      "date": "2026-12-24",
+      "start_time": "00:30",
+      "end_time": "04:00",
+      "description": "Ritmes llatins després del sopar de Nadal."
+    },
+    {
       "venue": "Zsa Zsa",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
@@ -9415,23 +9447,6 @@
       "source_label": "lloret.cat",
       "checked_on": "2026-12-06",
       "time_label": "11–12 h i 16–19 h · 24 i 31/12 11–13 i 16–18 h · 25/12 i 1/1 11–13 h (fins al 6/1)"
-    },
-    {
-      "venue": "Kandinsky Lounge Club",
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "source_url": "https://www.instagram.com/p/DgnKlMaMDo7/",
-      "source_label": "@kandinskyloungeclub",
-      "time_label": "Nit",
-      "id": "2026-12-24-nit-navidad-crossover-kandinsky-figueres",
-      "title": "Navidad Crossover",
-      "date": "2026-12-24",
-      "artists": [
-        "DJ Virus",
-        "DJ Adams"
-      ],
-      "status": "confirmed",
-      "checked_on": "2026-12-07"
     },
     {
       "venue": "Mala Vida",
@@ -9930,6 +9945,21 @@
       "checked_on": "2026-12-03",
       "start_time": "22:00",
       "description": "Entrades a sunsetjazzclub.com"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "venue": "Grand Café Latino",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "source_label": "@grandcafelatino",
+      "source_url": "https://www.instagram.com/p/DhMX3ftIvNE/",
+      "id": "2026-12-25-23-00-nadal-grand-cafe-latino",
+      "title": "Nadal a Grand Café Latino",
+      "date": "2026-12-25",
+      "start_time": "23:00",
+      "end_time": "03:00",
+      "description": "Nit de Nadal a ritme llatí."
     },
     {
       "venue": "El Federal Cafè – Sala Epik",
@@ -10632,6 +10662,25 @@
       "checked_on": "2026-12-23"
     },
     {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "id": "2026-12-26-22-00-la-gran-nit-vol-2-pub-l-antic-l-escala",
+      "title": "La Gran Nit Vol. 2: Aitor Palazuelo + Cosmik",
+      "date": "2026-12-26",
+      "start_time": "22:00",
+      "venue": "Pub L'Antic (C/ de la Torre, 58)",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "Aitor Palazuelo",
+        "Cosmik"
+      ],
+      "price": "Entrada lliure",
+      "description": "Concert en directe d'Aitor Palazuelo a les 22.30 h i, després, sessió de Cosmik.",
+      "source_label": "@pub_lantic",
+      "source_url": "https://www.instagram.com/p/DhQgoemIdlq/"
+    },
+    {
       "id": "2026-12-26-23-00-reggaeton-origen-sant-esteve-millennium-sils",
       "title": "Reggaeton Origen · Especial Sant Esteve",
       "date": "2026-12-26",
@@ -10676,6 +10725,21 @@
       "source_label": "@capdecreusclub (Can Shelabi)",
       "status": "confirmed",
       "checked_on": "2026-12-23"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "venue": "Grand Café Latino",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "source_label": "@grandcafelatino",
+      "source_url": "https://www.instagram.com/p/DhMX3ftIvNE/",
+      "id": "2026-12-26-23-00-sant-esteve-grand-cafe-latino",
+      "title": "Sant Esteve a Grand Café Latino",
+      "date": "2026-12-26",
+      "start_time": "23:00",
+      "end_time": "03:00",
+      "description": "Festa llatina per tancar el cap de setmana de Nadal."
     },
     {
       "venue": "Kandinsky Lounge Club",
@@ -13807,9 +13871,8 @@
       "venue": "La Mirona",
       "municipality": "Salt",
       "comarca": "Gironès",
-      "time_label": "Nit",
-      "source_url": "https://www.lamirona.cat/",
-      "source_label": "lamirona.cat",
+      "source_url": "https://www.instagram.com/p/DhIdLkYoQGB/",
+      "source_label": "@salalamirona",
       "id": "2027-01-08-nit-born-to-band-tribut-a-bruce-springsteen-salt",
       "title": "Born to Band, tribut a Bruce Springsteen",
       "date": "2027-01-08",
@@ -13817,7 +13880,9 @@
         "Born to Band"
       ],
       "status": "confirmed",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-23",
+      "start_time": "22:00",
+      "price": "20 € anticipada · 25 € taquilla"
     },
     {
       "municipality": "Sant Feliu de Guíxols",
