@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T11:05:00Z",
+  "updated_at": "2026-12-23T10:15:08Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -9480,21 +9480,6 @@
       "checked_on": "2026-12-18"
     },
     {
-      "id": "2026-12-24-nit-nit-de-nadal-ona-discoteca-lescala",
-      "title": "Nit de Nadal a Ona Discoteca",
-      "date": "2026-12-24",
-      "start_time": null,
-      "time_label": "Nit",
-      "venue": "Ona Discoteca (C/ Torroella de Montgrí, 19)",
-      "municipality": "L'Escala",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "description": "La Nit de Nadal es balla: bona música i festa després del sopar. Tres ambients.",
-      "source_url": "https://www.instagram.com/p/DhFmCqWBNpf/",
-      "source_label": "@ona_discoteca",
-      "checked_on": "2026-12-18"
-    },
-    {
       "venue": "Blitz Disco (Av. de la Farga, 75)",
       "municipality": "Banyoles",
       "comarca": "Pla de l'Estany",
@@ -12226,20 +12211,6 @@
       "checked_on": "2026-12-10"
     },
     {
-      "id": "2026-12-31-nit-rewind-to-remember-el-club-girona",
-      "title": "Rewind to Remember: Cap d'Any a El Club",
-      "date": "2026-12-31",
-      "time_label": "Nit",
-      "venue": "El Club (sala de dalt de Platea)",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "status": "confirmed",
-      "description": "Cap d'Any que mira enrere: una nit per tornar als sons que recordem.",
-      "source_url": "https://www.instagram.com/p/Dg8J6OtBqhf/",
-      "source_label": "@elclubgirona",
-      "checked_on": "2026-12-17"
-    },
-    {
       "id": "2026-12-31-nit-revival-party-sala-mariscal-lestartit",
       "title": "Revival Party",
       "date": "2026-12-31",
@@ -12514,24 +12485,6 @@
       "start_time": "01:00",
       "end_time": "07:30",
       "description": "Nit de Cap d'Any (31/12) amb tres sales: Main Room (Cosmik, DJ Carrasco, Jonbeat), Terrassa Makina Legends (Pastis, DJ Nau, Lia Jensen) i Ujan's Room de salsa i animació (Douglas, DJ Adam). Directe d'Oskar Sax i Aitor Palazuelo, foc, percussió LED i Good Morning Session per tancar. +18."
-    },
-    {
-      "id": "2027-01-01-01-30-fiesta-ano-nuevo-ona-discoteca-lescala",
-      "title": "Fiesta de Año Nuevo amb B. Marshall",
-      "date": "2027-01-01",
-      "start_time": "01:30",
-      "venue": "Ona Discoteca (C/ Torroella de Montgrí, 19)",
-      "municipality": "L'Escala",
-      "comarca": "Alt Empordà",
-      "artists": [
-        "B. Marshall"
-      ],
-      "price": "12 € amb consumició",
-      "status": "confirmed",
-      "description": "Nit de Cap d'Any (31/12): després de les campanades, festa fins a l'hora que calgui amb B. Marshall a la cabina.",
-      "source_url": "https://www.instagram.com/p/DhFmeWQhDGr/",
-      "source_label": "@ona_discoteca",
-      "checked_on": "2026-12-18"
     },
     {
       "municipality": "Palafrugell",
@@ -12832,7 +12785,7 @@
     },
     {
       "id": "2027-01-01-nit-new-year-s-eve-a-el-club-el-club-girona",
-      "title": "New Year's Eve a El Club",
+      "title": "New Year's Eve a El Club: Rewind to Remember",
       "date": "2027-01-01",
       "time_label": "Després de les campanades",
       "venue": "El Club (sala de dalt de Platea)",
@@ -12841,9 +12794,9 @@
       "status": "confirmed",
       "price": "Gratis per llista abans de la 1:30",
       "description": "Programació de desembre de la sala de dalt de Platea (techno i electrònica). Line-up per anunciar.",
-      "source_url": "https://www.instagram.com/p/DgiU5PiqcpQ/",
+      "source_url": "https://www.instagram.com/p/Dg8J6OtBqhf/",
       "source_label": "@elclubgirona",
-      "checked_on": "2026-12-04"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "2027-01-01-nit-cap-d-any-tamtam-dance-bar-platja-d-aro",
@@ -12858,6 +12811,22 @@
       "source_label": "@tamtambar (story via @arionpda)",
       "status": "confirmed",
       "checked_on": "2026-12-18"
+    },
+    {
+      "venue": "BeOut",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_label": "@beoutdisco",
+      "checked_on": "2026-12-23",
+      "start_time": null,
+      "id": "2027-01-01-nit-cap-d-any-beout-platja-d-aro",
+      "title": "Cap d'Any BeOut",
+      "date": "2027-01-01",
+      "time_label": "Després de les campanades",
+      "price": "Entrada amb 2 consumicions, cotilló i esmorzar; anticipades a la venda",
+      "description": "Nit del 31/12 amb dos ambients (Sala IN i Terrassa climatitzada) i busos des de diversos punts de Catalunya.",
+      "source_url": "https://www.instagram.com/p/Dfcy5-vMw_V/"
     },
     {
       "venue": "Zsa Zsa Discotheque",
@@ -14016,6 +13985,25 @@
       ],
       "status": "confirmed",
       "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "BeOut",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_label": "@beoutdisco",
+      "checked_on": "2026-12-23",
+      "start_time": null,
+      "id": "2027-01-22-nit-ele-a-el-dominio-beout-platja-d-aro",
+      "title": "Ele A El Dominio",
+      "date": "2027-01-22",
+      "time_label": "Nit",
+      "artists": [
+        "Ele A El Dominio"
+      ],
+      "price": "Anticipades a la venda; també a taquilla",
+      "description": "Trap llatí i reggaeton directe de Puerto Rico. Dos espais: Sala IN i Terrassa climatitzada.",
+      "source_url": "https://www.instagram.com/p/DhLf9m6giCu/"
     },
     {
       "municipality": "Sant Feliu de Guíxols",
