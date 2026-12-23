@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T15:06:00Z",
+  "updated_at": "2026-12-23T15:35:33Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -9318,6 +9318,24 @@
       "status": "confirmed"
     },
     {
+      "id": "2026-12-24-nit-nit-de-nadal-de-lolita-s-lloret-de-mar",
+      "title": "Nit de Nadal de Lolita's",
+      "date": "2026-12-24",
+      "start_time": "00:30",
+      "end_time": "03:30",
+      "venue": "La Carpa Lloret de Mar",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "artists": [
+        "Dani VM"
+      ],
+      "description": "Festa LOLITXMAS de Nit de Nadal. +25. Entrades al web.",
+      "source_url": "https://www.instagram.com/p/DhS6rschWlz/",
+      "source_label": "@lolitascostabrava",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
       "venue": "Zsa Zsa",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
@@ -9605,24 +9623,6 @@
         "Oliu"
       ],
       "description": "Housete per Nadal, des de les 23:30 fins tard."
-    },
-    {
-      "id": "2026-12-24-nit-nit-de-nadal-de-lolita-s-lloret-de-mar",
-      "title": "Nit de Nadal de Lolita's",
-      "date": "2026-12-24",
-      "start_time": "23:30",
-      "end_time": "03:00",
-      "venue": "La Carpa Lloret de Mar",
-      "municipality": "Lloret de Mar",
-      "comarca": "Selva",
-      "artists": [
-        "Dani VM"
-      ],
-      "description": "Festa LOLITXMAS de Nit de Nadal. +25. Entrades al web.",
-      "source_url": "https://www.instagram.com/p/DhFnDl9hNxy/",
-      "source_label": "@lolitascostabrava",
-      "status": "confirmed",
-      "checked_on": "2026-12-23"
     },
     {
       "venue": "La Sonora (Ronda Sud, 17)",
