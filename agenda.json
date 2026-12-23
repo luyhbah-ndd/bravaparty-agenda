@@ -15809,9 +15809,9 @@
       "source_label": "@cerveseria.barrivell",
       "checked_on": "2026-12-23",
       "price": "Accés gratuït",
-      "description": "De la Catedral a La Cerve: bona música i bons preus.",
+      "description": "Nit de Cap d'Any de 00:30 a 04:00, DJ Top Hits. De la Catedral a La Cerve: bona música i bons preus.",
       "status": "confirmed",
-      "time_label": "Nit"
+      "start_time": "00:30"
     },
     {
       "id": "2026-12-24-00-30-nit-de-nadal-el-metro-palafrugell",
