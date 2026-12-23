@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T17:30:26Z",
+  "updated_at": "2026-12-23T17:42:13Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -13348,7 +13348,7 @@
       "status": "confirmed",
       "source_url": "https://site.fourvenues.com/ca/discoteca-passarella/events/cap-dany-2027-31-12-20261-50JW",
       "source_label": "Fourvenues · Passarel·la",
-      "checked_on": "2026-12-18",
+      "checked_on": "2026-12-23",
       "artists": [
         "Cosmik",
         "DJ Carrasco",
@@ -13361,7 +13361,7 @@
         "Oskar Sax",
         "Aitor Palazuelo"
       ],
-      "price": "Entrada + 2 consumicions des de 45 €; reservats VIP des de 250 €",
+      "price": "Third release: 40 € amb 2 consumicions (últimes entrades)",
       "start_time": "01:00",
       "end_time": "07:30",
       "description": "Nit de Cap d'Any (31/12) amb tres sales: Main Room (Cosmik, DJ Carrasco, Jonbeat), Terrassa Makina Legends (Pastis, DJ Nau, Lia Jensen) i Ujan's Room de salsa i animació (Douglas, DJ Adam). Directe d'Oskar Sax i Aitor Palazuelo, foc, percussió LED i Good Morning Session per tancar. +18."
@@ -17314,6 +17314,21 @@
       "source_label": "@activitats_baixemporda (story 23/12)",
       "artists": "Joel DJ",
       "description": "Primer aniversari de l'Atelier de Canela Fina: a les 12h, presentació del projecte Ginebra Sa Tuna i còctel de benvinguda; de 13h a 16h, tapes i sessió de free jazz en vinil amb Joel DJ.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-23-00-noche-latina-pub-l-antic-l-escala",
+      "title": "Noche Latina a L'Antic",
+      "date": "2026-12-23",
+      "start_time": "23:00",
+      "end_time": "03:00",
+      "venue": "Pub L'Antic (C/ de la Torre, 58)",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/pub_lantic/",
+      "source_label": "@pub_lantic (story 23/12)",
+      "description": "Dimecres llatí de 23h a 03h: reggaeton, salsa, bachata, merengue i èxits comercials.",
       "status": "confirmed",
       "checked_on": "2026-12-23"
     }
