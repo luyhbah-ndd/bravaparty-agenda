@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T16:17:59Z",
+  "updated_at": "2026-12-23T16:19:08Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -17225,6 +17225,62 @@
       "source_url": "https://www.instagram.com/ajuntlloret/",
       "source_label": "@ajuntlloret (story 23/12)",
       "description": "Tió gegant per a la mainada, de 17h a 20h, a l'espai infantil de la Fira de Nadal.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-27-dia-parc-infantil-de-nadal-nau-dels-50-metres-palamos",
+      "title": "Parc Infantil de Nadal de Palamós",
+      "date": "2026-12-27",
+      "time_label": "Dia",
+      "venue": "Nau dels 50 metres",
+      "municipality": "Palamós",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/ajuntamentdepalamosisantjoan/",
+      "source_label": "@ajuntamentdepalamosisantjoan (story 23/12)",
+      "description": "Parc infantil amb jocs, inflables i activitats nadalenques per a infants de 0 a 12 anys, del 27 al 30 de desembre. Horari per confirmar.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-28-dia-parc-infantil-de-nadal-nau-dels-50-metres-palamos",
+      "title": "Parc Infantil de Nadal de Palamós",
+      "date": "2026-12-28",
+      "time_label": "Dia",
+      "venue": "Nau dels 50 metres",
+      "municipality": "Palamós",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/ajuntamentdepalamosisantjoan/",
+      "source_label": "@ajuntamentdepalamosisantjoan (story 23/12)",
+      "description": "Parc infantil amb jocs, inflables i activitats nadalenques per a infants de 0 a 12 anys, del 27 al 30 de desembre. Horari per confirmar.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-29-dia-parc-infantil-de-nadal-nau-dels-50-metres-palamos",
+      "title": "Parc Infantil de Nadal de Palamós",
+      "date": "2026-12-29",
+      "time_label": "Dia",
+      "venue": "Nau dels 50 metres",
+      "municipality": "Palamós",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/ajuntamentdepalamosisantjoan/",
+      "source_label": "@ajuntamentdepalamosisantjoan (story 23/12)",
+      "description": "Parc infantil amb jocs, inflables i activitats nadalenques per a infants de 0 a 12 anys, del 27 al 30 de desembre. Horari per confirmar.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-30-dia-parc-infantil-de-nadal-nau-dels-50-metres-palamos",
+      "title": "Parc Infantil de Nadal de Palamós",
+      "date": "2026-12-30",
+      "time_label": "Dia",
+      "venue": "Nau dels 50 metres",
+      "municipality": "Palamós",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/ajuntamentdepalamosisantjoan/",
+      "source_label": "@ajuntamentdepalamosisantjoan (story 23/12)",
+      "description": "Parc infantil amb jocs, inflables i activitats nadalenques per a infants de 0 a 12 anys, del 27 al 30 de desembre. Horari per confirmar.",
       "status": "confirmed",
       "checked_on": "2026-12-23"
     }
