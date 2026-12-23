@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T09:55:08Z",
+  "updated_at": "2026-12-23T10:20:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -6719,6 +6719,20 @@
       "description": "Portes a les 23:15 i concert a mitjanit. Últimes entrades a lamirona.cat. Furgoneta de menjar de Monkey Burger des de l'obertura."
     },
     {
+      "venue": "Platea",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/stories/platea_girona/",
+      "source_label": "Story @platea_girona",
+      "id": "2026-12-18-00-30-sopars-empresa-platea-girona",
+      "title": "On acabar la nit del sopar d'empresa",
+      "date": "2026-12-18",
+      "start_time": "00:30",
+      "description": "Fins tard. Entrades a plateagirona.cat.",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "2026-12-18-nit-festa-dels-petats-zsa-zsa-platja-d-aro",
       "title": "Red Xmas + Primera festa dels Petats",
       "date": "2026-12-18",
@@ -6966,6 +6980,24 @@
         "DJ Pitu PB",
         "DJ NVDER"
       ]
+    },
+    {
+      "id": "2026-12-18-nit-dj-patio-six-nine-club-girona",
+      "title": "DJ Patio en directe",
+      "date": "2026-12-18",
+      "venue": "Six Nine Club",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "DJ Patio"
+      ],
+      "source_url": "https://www.instagram.com/p/DhD9AqAkRyS/",
+      "source_label": "@djpatiomusic",
+      "status": "confirmed",
+      "checked_on": "2026-12-18",
+      "start_time": "23:30",
+      "price": "15 primeres entrades 5 €, 20 següents 10 €, després 20 € (amb consumició)",
+      "description": "Reserves al 649 660 162. C/ Miquel Blay, Girona."
     },
     {
       "id": "2026-12-18-23-55-big-bang-daphna-roval-origen-girona",
@@ -7225,24 +7257,6 @@
       "time_label": "Tancat 24, 25, 26 i 31/12 i 1 i 6/1 (fins al 7/1)"
     },
     {
-      "id": "2026-12-18-nit-dj-patio-six-nine-club-girona",
-      "title": "DJ Patio en directe",
-      "date": "2026-12-18",
-      "venue": "Six Nine Club",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "artists": [
-        "DJ Patio"
-      ],
-      "source_url": "https://www.instagram.com/p/DhD9AqAkRyS/",
-      "source_label": "@djpatiomusic",
-      "status": "confirmed",
-      "checked_on": "2026-12-18",
-      "start_time": "23:30",
-      "price": "15 primeres entrades 5 €, 20 següents 10 €, després 20 € (amb consumició)",
-      "description": "Reserves al 649 660 162. C/ Miquel Blay, Girona."
-    },
-    {
       "id": "2026-12-18-nit-dj-kiddlein-different-pub-empuriabrava",
       "title": "Divendres amb DJ Kiddlein",
       "date": "2026-12-18",
@@ -7345,6 +7359,24 @@
       "start_time": "00:30",
       "end_time": "06:00",
       "price": "Gratis fins a les 02:00 amb la samarreta de La Mirona"
+    },
+    {
+      "venue": "Platea",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/stories/platea_girona/",
+      "source_label": "Story @platea_girona",
+      "id": "2026-12-19-00-30-la-santa-casa-adco-brunz-platea-girona",
+      "title": "La Santa Casa: Adco & Brunz",
+      "date": "2026-12-19",
+      "start_time": "00:30",
+      "artists": [
+        "Adco",
+        "Brunz"
+      ],
+      "description": "Fins tard. Entrades i reserves VIP a plateagirona.com.",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
     },
     {
       "id": "2026-12-19-nit-desmayo-xmas-platja-d-aro",
@@ -7482,6 +7514,20 @@
       "source_label": "@activitats_baixemporda",
       "status": "confirmed",
       "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2026-12-19-dia-mercat-de-nadal-palamos",
+      "title": "Mercat de Nadal",
+      "date": "2026-12-19",
+      "venue": "Centre",
+      "municipality": "Palamós",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DgZplU5xFW2/",
+      "source_label": "@visitpalamos",
+      "checked_on": "2026-12-03",
+      "start_time": "11:00",
+      "description": "Passeig del Mar i Jardins 1 d'Octubre, d'11 a 21 h. Tallers BAM BAM per a nens (11-14 h i 16:30-19 h). Escudella de Palamós per tastar."
     },
     {
       "id": "2026-12-19-11-30-xocolatada-storytelling-i-visita-d-en-sa-palafrugell",
@@ -8158,20 +8204,6 @@
       "time_label": "Nit"
     },
     {
-      "id": "2026-12-19-dia-mercat-de-nadal-palamos",
-      "title": "Mercat de Nadal",
-      "date": "2026-12-19",
-      "venue": "Centre",
-      "municipality": "Palamós",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DgZplU5xFW2/",
-      "source_label": "@visitpalamos",
-      "checked_on": "2026-12-03",
-      "start_time": "11:00",
-      "description": "Passeig del Mar i Jardins 1 d'Octubre, d'11 a 21 h. Tallers BAM BAM per a nens (11-14 h i 16:30-19 h). Escudella de Palamós per tastar."
-    },
-    {
       "id": "2026-12-19-nit-pump-n-trip-el-club-girona",
       "title": "Pump N' Trip",
       "date": "2026-12-19",
@@ -8344,6 +8376,20 @@
       "checked_on": "2026-12-11",
       "description": "D'11 a 13 h i de 15 a 19 h.",
       "price": "Gratuït"
+    },
+    {
+      "id": "2026-12-20-dia-mercat-de-nadal-palamos",
+      "title": "Mercat de Nadal",
+      "date": "2026-12-20",
+      "venue": "Centre",
+      "municipality": "Palamós",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DgZplU5xFW2/",
+      "source_label": "@visitpalamos",
+      "checked_on": "2026-12-03",
+      "start_time": "11:00",
+      "description": "Passeig del Mar i Jardins 1 d'Octubre, d'11 a 20 h. Tallers BAM BAM (taller de ceràmica)."
     },
     {
       "municipality": "Palafrugell",
@@ -8739,20 +8785,6 @@
       "description": "Entrades a sunsetjazzclub.com"
     },
     {
-      "id": "2026-12-20-dia-mercat-de-nadal-palamos",
-      "title": "Mercat de Nadal",
-      "date": "2026-12-20",
-      "venue": "Centre",
-      "municipality": "Palamós",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DgZplU5xFW2/",
-      "source_label": "@visitpalamos",
-      "checked_on": "2026-12-03",
-      "start_time": "11:00",
-      "description": "Passeig del Mar i Jardins 1 d'Octubre, d'11 a 20 h. Tallers BAM BAM (taller de ceràmica)."
-    },
-    {
       "id": "2026-12-20-00-00-exposicio-de-diorames-viladamat",
       "title": "Exposició de diorames",
       "date": "2026-12-20",
@@ -8933,6 +8965,20 @@
       "checked_on": "2026-12-17"
     },
     {
+      "id": "2026-12-23-10-30-crea-el-teu-personatge-de-nadal-girona",
+      "title": "Crea el teu personatge de Nadal",
+      "date": "2026-12-23",
+      "start_time": "10:30",
+      "venue": "Casa de Cultura",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "description": "Taller infantil de Nadal.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhLwyC2Eo9g/",
+      "source_label": "@gironacultura",
+      "checked_on": "2026-12-20"
+    },
+    {
       "id": "2026-12-23-11-30-cercavila-amb-swing-engine-dance-quartet-palafrugell",
       "title": "Cercavila amb Swing Engine Dance Quartet",
       "date": "2026-12-23",
@@ -8944,6 +8990,20 @@
       "source_label": "nadal.palafrugell.cat",
       "checked_on": "2026-12-08",
       "start_time": "11:30"
+    },
+    {
+      "id": "2026-12-23-11-30-de-bracet-girona",
+      "title": "De bracet",
+      "date": "2026-12-23",
+      "start_time": "11:30",
+      "venue": "Casa de Cultura",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "description": "Activitat infantil i familiar de Nadal.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhLwyC2Eo9g/",
+      "source_label": "@gironacultura",
+      "checked_on": "2026-12-20"
     },
     {
       "id": "2026-12-23-15-30-42e-parc-infantil-i-juvenil-de-nadal-lle-girona",
@@ -9028,6 +9088,48 @@
       "start_time": "18:00"
     },
     {
+      "id": "2026-12-23-18-00-l-aldea-del-sol-girona",
+      "title": "L'aldea del Sol",
+      "date": "2026-12-23",
+      "start_time": "18:00",
+      "venue": "CaixaForum Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "description": "Activitat infantil i familiar de Nadal.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhLwyC2Eo9g/",
+      "source_label": "@gironacultura",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "2026-12-23-18-00-magia-amb-pere-rafart-girona",
+      "title": "Màgia amb Pere Rafart",
+      "date": "2026-12-23",
+      "start_time": "18:00",
+      "venue": "Carrers de Tomàs Mieres i Santa Eugènia (prop de la pl. Joan Brossa)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "description": "Màgia de carrer per a tota la família.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhLwyC2Eo9g/",
+      "source_label": "@gironacultura",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "2026-12-24-00-00-nit-de-nadal-a-different-pub-castello-d-empuries",
+      "title": "Nit de Nadal a Different Pub",
+      "date": "2026-12-24",
+      "start_time": "00:00",
+      "venue": "Different Pub",
+      "municipality": "Castelló d'Empúries",
+      "comarca": "Alt Empordà",
+      "description": "Festa de Nit de Nadal a Empuriabrava, a partir de les 00:00 (matinada del 25).",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhLZaC4Blmv/",
+      "source_label": "@differentempuriabrava",
+      "checked_on": "2026-12-20"
+    },
+    {
       "venue": "Zsa Zsa",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
@@ -9042,6 +9144,55 @@
       "description": "Entrada prioritària amb anticipada fins a les 01:30.",
       "status": "confirmed",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2026-12-25-01-30-lapaca-nadal-rowsi-didixx-sala-del-cel-girona",
+      "title": "LaPaca Nadal: Yusket (Rowsi & Didixx presenten)",
+      "date": "2026-12-24",
+      "venue": "Sala del Cel",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/stories/saladelcelgirona/",
+      "source_label": "Story @saladelcelgirona",
+      "checked_on": "2026-12-18",
+      "start_time": "01:00",
+      "description": "Nit de Nadal (24 a 25/12). Entrades a NoCashMarket.com.",
+      "artists": [
+        "Yusket"
+      ]
+    },
+    {
+      "venue": "ONA Discoteca",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "source_label": "@ona_discoteca",
+      "id": "2026-12-24-02-30-merry-christmas-ona-lescala",
+      "title": "Merry Christmas amb B. Marshall",
+      "date": "2026-12-24",
+      "start_time": "02:30",
+      "artists": [
+        "B. Marshall"
+      ],
+      "price": "Entrada gratuïta tota la nit",
+      "description": "Reggaeton, bachata, dembow i hits. Sorteig de mesa VIP (ampolla + refrescos). C/ Torroella de Montgrí 19.",
+      "source_url": "https://www.instagram.com/p/DhFmCqWBNpf/",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2026-12-24-10-30-la-magia-del-nadal--una-llanterna-i-jose-girona",
+      "title": "La màgia del Nadal, una llanterna i Josep Pla",
+      "date": "2026-12-24",
+      "start_time": "10:30",
+      "venue": "Museu del Cinema",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "description": "Activitat infantil i familiar de Nadal.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhLwyC2Eo9g/",
+      "source_label": "@gironacultura",
+      "checked_on": "2026-12-20"
     },
     {
       "municipality": "Palafrugell",
@@ -9111,6 +9262,20 @@
       "start_time": "19:30"
     },
     {
+      "id": "2026-12-24-23-00-especial-nit-de-nadal-amb-dj-garo-l-escala",
+      "title": "Especial Nit de Nadal amb DJ Garo",
+      "date": "2026-12-24",
+      "start_time": "23:00",
+      "venue": "Pub L'Antic (C/ de la Torre, 58)",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "description": "Després del sopar de Nit de Nadal, festa amb DJ Garo.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhLzF-wIpZE/",
+      "source_label": "@pub_lantic",
+      "checked_on": "2026-12-20"
+    },
+    {
       "id": "2026-12-24-nit-regi-friends-girona",
       "title": "Regi & Friends · Xmas time a La Cerve",
       "date": "2026-12-24",
@@ -9129,6 +9294,24 @@
         "Oliu"
       ],
       "description": "Housete per Nadal, des de les 23:30 fins tard."
+    },
+    {
+      "id": "2026-12-24-nit-nit-de-nadal-de-lolita-s-lloret-de-mar",
+      "title": "Nit de Nadal de Lolita's",
+      "date": "2026-12-24",
+      "start_time": "23:30",
+      "end_time": "03:00",
+      "venue": "La Carpa Lloret de Mar",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "artists": [
+        "Dani VM"
+      ],
+      "description": "Festa LOLITXMAS de Nit de Nadal. +25. Entrades al web.",
+      "source_url": "https://www.instagram.com/p/DhFnDl9hNxy/",
+      "source_label": "@lolitascostabrava",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
     },
     {
       "venue": "La Sonora (Ronda Sud, 17)",
@@ -9340,23 +9523,6 @@
       "checked_on": "2026-12-09"
     },
     {
-      "id": "2026-12-25-01-30-lapaca-nadal-rowsi-didixx-sala-del-cel-girona",
-      "title": "LaPaca Nadal: Yusket (Rowsi & Didixx presenten)",
-      "date": "2026-12-24",
-      "venue": "Sala del Cel",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/stories/saladelcelgirona/",
-      "source_label": "Story @saladelcelgirona",
-      "checked_on": "2026-12-18",
-      "start_time": "01:00",
-      "description": "Nit de Nadal (24 a 25/12). Entrades a NoCashMarket.com.",
-      "artists": [
-        "Yusket"
-      ]
-    },
-    {
       "id": "2026-12-25-17-00-sundown-christmas-edition-girona",
       "title": "Sundown Music Fest: Christmas Edition",
       "date": "2026-12-25",
@@ -9444,6 +9610,26 @@
       "source_label": "@festesmajors",
       "status": "confirmed",
       "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2026-12-25-18-00-la-marimorena-lolitas-brisa-sa-caleta-lloret",
+      "title": "La Marimorena: Tardeo de Nadal de Lolita's",
+      "date": "2026-12-25",
+      "start_time": "18:00",
+      "end_time": "00:00",
+      "venue": "Brisa Sa Caleta",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "artists": [
+        "De Rumbers",
+        "Pitu PB"
+      ],
+      "price": "Gratuït amb llista (enllaç a la bio)",
+      "status": "confirmed",
+      "description": "Després del dinar de Nadal, rumba i nadales en directe amb De Rumbers i DJ Pitu PB fins a mitjanit. +25.",
+      "source_url": "https://www.instagram.com/p/DhPr-y-BVNb/",
+      "source_label": "@lolitascostabrava",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "2026-12-25-18-30-pessebre-vivent-macanet-de-la-selva",
@@ -10380,6 +10566,24 @@
       "checked_on": "2026-12-15"
     },
     {
+      "id": "2026-12-26-23-00-carles-ribot-la-gira-impossible-can-shelabi-cadaques",
+      "title": "Carles Ribot: La gira impossible",
+      "date": "2026-12-26",
+      "start_time": "23:00",
+      "venue": "Can Shelabi",
+      "municipality": "Cadaqués",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "Carles Ribot"
+      ],
+      "price": "Entrada lliure",
+      "description": "Concert de Carles Ribot. Presenta Brave Coast (20 anys).",
+      "source_url": "https://www.instagram.com/capdecreusclub/",
+      "source_label": "@capdecreusclub (Can Shelabi)",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
       "id": "2026-12-26-nit-mishima-concert-de-nadal-salt",
       "title": "Mishima: concert de Nadal",
       "date": "2026-12-26",
@@ -10472,21 +10676,31 @@
       "checked_on": "2026-12-18"
     },
     {
-      "id": "2026-12-26-23-00-carles-ribot-la-gira-impossible-can-shelabi-cadaques",
-      "title": "Carles Ribot: La gira impossible",
+      "venue": "Casa Club",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/stories/casaclubpda/",
+      "source_label": "Story @casaclubpda",
+      "id": "2026-12-26-nit-casa-club-platja-d-aro",
+      "title": "Nit de Sant Esteve a Casa Club",
       "date": "2026-12-26",
-      "start_time": "23:00",
-      "venue": "Can Shelabi",
-      "municipality": "Cadaqués",
-      "comarca": "Alt Empordà",
-      "artists": [
-        "Carles Ribot"
-      ],
-      "price": "Entrada lliure",
-      "description": "Concert de Carles Ribot. Presenta Brave Coast (20 anys).",
-      "source_url": "https://www.instagram.com/capdecreusclub/",
-      "source_label": "@capdecreusclub (Can Shelabi)",
       "status": "confirmed",
+      "checked_on": "2026-12-18",
+      "time_label": "Nit"
+    },
+    {
+      "id": "2026-12-26-nit-especial-vacances-nadal-arena-blanes",
+      "title": "Especial vacances de Nadal",
+      "date": "2026-12-26",
+      "start_time": null,
+      "time_label": "Nit",
+      "venue": "Arena Blanes",
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "description": "Dissabte de festa de vacances, amb regal de Nadal per als 100 primers.",
+      "source_url": "https://www.instagram.com/p/DhNTpjOo0Lg/",
+      "source_label": "@arena_blanes",
       "checked_on": "2026-12-23"
     },
     {
@@ -11392,6 +11606,24 @@
       "checked_on": "2026-12-09"
     },
     {
+      "venue": "ONA Discoteca",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "source_label": "@ona_discoteca",
+      "id": "2026-12-31-01-30-any-nou-ona-lescala",
+      "title": "Fiesta de Año Nuevo 2027 amb B. Marshall",
+      "date": "2026-12-31",
+      "start_time": "01:30",
+      "artists": [
+        "B. Marshall"
+      ],
+      "price": "12 € amb consumició",
+      "description": "Special guest DJ, party all night. C/ Torroella de Montgrí 19.",
+      "source_url": "https://www.instagram.com/p/DhFmeWQhDGr/",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "2026-12-31-10-00-la-dona-dels-nassos-figueres",
       "title": "La Dona dels Nassos",
       "date": "2026-12-31",
@@ -11433,6 +11665,20 @@
       "checked_on": "2026-12-04"
     },
     {
+      "id": "2026-12-31-19-30-sopar-cap-d-any-ultramar-l-escala",
+      "title": "Sopar de Cap d'Any a Ultramar",
+      "date": "2026-12-31",
+      "start_time": "19:30",
+      "venue": "Ultramar Club (C/ de la Torre, 1)",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "description": "Menú de cinc temps (aperitiu, entrants, peix, carn i postres) amb còctels de benvinguda i pre-postres. Després, Happy New Year by Planta Baixa. Cal reservar taula.",
+      "source_url": "https://www.instagram.com/stories/ultramarclub/",
+      "source_label": "Story @ultramarclub",
+      "status": "confirmed",
+      "checked_on": "2026-12-18"
+    },
+    {
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
       "source_label": "@fusionplatjadaro via @arionpda",
@@ -11461,6 +11707,21 @@
       "source_label": "@rogerdeflorbyseleqtta",
       "status": "confirmed",
       "checked_on": "2026-12-02"
+    },
+    {
+      "id": "2026-12-31-21-00-cap-d-any-a-yeti-beach-carta-especial-ma-castello-d-empuries",
+      "title": "Cap d'Any a Yeti Beach: carta especial, màgia i house",
+      "date": "2026-12-31",
+      "start_time": "21:00",
+      "end_time": "01:00",
+      "venue": "Yeti Beach (Empuriabrava)",
+      "municipality": "Castelló d'Empúries",
+      "comarca": "Alt Empordà",
+      "description": "Carta especial de Cap d'Any, show de màgia i House Session by Adrià Giner. Cal reservar taula.",
+      "source_url": "https://www.instagram.com/p/DhAej4riJ2U/",
+      "source_label": "@yetibeach_empuriabrava",
+      "status": "confirmed",
+      "checked_on": "2026-12-20"
     },
     {
       "id": "2026-12-31-22-00-campanades-radio-flaixbac-platja-d-aro",
@@ -11883,6 +12144,20 @@
       "checked_on": "2026-12-18"
     },
     {
+      "venue": "Casa Club",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/stories/casaclubpda/",
+      "source_label": "Story @casaclubpda",
+      "id": "2026-12-31-nit-casa-club-cap-d-any-platja-d-aro",
+      "title": "Cap d'Any a Casa Club",
+      "date": "2026-12-31",
+      "description": "També amb el Pack Tam + Casa Club del TamTam (30 €, venda anticipada).",
+      "status": "confirmed",
+      "checked_on": "2026-12-18",
+      "time_label": "Nit"
+    },
+    {
       "id": "2027-01-01-00-00-cap-d-any-mas-sorrer-gualta",
       "title": "Cap d'Any al Mas Sorrer",
       "date": "2027-01-01",
@@ -12019,6 +12294,21 @@
       "source_label": "@lasonoradefigueres",
       "status": "confirmed",
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "2027-01-01-00-30-cap-dany-arena-blanes",
+      "title": "Cap d'Any a Arena Blanes",
+      "date": "2027-01-01",
+      "start_time": "00:30",
+      "end_time": "07:30",
+      "venue": "Arena Blanes",
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "description": "Nit de Cap d'Any (31/12): a la pista des de dos quarts d'una fins a les set i mitja.",
+      "source_url": "https://www.instagram.com/p/DhOLUIPoWY6/",
+      "source_label": "@bravva.events / @arena_blanes",
+      "checked_on": "2026-12-23"
     },
     {
       "status": "confirmed",
@@ -12366,6 +12656,21 @@
       "description": "Antiquina extra amb pernil ibèric i lots de productes de proximitat.",
       "status": "confirmed",
       "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2027-01-01-23-55-lost-signal-euphorix-m4rkus-girona",
+      "title": "Lost Signal: Euphorix + M4rkus",
+      "date": "2027-01-01",
+      "start_time": "23:55",
+      "end_time": "06:00",
+      "venue": "Origen (C/ Figuerola, 12)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "description": "Hard groove, hard dance, neorave, hard trance i makina. +18, sense mòbils. Anticipades des de 6 € + despeses.",
+      "source_url": "https://www.instagram.com/reel/DhLcbMsp-D6/",
+      "source_label": "@allegoryofbeats · @origen.girona",
+      "status": "confirmed",
+      "checked_on": "2026-12-20"
     },
     {
       "status": "confirmed",
@@ -15090,261 +15395,6 @@
       "source_label": "Teatre Municipal de Girona (web)",
       "status": "confirmed",
       "checked_on": "2026-12-11"
-    },
-    {
-      "venue": "ONA Discoteca",
-      "municipality": "L'Escala",
-      "comarca": "Alt Empordà",
-      "source_label": "@ona_discoteca",
-      "id": "2026-12-24-02-30-merry-christmas-ona-lescala",
-      "title": "Merry Christmas amb B. Marshall",
-      "date": "2026-12-24",
-      "start_time": "02:30",
-      "artists": [
-        "B. Marshall"
-      ],
-      "price": "Entrada gratuïta tota la nit",
-      "description": "Reggaeton, bachata, dembow i hits. Sorteig de mesa VIP (ampolla + refrescos). C/ Torroella de Montgrí 19.",
-      "source_url": "https://www.instagram.com/p/DhFmCqWBNpf/",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "venue": "ONA Discoteca",
-      "municipality": "L'Escala",
-      "comarca": "Alt Empordà",
-      "source_label": "@ona_discoteca",
-      "id": "2026-12-31-01-30-any-nou-ona-lescala",
-      "title": "Fiesta de Año Nuevo 2027 amb B. Marshall",
-      "date": "2026-12-31",
-      "start_time": "01:30",
-      "artists": [
-        "B. Marshall"
-      ],
-      "price": "12 € amb consumició",
-      "description": "Special guest DJ, party all night. C/ Torroella de Montgrí 19.",
-      "source_url": "https://www.instagram.com/p/DhFmeWQhDGr/",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "venue": "Platea",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "source_url": "https://www.instagram.com/stories/platea_girona/",
-      "source_label": "Story @platea_girona",
-      "id": "2026-12-18-00-30-sopars-empresa-platea-girona",
-      "title": "On acabar la nit del sopar d'empresa",
-      "date": "2026-12-18",
-      "start_time": "00:30",
-      "description": "Fins tard. Entrades a plateagirona.cat.",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "venue": "Platea",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "source_url": "https://www.instagram.com/stories/platea_girona/",
-      "source_label": "Story @platea_girona",
-      "id": "2026-12-19-00-30-la-santa-casa-adco-brunz-platea-girona",
-      "title": "La Santa Casa: Adco & Brunz",
-      "date": "2026-12-19",
-      "start_time": "00:30",
-      "artists": [
-        "Adco",
-        "Brunz"
-      ],
-      "description": "Fins tard. Entrades i reserves VIP a plateagirona.com.",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "venue": "Casa Club",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/stories/casaclubpda/",
-      "source_label": "Story @casaclubpda",
-      "id": "2026-12-26-nit-casa-club-platja-d-aro",
-      "title": "Nit de Sant Esteve a Casa Club",
-      "date": "2026-12-26",
-      "status": "confirmed",
-      "checked_on": "2026-12-18",
-      "time_label": "Nit"
-    },
-    {
-      "venue": "Casa Club",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/stories/casaclubpda/",
-      "source_label": "Story @casaclubpda",
-      "id": "2026-12-31-nit-casa-club-cap-d-any-platja-d-aro",
-      "title": "Cap d'Any a Casa Club",
-      "date": "2026-12-31",
-      "description": "També amb el Pack Tam + Casa Club del TamTam (30 €, venda anticipada).",
-      "status": "confirmed",
-      "checked_on": "2026-12-18",
-      "time_label": "Nit"
-    },
-    {
-      "id": "2026-12-31-19-30-sopar-cap-d-any-ultramar-l-escala",
-      "title": "Sopar de Cap d'Any a Ultramar",
-      "date": "2026-12-31",
-      "start_time": "19:30",
-      "venue": "Ultramar Club (C/ de la Torre, 1)",
-      "municipality": "L'Escala",
-      "comarca": "Alt Empordà",
-      "description": "Menú de cinc temps (aperitiu, entrants, peix, carn i postres) amb còctels de benvinguda i pre-postres. Després, Happy New Year by Planta Baixa. Cal reservar taula.",
-      "source_url": "https://www.instagram.com/stories/ultramarclub/",
-      "source_label": "Story @ultramarclub",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
-    },
-    {
-      "id": "2026-12-23-10-30-crea-el-teu-personatge-de-nadal-girona",
-      "title": "Crea el teu personatge de Nadal",
-      "date": "2026-12-23",
-      "start_time": "10:30",
-      "venue": "Casa de Cultura",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "description": "Taller infantil de Nadal.",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DhLwyC2Eo9g/",
-      "source_label": "@gironacultura",
-      "checked_on": "2026-12-20"
-    },
-    {
-      "id": "2026-12-23-11-30-de-bracet-girona",
-      "title": "De bracet",
-      "date": "2026-12-23",
-      "start_time": "11:30",
-      "venue": "Casa de Cultura",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "description": "Activitat infantil i familiar de Nadal.",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DhLwyC2Eo9g/",
-      "source_label": "@gironacultura",
-      "checked_on": "2026-12-20"
-    },
-    {
-      "id": "2026-12-23-18-00-l-aldea-del-sol-girona",
-      "title": "L'aldea del Sol",
-      "date": "2026-12-23",
-      "start_time": "18:00",
-      "venue": "CaixaForum Girona",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "description": "Activitat infantil i familiar de Nadal.",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DhLwyC2Eo9g/",
-      "source_label": "@gironacultura",
-      "checked_on": "2026-12-20"
-    },
-    {
-      "id": "2026-12-23-18-00-magia-amb-pere-rafart-girona",
-      "title": "Màgia amb Pere Rafart",
-      "date": "2026-12-23",
-      "start_time": "18:00",
-      "venue": "Carrers de Tomàs Mieres i Santa Eugènia (prop de la pl. Joan Brossa)",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "description": "Màgia de carrer per a tota la família.",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DhLwyC2Eo9g/",
-      "source_label": "@gironacultura",
-      "checked_on": "2026-12-20"
-    },
-    {
-      "id": "2026-12-24-10-30-la-magia-del-nadal--una-llanterna-i-jose-girona",
-      "title": "La màgia del Nadal, una llanterna i Josep Pla",
-      "date": "2026-12-24",
-      "start_time": "10:30",
-      "venue": "Museu del Cinema",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "description": "Activitat infantil i familiar de Nadal.",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DhLwyC2Eo9g/",
-      "source_label": "@gironacultura",
-      "checked_on": "2026-12-20"
-    },
-    {
-      "id": "2026-12-24-23-00-especial-nit-de-nadal-amb-dj-garo-l-escala",
-      "title": "Especial Nit de Nadal amb DJ Garo",
-      "date": "2026-12-24",
-      "start_time": "23:00",
-      "venue": "Pub L'Antic (C/ de la Torre, 58)",
-      "municipality": "L'Escala",
-      "comarca": "Alt Empordà",
-      "description": "Després del sopar de Nit de Nadal, festa amb DJ Garo.",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DhLzF-wIpZE/",
-      "source_label": "@pub_lantic",
-      "checked_on": "2026-12-20"
-    },
-    {
-      "id": "2026-12-24-00-00-nit-de-nadal-a-different-pub-castello-d-empuries",
-      "title": "Nit de Nadal a Different Pub",
-      "date": "2026-12-24",
-      "start_time": "00:00",
-      "venue": "Different Pub",
-      "municipality": "Castelló d'Empúries",
-      "comarca": "Alt Empordà",
-      "description": "Festa de Nit de Nadal a Empuriabrava, a partir de les 00:00 (matinada del 25).",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DhLZaC4Blmv/",
-      "source_label": "@differentempuriabrava",
-      "checked_on": "2026-12-20"
-    },
-    {
-      "id": "2026-12-24-nit-nit-de-nadal-de-lolita-s-lloret-de-mar",
-      "title": "Nit de Nadal de Lolita's",
-      "date": "2026-12-24",
-      "start_time": "23:30",
-      "end_time": "03:00",
-      "venue": "La Carpa Lloret de Mar",
-      "municipality": "Lloret de Mar",
-      "comarca": "Selva",
-      "artists": [
-        "Dani VM"
-      ],
-      "description": "Festa LOLITXMAS de Nit de Nadal. +25. Entrades al web.",
-      "source_url": "https://www.instagram.com/p/DhFnDl9hNxy/",
-      "source_label": "@lolitascostabrava",
-      "status": "confirmed",
-      "checked_on": "2026-12-23"
-    },
-    {
-      "id": "2026-12-31-21-00-cap-d-any-a-yeti-beach-carta-especial-ma-castello-d-empuries",
-      "title": "Cap d'Any a Yeti Beach: carta especial, màgia i house",
-      "date": "2026-12-31",
-      "start_time": "21:00",
-      "end_time": "01:00",
-      "venue": "Yeti Beach (Empuriabrava)",
-      "municipality": "Castelló d'Empúries",
-      "comarca": "Alt Empordà",
-      "description": "Carta especial de Cap d'Any, show de màgia i House Session by Adrià Giner. Cal reservar taula.",
-      "source_url": "https://www.instagram.com/p/DhAej4riJ2U/",
-      "source_label": "@yetibeach_empuriabrava",
-      "status": "confirmed",
-      "checked_on": "2026-12-20"
-    },
-    {
-      "id": "2027-01-01-23-55-lost-signal-euphorix-m4rkus-girona",
-      "title": "Lost Signal: Euphorix + M4rkus",
-      "date": "2027-01-01",
-      "start_time": "23:55",
-      "end_time": "06:00",
-      "venue": "Origen (C/ Figuerola, 12)",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "description": "Hard groove, hard dance, neorave, hard trance i makina. +18, sense mòbils. Anticipades des de 6 € + despeses.",
-      "source_url": "https://www.instagram.com/reel/DhLcbMsp-D6/",
-      "source_label": "@allegoryofbeats · @origen.girona",
-      "status": "confirmed",
-      "checked_on": "2026-12-20"
     }
   ]
 }
