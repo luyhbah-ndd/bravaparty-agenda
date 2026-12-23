@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T10:40:00Z",
+  "updated_at": "2026-12-23T10:50:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -13403,6 +13403,21 @@
       "description": "De 17.30 a 20 h; cavalcada el 5/1 a les 17.30 h a la pl. Major"
     },
     {
+      "id": "2027-01-05-00-00-blitzzy-nit-de-reis-blitz-banyoles",
+      "title": "Blitzzy · Nit de Reis",
+      "date": "2027-01-05",
+      "start_time": "00:00",
+      "end_time": "06:00",
+      "venue": "Blitz Disco (Av. de la Farga, 75)",
+      "municipality": "Banyoles",
+      "comarca": "Pla de l'Estany",
+      "status": "confirmed",
+      "description": "Nit del dimarts 5 al dimecres 6: l'última gran nit de vacances, amb pluja de globus, confeti i un Rei Mag a la pista. +16, DNI obligatori.",
+      "source_url": "https://www.instagram.com/p/DhQ7rGNxuAT/",
+      "source_label": "@blitzdisco_",
+      "checked_on": "2026-12-23"
+    },
+    {
       "venue": "Zsa Zsa Discotheque",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
@@ -14059,6 +14074,28 @@
       ],
       "status": "confirmed",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2027-01-30-18-00-avalot-beats-girona",
+      "title": "Avalot is back",
+      "date": "2027-01-30",
+      "start_time": "18:00",
+      "end_time": "02:00",
+      "venue": "Beats Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Headbirds",
+        "Munrø",
+        "Scented",
+        "Zausen"
+      ],
+      "price": "5 € early bird · 10 € general",
+      "status": "confirmed",
+      "description": "Torna Avalot a reivindicar la cultura de club i l'electrònica underground. Aforament limitat.",
+      "source_url": "https://www.instagram.com/p/DhNSlpyNbGN/",
+      "source_label": "@kazazik.eu / @beatsgirona",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "2027-01-30-20-00-the-disappearing-act-girona",
