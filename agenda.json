@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T15:35:33Z",
+  "updated_at": "2026-12-23T15:59:15Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -11323,9 +11323,9 @@
       "status": "confirmed",
       "source_url": "https://lamirona.cat/",
       "source_label": "lamirona.cat",
-      "checked_on": "2026-12-04",
-      "time_label": "Nit",
-      "artists": "Mishima"
+      "checked_on": "2026-12-23",
+      "artists": "Mishima",
+      "start_time": "22:30"
     },
     {
       "id": "2026-12-26-nit-soldout-costabrava-x-zsa-zsa-platja-d-aro",
@@ -16769,6 +16769,50 @@
         "Manel Camp"
       ],
       "description": "Homenatge al concert de Lluís Llach al Palau d'Esports."
+    },
+    {
+      "id": "2026-12-24-00-30-nit-de-nadal-gotham-lloret-de-mar",
+      "title": "Nit de Nadal a Gotham",
+      "date": "2026-12-24",
+      "venue": "Gotham Club",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/gotham_lloret/",
+      "source_label": "@gotham_lloret (story 23/12)",
+      "start_time": "00:30",
+      "description": "Nit de Nadal a Gotham: obren a les 00:30.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-24-00-00-la-sala-parties-markinsound-torroella-de-montgri",
+      "title": "La Sala Parties: Markinsound",
+      "date": "2026-12-24",
+      "venue": "La Sala",
+      "municipality": "Torroella de Montgrí",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/lasaladelcinema/",
+      "source_label": "@lasaladelcinema (story 23/12)",
+      "start_time": "00:00",
+      "end_time": "04:00",
+      "artists": "Markinsound",
+      "description": "Nit de Nadal a La Sala amb Markinsound, de 00h a 04h.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-24-00-00-nit-de-nadal-beats-girona",
+      "title": "Nit de Nadal al Beats",
+      "date": "2026-12-24",
+      "venue": "Beats (Plaça Jaume Vicens Vives)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_url": "https://www.instagram.com/beatsgirona/",
+      "source_label": "@beatsgirona (story 23/12)",
+      "start_time": "00:00",
+      "description": "El Beats obre la Nit de Nadal a les 00:00.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
     }
   ]
 }
