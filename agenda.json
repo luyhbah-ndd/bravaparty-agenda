@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T13:05:34Z",
+  "updated_at": "2026-12-23T13:29:03Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -9234,6 +9234,20 @@
       "status": "confirmed"
     },
     {
+      "venue": "Charley's Bar",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "start_time": "00:15",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "source_label": "@charleysbar via @arionpda",
+      "checked_on": "2026-12-23",
+      "description": "Festa de Nadal a Charley's Bar, a partir de les 00:15.",
+      "id": "2026-12-24-00-15-nadal-charleys-bar-platja-d-aro",
+      "title": "Nit de Nadal a Charley's Bar",
+      "date": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
       "status": "confirmed",
       "checked_on": "2026-12-23",
       "venue": "Grand Café Latino",
@@ -9476,6 +9490,23 @@
       "source_label": "@visitpals",
       "checked_on": "2026-12-04",
       "start_time": "19:30"
+    },
+    {
+      "venue": "Secret · Costa Brava Music Terrace (Pl. Martí Bas, 6)",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "start_time": "22:00",
+      "source_url": "https://www.instagram.com/p/DhSmZNhoHxK/",
+      "source_label": "@secretplatjadaro",
+      "checked_on": "2026-12-23",
+      "description": "De les 22 h fins tard. Reserves: 616 362 106.",
+      "id": "2026-12-24-22-00-nit-de-nadal-secret-platja-d-aro",
+      "title": "Nit de Nadal amb Grrz",
+      "date": "2026-12-24",
+      "artists": [
+        "Grrz"
+      ],
+      "status": "confirmed"
     },
     {
       "status": "confirmed",
@@ -9746,6 +9777,20 @@
       "description": "Nit de divendres 25: celebren el 2027 abans d'hora, amb campanades a les 3 h, raïm, confeti i pluja de globus. +18, vine mudat.",
       "source_url": "https://www.instagram.com/p/DgvK3DvNmhD/",
       "source_label": "@blitzdisco_"
+    },
+    {
+      "venue": "Charley's Bar",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "start_time": "00:15",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "source_label": "@charleysbar via @arionpda",
+      "checked_on": "2026-12-23",
+      "description": "Festa de Nadal a Charley's Bar, a partir de les 00:15.",
+      "id": "2026-12-25-00-15-nadal-charleys-bar-platja-d-aro",
+      "title": "Nadal a Charley's Bar",
+      "date": "2026-12-25",
+      "status": "confirmed"
     },
     {
       "id": "2026-12-25-00-30-magnetic-xmas-edition-salt",
@@ -10224,6 +10269,23 @@
       "description": "Entrades a sunsetjazzclub.com"
     },
     {
+      "venue": "Secret · Costa Brava Music Terrace (Pl. Martí Bas, 6)",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "start_time": "22:00",
+      "source_url": "https://www.instagram.com/p/DhSmZNhoHxK/",
+      "source_label": "@secretplatjadaro",
+      "checked_on": "2026-12-23",
+      "description": "De les 22 h fins tard. Reserves: 616 362 106.",
+      "id": "2026-12-25-22-00-nadal-secret-platja-d-aro",
+      "title": "Nadal amb Anna C.",
+      "date": "2026-12-25",
+      "artists": [
+        "Anna C."
+      ],
+      "status": "confirmed"
+    },
+    {
       "status": "confirmed",
       "checked_on": "2026-12-23",
       "venue": "Grand Café Latino",
@@ -10269,6 +10331,20 @@
       ],
       "description": "Copes i música la nit de Nadal.",
       "source_url": "https://www.instagram.com/p/DhNg_ROJQWR/"
+    },
+    {
+      "id": "2026-12-25-nit-karaoke-nadal-sant-antoni-pub-tossa",
+      "title": "Karaoke especial de Nadal",
+      "date": "2026-12-25",
+      "venue": "Sant Antoni Pub",
+      "municipality": "Tossa de Mar",
+      "comarca": "Selva",
+      "description": "Karaoke nadalenc amb l'Amore: decoració de Nadal i regals temàtics amb cada consumició.",
+      "source_url": "https://www.instagram.com/p/Dg--wRaNqRt/",
+      "source_label": "@farratossenca",
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "start_time": "23:00"
     },
     {
       "id": "2026-12-25-nit-rumba-beats-poca-soltes-girona",
@@ -10407,18 +10483,18 @@
       "checked_on": "2026-12-09"
     },
     {
-      "id": "2026-12-25-nit-karaoke-nadal-sant-antoni-pub-tossa",
-      "title": "Karaoke especial de Nadal",
-      "date": "2026-12-25",
-      "time_label": "Nit",
-      "venue": "Sant Antoni Pub",
-      "municipality": "Tossa de Mar",
-      "comarca": "Selva",
-      "description": "Karaoke nadalenc amb l'Amore: decoració de Nadal i regals temàtics amb cada consumició.",
-      "source_url": "https://www.instagram.com/p/Dg--wRaNqRt/",
-      "source_label": "@farratossenca",
-      "status": "confirmed",
-      "checked_on": "2026-12-18"
+      "venue": "Charley's Bar",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "start_time": "00:15",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "source_label": "@charleysbar via @arionpda",
+      "checked_on": "2026-12-23",
+      "description": "Festa de Nadal a Charley's Bar, a partir de les 00:15.",
+      "id": "2026-12-26-00-15-nadal-charleys-bar-platja-d-aro",
+      "title": "Sant Esteve a Charley's Bar",
+      "date": "2026-12-26",
+      "status": "confirmed"
     },
     {
       "id": "2026-12-26-nit-haus-of-beat-el-club-girona",
@@ -11006,6 +11082,23 @@
       "description": "Concert en directe d'Aitor Palazuelo a les 22.30 h i, després, sessió de Cosmik.",
       "source_label": "@pub_lantic",
       "source_url": "https://www.instagram.com/p/DhQgoemIdlq/"
+    },
+    {
+      "venue": "Secret · Costa Brava Music Terrace (Pl. Martí Bas, 6)",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "start_time": "22:00",
+      "source_url": "https://www.instagram.com/p/DhSmZNhoHxK/",
+      "source_label": "@secretplatjadaro",
+      "checked_on": "2026-12-23",
+      "description": "De les 22 h fins tard. Reserves: 616 362 106.",
+      "id": "2026-12-26-22-00-sant-esteve-secret-platja-d-aro",
+      "title": "Sant Esteve amb Santo",
+      "date": "2026-12-26",
+      "artists": [
+        "Santo"
+      ],
+      "status": "confirmed"
     },
     {
       "status": "confirmed",
@@ -12365,6 +12458,23 @@
       "source_label": "visitplatjadaro.com",
       "status": "confirmed",
       "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "Secret · Costa Brava Music Terrace (Pl. Martí Bas, 6)",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "start_time": "22:00",
+      "source_url": "https://www.instagram.com/p/DhSmZNhoHxK/",
+      "source_label": "@secretplatjadaro",
+      "checked_on": "2026-12-23",
+      "description": "De les 22 h fins tard. Reserves: 616 362 106.",
+      "id": "2026-12-31-22-00-cap-d-any-secret-platja-d-aro",
+      "title": "Cap d'Any amb Grrz",
+      "date": "2026-12-31",
+      "artists": [
+        "Grrz"
+      ],
+      "status": "confirmed"
     },
     {
       "id": "2026-12-31-nit-nochevieja-perreo-disco-prive-lloret",
@@ -15382,6 +15492,21 @@
       "checked_on": "2026-12-12"
     },
     {
+      "id": "2027-02-20-10-00-taller-arrossos-gastroclub-girona",
+      "title": "Taller d'arrossos amb Tomàs Brull",
+      "date": "2027-02-20",
+      "start_time": "10:00",
+      "venue": "Centre del Foment",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "price": "Places limitades (gastroclubgirona.com)",
+      "description": "Dos arrossos diferents: sofregit, brou i picada.",
+      "source_url": "https://www.instagram.com/p/DhSoQtJIrYC/",
+      "source_label": "@gastroclubgirona",
+      "checked_on": "2026-12-23",
+      "status": "confirmed"
+    },
+    {
       "id": "2027-02-20-19-00-febrefest-ingmar-kroonenberg-arnau-tordera-blanes",
       "title": "Febrefest: Ingmar Kroonenberg + Arnau Tordera",
       "date": "2027-02-20",
@@ -16462,131 +16587,6 @@
       "checked_on": "2026-12-23",
       "start_time": "19:00",
       "price": "Entrades a istiu.com",
-      "status": "confirmed"
-    },
-    {
-      "venue": "Secret · Costa Brava Music Terrace (Pl. Martí Bas, 6)",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "start_time": "22:00",
-      "source_url": "https://www.instagram.com/p/DhSmZNhoHxK/",
-      "source_label": "@secretplatjadaro",
-      "checked_on": "2026-12-23",
-      "description": "De les 22 h fins tard. Reserves: 616 362 106.",
-      "id": "2026-12-24-22-00-nit-de-nadal-secret-platja-d-aro",
-      "title": "Nit de Nadal amb Grrz",
-      "date": "2026-12-24",
-      "artists": [
-        "Grrz"
-      ],
-      "status": "confirmed"
-    },
-    {
-      "venue": "Secret · Costa Brava Music Terrace (Pl. Martí Bas, 6)",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "start_time": "22:00",
-      "source_url": "https://www.instagram.com/p/DhSmZNhoHxK/",
-      "source_label": "@secretplatjadaro",
-      "checked_on": "2026-12-23",
-      "description": "De les 22 h fins tard. Reserves: 616 362 106.",
-      "id": "2026-12-25-22-00-nadal-secret-platja-d-aro",
-      "title": "Nadal amb Anna C.",
-      "date": "2026-12-25",
-      "artists": [
-        "Anna C."
-      ],
-      "status": "confirmed"
-    },
-    {
-      "venue": "Secret · Costa Brava Music Terrace (Pl. Martí Bas, 6)",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "start_time": "22:00",
-      "source_url": "https://www.instagram.com/p/DhSmZNhoHxK/",
-      "source_label": "@secretplatjadaro",
-      "checked_on": "2026-12-23",
-      "description": "De les 22 h fins tard. Reserves: 616 362 106.",
-      "id": "2026-12-26-22-00-sant-esteve-secret-platja-d-aro",
-      "title": "Sant Esteve amb Santo",
-      "date": "2026-12-26",
-      "artists": [
-        "Santo"
-      ],
-      "status": "confirmed"
-    },
-    {
-      "venue": "Secret · Costa Brava Music Terrace (Pl. Martí Bas, 6)",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "start_time": "22:00",
-      "source_url": "https://www.instagram.com/p/DhSmZNhoHxK/",
-      "source_label": "@secretplatjadaro",
-      "checked_on": "2026-12-23",
-      "description": "De les 22 h fins tard. Reserves: 616 362 106.",
-      "id": "2026-12-31-22-00-cap-d-any-secret-platja-d-aro",
-      "title": "Cap d'Any amb Grrz",
-      "date": "2026-12-31",
-      "artists": [
-        "Grrz"
-      ],
-      "status": "confirmed"
-    },
-    {
-      "id": "2027-02-20-10-00-taller-arrossos-gastroclub-girona",
-      "title": "Taller d'arrossos amb Tomàs Brull",
-      "date": "2027-02-20",
-      "start_time": "10:00",
-      "venue": "Centre del Foment",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "price": "Places limitades (gastroclubgirona.com)",
-      "description": "Dos arrossos diferents: sofregit, brou i picada.",
-      "source_url": "https://www.instagram.com/p/DhSoQtJIrYC/",
-      "source_label": "@gastroclubgirona",
-      "checked_on": "2026-12-23",
-      "status": "confirmed"
-    },
-    {
-      "venue": "Charley's Bar",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "start_time": "00:15",
-      "source_url": "https://www.instagram.com/stories/arionpda/",
-      "source_label": "@charleysbar via @arionpda",
-      "checked_on": "2026-12-23",
-      "description": "Festa de Nadal a Charley's Bar, a partir de les 00:15.",
-      "id": "2026-12-24-00-15-nadal-charleys-bar-platja-d-aro",
-      "title": "Nit de Nadal a Charley's Bar",
-      "date": "2026-12-24",
-      "status": "confirmed"
-    },
-    {
-      "venue": "Charley's Bar",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "start_time": "00:15",
-      "source_url": "https://www.instagram.com/stories/arionpda/",
-      "source_label": "@charleysbar via @arionpda",
-      "checked_on": "2026-12-23",
-      "description": "Festa de Nadal a Charley's Bar, a partir de les 00:15.",
-      "id": "2026-12-25-00-15-nadal-charleys-bar-platja-d-aro",
-      "title": "Nadal a Charley's Bar",
-      "date": "2026-12-25",
-      "status": "confirmed"
-    },
-    {
-      "venue": "Charley's Bar",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "start_time": "00:15",
-      "source_url": "https://www.instagram.com/stories/arionpda/",
-      "source_label": "@charleysbar via @arionpda",
-      "checked_on": "2026-12-23",
-      "description": "Festa de Nadal a Charley's Bar, a partir de les 00:15.",
-      "id": "2026-12-26-00-15-nadal-charleys-bar-platja-d-aro",
-      "title": "Sant Esteve a Charley's Bar",
-      "date": "2026-12-26",
       "status": "confirmed"
     }
   ]
