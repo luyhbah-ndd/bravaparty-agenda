@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T10:26:46Z",
+  "updated_at": "2026-12-23T10:28:11Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -16164,6 +16164,35 @@
       "start_time": "11:00",
       "description": "D'11 a 14 h.",
       "status": "confirmed"
+    },
+    {
+      "id": "2026-12-31-nit-sopar-cap-d-any-restaurant-sant-lluis-platja-d-aro",
+      "title": "Sopar de Nit de Cap d'Any amb música i DJ",
+      "date": "2026-12-31",
+      "venue": "Restaurant Sant Lluís",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "145 € per persona",
+      "description": "Menú de Nochevieja (aperitiu, entrant, cabrit al forn, postres, raïm i cotilló, celler inclòs). Música i DJ en directe fins a les 4 h.",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "source_label": "@restaurant_santluispda via @arionpda",
+      "checked_on": "2026-12-23",
+      "status": "confirmed",
+      "time_label": "Nit"
+    },
+    {
+      "id": "2026-12-24-nit-merry-christmas-inox-platja-d-aro",
+      "title": "Merry Christmas a Inox",
+      "date": "2026-12-24",
+      "venue": "Inox Discotheque",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "Llista gratis (enllaç a la story)",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "source_label": "@inoxdisco via @arionpda",
+      "checked_on": "2026-12-23",
+      "status": "confirmed",
+      "time_label": "Nit"
     }
   ]
 }
