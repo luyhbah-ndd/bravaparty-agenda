@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T14:36:52Z",
+  "updated_at": "2026-12-23T15:06:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -14598,6 +14598,26 @@
     },
     {
       "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "id": "2027-01-05-nit-vibra-nit-de-reis-platea-girona",
+      "title": "Vibra: Nit de Reis a Platea",
+      "date": "2027-01-05",
+      "time_label": "Nit",
+      "venue": "Platea",
+      "artists": [
+        "Juanpa Claret",
+        "Sergi Marty",
+        "Brunz"
+      ],
+      "price": "Entrades anticipades a enelcentrodelapista.com",
+      "description": "Perreo i confeti mentre els Reis fan la feina.",
+      "source_label": "@vibra.oficial · @platea_girona",
+      "source_url": "https://www.instagram.com/p/DhS0gaDkaM8/"
+    },
+    {
+      "status": "confirmed",
       "checked_on": "2026-12-11",
       "source_url": "https://www.instagram.com/p/Dg0NxE4CGYa/",
       "source_label": "@festesmajors",
@@ -14957,6 +14977,21 @@
       "start_time": "19:00",
       "venue": "La Marfà",
       "description": "Projecció del documental dins del NEU! Festival."
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "id": "2027-01-21-19-30-les-lletres-del-jazz-el-perseguidor-girona",
+      "title": "Les lletres del jazz: «El perseguidor», de Julio Cortázar",
+      "date": "2027-01-21",
+      "start_time": "19:30",
+      "venue": "Sunset Jazz Club",
+      "price": "12 € · socis 10 €",
+      "description": "Club de lectura amb selecció musical i cocteleria, conduït per Pere Pons. Cal inscripció.",
+      "source_label": "@pere.pons.9 · @sunsetjazzclub",
+      "source_url": "https://www.instagram.com/p/DhSobMvG5i9/"
     },
     {
       "id": "2027-01-21-20-00-un-cotxe-girona",
