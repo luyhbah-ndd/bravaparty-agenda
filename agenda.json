@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T09:54:53Z",
+  "updated_at": "2026-12-23T09:55:08Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -10470,6 +10470,24 @@
       ],
       "status": "confirmed",
       "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2026-12-26-23-00-carles-ribot-la-gira-impossible-can-shelabi-cadaques",
+      "title": "Carles Ribot: La gira impossible",
+      "date": "2026-12-26",
+      "start_time": "23:00",
+      "venue": "Can Shelabi",
+      "municipality": "Cadaqués",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "Carles Ribot"
+      ],
+      "price": "Entrada lliure",
+      "description": "Concert de Carles Ribot. Presenta Brave Coast (20 anys).",
+      "source_url": "https://www.instagram.com/capdecreusclub/",
+      "source_label": "@capdecreusclub (Can Shelabi)",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
     },
     {
       "municipality": "Palafrugell",
