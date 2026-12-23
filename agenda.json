@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T17:43:46Z",
+  "updated_at": "2026-12-23T17:52:13Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -17387,6 +17387,77 @@
       "date": "2026-12-26",
       "description": "Taller infantil a la Fira de Nadal, de 17h a 19h.",
       "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-26-nit-quina-liada-banyoles",
+      "title": "Quina Liada! (6a edició) + afterparty amb DJ Office i Pede Pujol",
+      "date": "2026-12-26",
+      "time_label": "Nit",
+      "venue": "Pavelló de la Draga",
+      "municipality": "Banyoles",
+      "comarca": "Pla de l'Estany",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dg7va6tIOmG/",
+      "source_label": "@quinaliada",
+      "checked_on": "2026-12-23",
+      "price": "25 € anticipada (només afterparty, 10 €, des de la 1 h)",
+      "description": "Només entrades anticipades; no hi ha taquilla."
+    },
+    {
+      "id": "2026-12-26-nit-sant-esteve-de-lolita-s-la-carpa-lloret-de-mar",
+      "title": "Sant Esteve de Lolita's",
+      "date": "2026-12-26",
+      "time_label": "Nit",
+      "venue": "La Carpa Lloret de Mar",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "description": "Entrades a la web de Lolita's.",
+      "source_url": "https://www.instagram.com/p/DhONF7bF-MP/",
+      "source_label": "@lolitascostabrava",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-27-17-00-cris-tambourine-palamos",
+      "title": "Cris and the Tambourine en directe",
+      "date": "2026-12-27",
+      "start_time": "17:00",
+      "end_time": "19:00",
+      "venue": "Rumbo al Cairo (Hotel Marina)",
+      "municipality": "Palamós",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhN10ljPy9u/",
+      "source_label": "@hotelmarinapalamos",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-31-12-00-ultim-vermut-vermuteria-lu-llanca",
+      "title": "Últim vermut de l'any amb Liano Va i Cosmik",
+      "date": "2026-12-31",
+      "start_time": "12:00",
+      "venue": "Vermuteria LU",
+      "municipality": "Llançà",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "description": "Vermut convidat de 12 h a 12:30 h.",
+      "source_url": "https://www.instagram.com/p/DgvN8AphN9y/",
+      "source_label": "@vermuterialu",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-31-21-00-sopar-de-cap-d-any-a-l-hostal-empuries-l-escala",
+      "title": "Sopar de Cap d'Any a l'Hostal Empúries",
+      "date": "2026-12-31",
+      "start_time": "21:00",
+      "venue": "Hostal Empúries",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "description": "Sis passos amb maridatge i festa de final d'any. Últimes places. Reserves: 972 77 02 07.",
+      "source_url": "https://www.instagram.com/p/DhQIjVRDaAn/",
+      "source_label": "@hostalempuries",
       "checked_on": "2026-12-23"
     },
     {
