@@ -12947,7 +12947,7 @@
     },
     {
       "id": "2027-01-01-dia-cap-d-any-a-la-santa-casa-girona",
-      "title": "Cap d'Any a La Santa Casa",
+      "title": "New Year's Eve a Platea (La Santa Casa)",
       "date": "2027-01-01",
       "venue": "Platea",
       "municipality": "Girona",
@@ -12955,9 +12955,10 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/p/DgNe_b3CDbz/",
       "source_label": "@platea_girona",
-      "checked_on": "2026-12-03",
-      "time_label": "Després de les campanades",
-      "artists": "Brunz, Adcø"
+      "checked_on": "2026-12-23",
+      "artists": "Brunz, Adcø",
+      "start_time": "01:00",
+      "price": "1a venda 25 € (exhaurida), 2a 30 €, 3a 35 €"
     },
     {
       "id": "2027-01-01-nit-new-year-s-eve-a-el-club-el-club-girona",
