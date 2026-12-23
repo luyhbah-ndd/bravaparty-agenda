@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T11:21:11Z",
+  "updated_at": "2026-12-23T11:55:27Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -9478,6 +9478,20 @@
       "start_time": "19:30"
     },
     {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "venue": "La Lluna",
+      "municipality": "Begur",
+      "comarca": "Baix Empordà",
+      "start_time": "22:30",
+      "source_label": "@lallunabegur",
+      "source_url": "https://www.instagram.com/p/DhOO0WBgcPH/",
+      "id": "2026-12-24-22-30-nit-de-nadal-la-lluna-begur",
+      "title": "Nit de Nadal a La Lluna",
+      "date": "2026-12-24",
+      "description": "Còctels i música al jardí de La Lluna."
+    },
+    {
       "id": "2026-12-24-23-00-especial-nit-de-nadal-amb-dj-garo-l-escala",
       "title": "Especial Nit de Nadal amb DJ Garo",
       "date": "2026-12-24",
@@ -9504,6 +9518,25 @@
       "start_time": "23:00",
       "price": "Gratuït",
       "status": "confirmed"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "venue": "Rockefellers Pub (C/ Eivissa, 55)",
+      "municipality": "L'Estartit",
+      "comarca": "Baix Empordà",
+      "source_label": "@rockefellers89",
+      "id": "2026-12-24-23-00-dj-arandeit-dj-akiles-rockefellers-estartit",
+      "title": "Nit de Nadal: DJ Arandeit x DJ Akiles",
+      "date": "2026-12-24",
+      "start_time": "23:00",
+      "time_label": "Fins tard",
+      "artists": [
+        "DJ Arandeit",
+        "DJ Akiles"
+      ],
+      "description": "El pub de l'Estartit de tota la vida, amb dos DJs per després del sopar.",
+      "source_url": "https://www.instagram.com/p/DhNg_ROJQWR/"
     },
     {
       "id": "2026-12-24-nit-regi-friends-girona",
@@ -10218,6 +10251,24 @@
       "start_time": "23:00",
       "price": "10 €",
       "status": "confirmed"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "venue": "Rockefellers Pub (C/ Eivissa, 55)",
+      "municipality": "L'Estartit",
+      "comarca": "Baix Empordà",
+      "source_label": "@rockefellers89",
+      "id": "2026-12-25-23-00-dj-arandeit-rockefellers-estartit",
+      "title": "Nadal amb DJ Arandeit",
+      "date": "2026-12-25",
+      "start_time": "23:00",
+      "time_label": "Fins tard",
+      "artists": [
+        "DJ Arandeit"
+      ],
+      "description": "Copes i música la nit de Nadal.",
+      "source_url": "https://www.instagram.com/p/DhNg_ROJQWR/"
     },
     {
       "id": "2026-12-25-nit-rumba-beats-poca-soltes-girona",
@@ -10957,6 +11008,20 @@
       "source_url": "https://www.instagram.com/p/DhQgoemIdlq/"
     },
     {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "venue": "La Lluna",
+      "municipality": "Begur",
+      "comarca": "Baix Empordà",
+      "start_time": "22:30",
+      "source_label": "@lallunabegur",
+      "source_url": "https://www.instagram.com/p/DhOO0WBgcPH/",
+      "id": "2026-12-26-22-30-sant-esteve-la-lluna-begur",
+      "title": "Sant Esteve a La Lluna",
+      "date": "2026-12-26",
+      "description": "Còctels i música al jardí de La Lluna."
+    },
+    {
       "id": "2026-12-26-23-00-reggaeton-origen-sant-esteve-millennium-sils",
       "title": "Reggaeton Origen · Especial Sant Esteve",
       "date": "2026-12-26",
@@ -11016,6 +11081,24 @@
       "start_time": "23:00",
       "end_time": "03:00",
       "description": "Festa llatina per tancar el cap de setmana de Nadal."
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "venue": "Rockefellers Pub (C/ Eivissa, 55)",
+      "municipality": "L'Estartit",
+      "comarca": "Baix Empordà",
+      "source_label": "@rockefellers89",
+      "id": "2026-12-26-23-00-dj-arandeit-rockefellers-estartit",
+      "title": "Sant Esteve amb DJ Arandeit",
+      "date": "2026-12-26",
+      "start_time": "23:00",
+      "time_label": "Fins tard",
+      "artists": [
+        "DJ Arandeit"
+      ],
+      "description": "Última nit del cap de setmana de Nadal al pub.",
+      "source_url": "https://www.instagram.com/p/DhNg_ROJQWR/"
     },
     {
       "venue": "Kandinsky Lounge Club",
@@ -11674,6 +11757,20 @@
       "date": "2026-12-27",
       "status": "confirmed",
       "checked_on": "2026-12-17"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "venue": "La Lluna",
+      "municipality": "Begur",
+      "comarca": "Baix Empordà",
+      "start_time": "22:30",
+      "source_label": "@lallunabegur",
+      "source_url": "https://www.instagram.com/p/DhOO0WBgcPH/",
+      "id": "2026-12-27-22-30-diumenge-la-lluna-begur",
+      "title": "Diumenge de festes a La Lluna",
+      "date": "2026-12-27",
+      "description": "Còctels i música al jardí de La Lluna."
     },
     {
       "id": "2026-12-27-11-14-h-i-17-20-h-exposicio-poesies-del-paisatge-huma-pals",
@@ -12732,6 +12829,20 @@
       "description": "Perreo i confeti per entrar al 2027 a la pista de Revolution.",
       "source_label": "@revolutionlloret · @vibra.oficial",
       "source_url": "https://www.instagram.com/p/Dfj2uyaxwU8/"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "venue": "Rockefellers Pub (C/ Eivissa, 55)",
+      "municipality": "L'Estartit",
+      "comarca": "Baix Empordà",
+      "source_label": "@rockefellers89",
+      "id": "2026-12-31-nit-cap-d-any-rockefellers-estartit",
+      "title": "Cap d'Any a Rockefellers",
+      "date": "2026-12-31",
+      "time_label": "Nit",
+      "description": "La festa de Cap d'Any del pub de l'Estartit.",
+      "source_url": "https://www.instagram.com/p/DgiYm5KDf2u/"
     },
     {
       "id": "2027-01-01-00-00-cap-d-any-mas-sorrer-gualta",
