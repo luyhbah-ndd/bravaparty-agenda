@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T16:08:44Z",
+  "updated_at": "2026-12-23T16:10:50Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -14728,7 +14728,7 @@
       "source_label": "@connexioimmobiliaria",
       "checked_on": "2026-12-23",
       "start_time": "10:00",
-      "price": "Inscripció gratuïta, donatiu voluntari",
+      "price": "Inscripcions exhaurides (100 places)",
       "description": "Recorreguts de 5 i 10 km, samarreta de regal. Màxim 100 places.",
       "status": "confirmed"
     },
@@ -17053,6 +17053,21 @@
       "start_time": "22:00",
       "description": "Concert al Cafè del Casino.",
       "artists": "Troquelats",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-26-18-00-christmas-tardeo-andres-redondo-shamrock-platja-d-aro",
+      "title": "Christmas Tardeo amb Andrés Redondo",
+      "date": "2026-12-26",
+      "venue": "The Shamrock",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/shamrock_platjadaro/",
+      "source_label": "@shamrock_platjadaro (story 23/12)",
+      "start_time": "18:00",
+      "artists": "Andrés Redondo",
+      "description": "Tardeo de Sant Esteve al Shamrock: obren a les 18h i Andrés Redondo toca en directe a partir de les 20h.",
       "status": "confirmed",
       "checked_on": "2026-12-23"
     }
