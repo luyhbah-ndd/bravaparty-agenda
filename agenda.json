@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T10:22:22Z",
+  "updated_at": "2026-12-23T10:23:25Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -9162,6 +9162,25 @@
       "description": "Ritmes llatins després del sopar de Nadal."
     },
     {
+      "id": "2026-12-24-nit-la-nit-del-ti-salt",
+      "title": "La nit del Tió!",
+      "date": "2026-12-24",
+      "venue": "La Mirona (Mirona Clubs)",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DgvTuhqI3eE/",
+      "source_label": "@salalamirona",
+      "checked_on": "2026-12-23",
+      "artists": [
+        "DJ Genkie",
+        "DJ Dadaa"
+      ],
+      "start_time": "00:30",
+      "end_time": "06:00",
+      "price": "Anticipada des de 4 € · taquilla 8 €/12 €"
+    },
+    {
       "venue": "Zsa Zsa",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
@@ -9420,20 +9439,6 @@
       "source_label": "@elclubgirona",
       "checked_on": "2026-12-04",
       "artists": "Kinki, Will, Yu Lee, Roto"
-    },
-    {
-      "id": "2026-12-24-nit-la-nit-del-ti-salt",
-      "title": "La nit del Tió!",
-      "date": "2026-12-24",
-      "venue": "La Mirona (Mirona Clubs)",
-      "municipality": "Salt",
-      "comarca": "Gironès",
-      "status": "confirmed",
-      "source_url": "https://lamirona.cat/",
-      "source_label": "lamirona.cat",
-      "checked_on": "2026-12-04",
-      "time_label": "Nit",
-      "artists": "DJ Dadaa, DJ Genkie"
     },
     {
       "id": "2026-12-24-00-00-52a-exposicio-de-pessebres-i-diorames-lloret-de-mar",
@@ -12973,11 +12978,12 @@
       "venue": "TamTam Dance Bar (C/ Església, 58)",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
-      "price": "Entrada lliure tota la nit · Pack Tam 25 € (3 copes) · Pack Tam + Casa Club 30 € (2 copes al Tam + entrada i copa a Casa Club), només venda anticipada",
-      "source_url": "https://www.instagram.com/tamtambar/",
-      "source_label": "@tamtambar (story via @arionpda)",
+      "price": "Entrada lliure · packs anticipats 25 € i 30 €",
+      "source_url": "https://www.instagram.com/p/DhN_cyhyDmS/",
+      "source_label": "@tamtambar",
       "status": "confirmed",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-23",
+      "end_time": "05:00"
     },
     {
       "venue": "BeOut",
@@ -14086,7 +14092,12 @@
       "checked_on": "2026-12-23",
       "start_time": "18:00",
       "artists": [
-        "Renaldo & Clara"
+        "Triángulo de Amor Bizarro",
+        "Jimena Amarillo",
+        "Minibús Intergalàctic",
+        "Renaldo & Clara",
+        "Xicu",
+        "Kara Boi"
       ]
     },
     {
@@ -14144,6 +14155,20 @@
       "source_url": "https://www.instagram.com/p/DhLmHaRPSFP/"
     },
     {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_label": "@neuhome",
+      "source_url": "https://www.instagram.com/p/Dfoz6zkkdMt/",
+      "id": "2027-01-20-19-00-pero-abans-d-aixo-hi-haura-set-girona",
+      "title": "Però abans d'això hi haurà set (documental de Remei de Ca la Fresca)",
+      "date": "2027-01-20",
+      "start_time": "19:00",
+      "venue": "La Marfà",
+      "description": "Projecció del documental dins del NEU! Festival."
+    },
+    {
       "id": "2027-01-21-20-00-un-cotxe-girona",
       "title": "Un cotxe",
       "date": "2027-01-21",
@@ -14175,6 +14200,23 @@
       "source_label": "@neuhome",
       "status": "confirmed",
       "checked_on": "2026-12-18"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_label": "@neuhome",
+      "source_url": "https://www.instagram.com/p/Dfoz6zkkdMt/",
+      "id": "2027-01-22-20-00-yerai-cortes-girona",
+      "title": "Yerai Cortés (NEU! Festival)",
+      "date": "2027-01-22",
+      "start_time": "20:00",
+      "venue": "Auditori de Girona",
+      "artists": [
+        "Yerai Cortés"
+      ],
+      "description": "Guitarra flamenca al cartell del NEU! Festival."
     },
     {
       "venue": "La Mirona",
@@ -14210,6 +14252,24 @@
       "price": "Anticipades a la venda; també a taquilla",
       "description": "Trap llatí i reggaeton directe de Puerto Rico. Dos espais: Sala IN i Terrassa climatitzada.",
       "source_url": "https://www.instagram.com/p/DhLf9m6giCu/"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_label": "@neuhome",
+      "source_url": "https://www.instagram.com/p/Dfoz6zkkdMt/",
+      "id": "2027-01-23-12-00-carme-vives-sant-rocs-girona",
+      "title": "Carme Vives + Sant Rocs (NEU! Festival)",
+      "date": "2027-01-23",
+      "start_time": "12:00",
+      "venue": "Estació Espai Jove",
+      "artists": [
+        "Carme Vives",
+        "Sant Rocs"
+      ],
+      "description": "Vermut musical per tancar el NEU! Festival."
     },
     {
       "municipality": "Sant Feliu de Guíxols",
