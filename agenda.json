@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T11:55:27Z",
+  "updated_at": "2026-12-23T12:26:37Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -12381,6 +12381,20 @@
       "artists": "Main room: Fogueo Lab · Second room: DJ N Terry · DJ 2000 Marks (vella escola)"
     },
     {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "id": "2026-12-31-23-15-campanades-monestir-sant-esteve-banyoles",
+      "title": "Campanades de Cap d'Any al Monestir de Sant Esteve",
+      "date": "2026-12-31",
+      "start_time": "23:15",
+      "venue": "Monestir de Sant Esteve",
+      "municipality": "Banyoles",
+      "comarca": "Pla de l'Estany",
+      "description": "Xocolatada, cava, llum i pirotècnia, i cercavila fins a la Draga. Porta el raïm de casa.",
+      "source_label": "@ajbanyoles",
+      "source_url": "https://www.instagram.com/p/DgXS6o1DcXP/"
+    },
+    {
       "municipality": "Palafrugell",
       "comarca": "Baix Empordà",
       "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
@@ -12395,19 +12409,6 @@
       ],
       "status": "confirmed",
       "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2026-12-31-23-30-cap-d-any-a-palafrugell-palafrugell",
-      "title": "Cap d'Any a Palafrugell",
-      "date": "2026-12-31",
-      "venue": "Plaça de l'Església",
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://nadal.palafrugell.cat/agenda.html",
-      "source_label": "nadal.palafrugell.cat",
-      "checked_on": "2026-12-08",
-      "start_time": "23:30"
     },
     {
       "id": "2026-12-31-23-30-festa-cap-d-any-espai-ridaura-santa-cristina-d-aro",
@@ -12441,19 +12442,6 @@
       "source_url": "https://www.instagram.com/vermuterialu/",
       "source_label": "@vermuterialu",
       "checked_on": "2026-12-09"
-    },
-    {
-      "id": "2026-12-31-23-30-campanades-de-cap-d-any-llanca",
-      "title": "Campanades de Cap d'Any",
-      "date": "2026-12-31",
-      "venue": "Plaça Major",
-      "municipality": "Llançà",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/vermuterialu/",
-      "source_label": "instagram.com",
-      "checked_on": "2026-12-10",
-      "start_time": "23:30"
     },
     {
       "id": "2026-12-31-23-30-nit-de-cap-d-any-2027-murmur-girona",
@@ -12491,6 +12479,24 @@
         "Tapeo Sound System",
         "DJ Adrià Giner"
       ]
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "id": "2026-12-31-23-45-cap-d-any-catedral-girona",
+      "title": "Cap d'Any a la Catedral: campanades amb la Bruixa + DJ Kivili",
+      "date": "2026-12-31",
+      "start_time": "23:45",
+      "end_time": "03:00",
+      "venue": "Catedral de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "DJ Kivili"
+      ],
+      "description": "Campanades amb la Bruixa i ball fins a les 3 h, amb servei de barra.",
+      "source_label": "@avbarrivell · @omniumgirones",
+      "source_url": "https://www.instagram.com/p/DhQ3kDcsDdx/"
     },
     {
       "status": "confirmed",
@@ -12845,6 +12851,36 @@
       "source_url": "https://www.instagram.com/p/DgiYm5KDf2u/"
     },
     {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "id": "2026-12-31-nit-cap-d-any-sikim-empuriabrava",
+      "title": "Cap d'Any 2027 a Sikim",
+      "date": "2026-12-31",
+      "time_label": "Nit",
+      "venue": "Sikim",
+      "municipality": "Empuriabrava",
+      "comarca": "Alt Empordà",
+      "price": "Anticipada 10 € (1 copa) o 16 € (2 copes) · sopar + festa 89 €",
+      "description": "Sopar i discoteca al mateix lloc, sense haver d'agafar el cotxe entremig.",
+      "source_label": "@sikim_empuriabrava",
+      "source_url": "https://www.instagram.com/p/DfiLSAaDPFR/"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "id": "2026-12-31-nit-sopar-cap-d-any-el-cami-de-l-ibizkus-empuriabrava",
+      "title": "Sopar de Cap d'Any amb música en directe",
+      "date": "2026-12-31",
+      "time_label": "Nit",
+      "venue": "El Camí de l'Ibizkus",
+      "municipality": "Empuriabrava",
+      "comarca": "Alt Empordà",
+      "price": "120 € per persona",
+      "description": "Sopar davant del port; a partir de mitjanit obren a tothom per brindar.",
+      "source_label": "@el_cami_de_libizkus_",
+      "source_url": "https://www.instagram.com/p/Df9RhfvjYD8/"
+    },
+    {
       "id": "2027-01-01-00-00-cap-d-any-mas-sorrer-gualta",
       "title": "Cap d'Any al Mas Sorrer",
       "date": "2027-01-01",
@@ -13157,6 +13193,26 @@
       "source_url": "https://www.instagram.com/p/Df7PsCoDL9I/"
     },
     {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "id": "2027-01-01-01-00-l-ultima-de-l-any-banyoles",
+      "title": "L'Última de l'Any: macrofesta de Cap d'Any",
+      "date": "2027-01-01",
+      "start_time": "01:00",
+      "venue": "Pavelló de la Draga",
+      "municipality": "Banyoles",
+      "comarca": "Pla de l'Estany",
+      "artists": [
+        "ADCØ",
+        "DJ Salaa",
+        "DJ Raventu"
+      ],
+      "price": "Entrada general 20 € amb consumició",
+      "description": "La gran festa de Cap d'Any de Banyoles, just després de les campanades al monestir.",
+      "source_label": "@ultimadelany",
+      "source_url": "https://www.instagram.com/p/Df5Q_ITxA-r/"
+    },
+    {
       "municipality": "Palafrugell",
       "comarca": "Baix Empordà",
       "source_url": "https://palafrugell.cat/l-ajuntament/destaquem/nadal-a-palafrugell-2026",
@@ -13168,19 +13224,6 @@
       "start_time": "07:00",
       "status": "confirmed",
       "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2027-01-01-07-00-benvinguda-al-primer-sol-de-l-any-palafrugell",
-      "title": "Benvinguda al primer sol de l'any",
-      "date": "2027-01-01",
-      "venue": "Far de Sant Sebastià",
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://nadal.palafrugell.cat/agenda.html",
-      "source_label": "nadal.palafrugell.cat",
-      "checked_on": "2026-12-08",
-      "start_time": "07:00"
     },
     {
       "id": "2027-01-01-08-00-sortida-crema-torrons-begur",
@@ -13221,19 +13264,6 @@
       "start_time": "12:00",
       "status": "confirmed",
       "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2027-01-01-12-00-primera-nedada-de-l-any-solidaria-palafrugell",
-      "title": "Primera nedada de l'any solidària",
-      "date": "2027-01-01",
-      "venue": "Platja de Llafranc",
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://nadal.palafrugell.cat/agenda.html",
-      "source_label": "nadal.palafrugell.cat",
-      "checked_on": "2026-12-08",
-      "start_time": "12:00"
     },
     {
       "id": "2027-01-01-17-00-posta-de-sol-de-cap-d-any-al-castell-amb-hostalric",
@@ -13895,19 +13925,6 @@
       "description": "Sala Montsalvatge. Cicle Nadal a l'Auditori.",
       "status": "confirmed",
       "checked_on": "2026-12-04"
-    },
-    {
-      "id": "2027-01-03-18-00-pastorets-el-primer-nadal-dels-pastors-figueres",
-      "title": "Pastorets: «El Primer Nadal dels Pastors»",
-      "date": "2027-01-03",
-      "venue": "Teatre Municipal El Jardí",
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-figueres/272035",
-      "source_label": "surtdecasa.cat",
-      "checked_on": "2026-12-08",
-      "start_time": "18:00"
     },
     {
       "id": "2027-01-03-18-00-2n-combinat-de-circ-girona",
