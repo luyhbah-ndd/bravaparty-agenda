@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T10:15:08Z",
+  "updated_at": "2026-12-23T10:18:30Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -9480,6 +9480,23 @@
       "checked_on": "2026-12-18"
     },
     {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_label": "@origen.girona",
+      "source_url": "https://www.instagram.com/p/DhQIh40gQWh/",
+      "id": "2026-12-24-nit-reggaeton-old-school-origen-girona",
+      "title": "Nit de Nadal: reggaeton, old school i hits",
+      "date": "2026-12-24",
+      "time_label": "Nit",
+      "venue": "Origen (C/ Figuerola, 12)",
+      "artists": [
+        "De La Cruz Beats"
+      ],
+      "description": "La primera de les tres nits de Nadal a Origen, amb Origen Universitari."
+    },
+    {
       "venue": "Blitz Disco (Av. de la Farga, 75)",
       "municipality": "Banyoles",
       "comarca": "Pla de l'Estany",
@@ -10694,6 +10711,26 @@
         "Sr. Trombón"
       ],
       "description": "Concert de rumba per Sant Esteve a El Federal Café."
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_label": "@origen.girona",
+      "source_url": "https://www.instagram.com/p/DhQIh40gQWh/",
+      "id": "2026-12-26-23-55-sant-esteve-tech-house-origen-girona",
+      "title": "Sant Esteve Tech House",
+      "date": "2026-12-26",
+      "start_time": "23:55",
+      "venue": "Origen (C/ Figuerola, 12)",
+      "artists": [
+        "Cozar",
+        "Artec",
+        "Falkone",
+        "Enzo Degrado (directe)"
+      ],
+      "description": "Tech house per tancar la setmana de Nadal, amb Enzo Degrado en directe."
     },
     {
       "id": "2026-12-26-nit-mishima-concert-de-nadal-salt",
@@ -11967,6 +12004,25 @@
       ]
     },
     {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "id": "2026-12-31-23-59-cap-d-any-chic-roses",
+      "title": "Cap d'Any Chic by Chic Deluxe",
+      "date": "2026-12-31",
+      "start_time": "23:59",
+      "venue": "Chic Roses",
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "DJ Pauli",
+        "Manolei"
+      ],
+      "price": "Entrades a chicrosesdisco.com",
+      "description": "Hits dels 90, 2000 i actuals. +21, dress code elegant.",
+      "source_label": "@chicdisco",
+      "source_url": "https://www.instagram.com/p/DhI7eobBCfd/"
+    },
+    {
       "id": "2026-12-31-nit-cap-d-any-whynot-sils",
       "title": "Cap d'Any 80s, 90s & 2000s amb La Cassette DJs",
       "date": "2026-12-31",
@@ -12390,6 +12446,21 @@
       "source_url": "https://www.instagram.com/p/DhOLUIPoWY6/",
       "source_label": "@bravva.events / @arena_blanes",
       "checked_on": "2026-12-23"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "id": "2027-01-01-00-30-cap-d-any-blitz-banyoles",
+      "title": "Cap d'Any a Blitz Disco",
+      "date": "2027-01-01",
+      "start_time": "00:30",
+      "end_time": "07:00",
+      "venue": "Blitz Disco (Av. de la Farga, 75)",
+      "municipality": "Banyoles",
+      "comarca": "Pla de l'Estany",
+      "description": "Nit del 31/12, de 00:30 a 07:00. +16.",
+      "source_label": "@blitzdisco_",
+      "source_url": "https://www.instagram.com/p/Df0EoE2R_As/"
     },
     {
       "status": "confirmed",
@@ -13936,6 +14007,24 @@
       "source_label": "@salamariscal",
       "status": "confirmed",
       "checked_on": "2026-12-13"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "id": "2027-01-16-nit-kidd-keo-millennium-sils",
+      "title": "Kidd Keo en directe",
+      "date": "2027-01-16",
+      "time_label": "Nit",
+      "venue": "Ultraclub Millennium",
+      "municipality": "Sils",
+      "comarca": "Selva",
+      "artists": [
+        "Kidd Keo"
+      ],
+      "price": "Entrades a ultraclubmillennium.com",
+      "description": "Una de les actuacions fortes de l'hivern a Millennium.",
+      "source_label": "@ultraclubmillennium",
+      "source_url": "https://www.instagram.com/p/DhLmHaRPSFP/"
     },
     {
       "id": "2027-01-21-20-00-un-cotxe-girona",
