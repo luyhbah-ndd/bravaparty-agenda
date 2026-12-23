@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T06:43:12Z",
+  "updated_at": "2026-12-23T09:54:53Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -15284,15 +15284,19 @@
       "id": "2026-12-24-nit-nit-de-nadal-de-lolita-s-lloret-de-mar",
       "title": "Nit de Nadal de Lolita's",
       "date": "2026-12-24",
-      "time_label": "Nit",
+      "start_time": "23:30",
+      "end_time": "03:00",
       "venue": "La Carpa Lloret de Mar",
       "municipality": "Lloret de Mar",
       "comarca": "Selva",
-      "description": "Festa de Nit de Nadal de Lolita's. +25. Entrades al web.",
+      "artists": [
+        "Dani VM"
+      ],
+      "description": "Festa LOLITXMAS de Nit de Nadal. +25. Entrades al web.",
       "source_url": "https://www.instagram.com/p/DhFnDl9hNxy/",
       "source_label": "@lolitascostabrava",
       "status": "confirmed",
-      "checked_on": "2026-12-20"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "2026-12-31-21-00-cap-d-any-a-yeti-beach-carta-especial-ma-castello-d-empuries",
