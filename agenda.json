@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T17:42:13Z",
+  "updated_at": "2026-12-23T17:42:43Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -17329,6 +17329,34 @@
       "source_url": "https://www.instagram.com/pub_lantic/",
       "source_label": "@pub_lantic (story 23/12)",
       "description": "Dimecres llatí de 23h a 03h: reggaeton, salsa, bachata, merengue i èxits comercials.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "venue": "Centre del Foment",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_label": "@gastroclubgirona",
+      "id": "2027-02-26-17-30-taller-cuina-picant-pau-romani-quins-pebrots-girona",
+      "title": "Taller de cuina picant amb Pau Romaní i Quins Pebrots",
+      "date": "2027-02-26",
+      "start_time": "17:30",
+      "source_url": "https://www.instagram.com/p/DhTBU3YoFqo/",
+      "description": "Gastro Club Girona: com cuinar amb picant amb equilibri, varietats de xili i tast de salses picants amb Quins Pebrots. Places limitades, reserves a gastroclubgirona.com.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "venue": "Centre del Foment",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "source_label": "@gastroclubgirona",
+      "id": "2027-03-19-17-30-taller-coctels-mariona-vilanova-nykteris-girona",
+      "title": "Taller de còctels amb Mariona Vilanova (Nykteri's Cocktail Bar)",
+      "date": "2027-03-19",
+      "start_time": "17:30",
+      "source_url": "https://www.instagram.com/p/DhTCm19IW1E/",
+      "description": "Gastro Club Girona: cada participant prepara i tasta tres còctels (aperitiu, long drink i còctel d'autor). Places limitades, reserves a gastroclubgirona.com.",
       "status": "confirmed",
       "checked_on": "2026-12-23"
     }
