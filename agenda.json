@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T14:06:16Z",
+  "updated_at": "2026-12-23T14:07:33Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -16705,6 +16705,21 @@
         "Manel Camp"
       ],
       "description": "Homenatge al concert de Lluís Llach al Palau d'Esports."
+    },
+    {
+      "id": "2026-12-27-17-00-campanades-infantils-lloret",
+      "title": "Nadalia i la llegenda del Capità Carquinyoli + Campanades infantils",
+      "date": "2026-12-27",
+      "venue": "Fira de Nadal (passeig marítim)",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/p/DhSxnyzCHbC/",
+      "source_label": "@ajuntlloret",
+      "start_time": "17:00",
+      "description": "Espectacle familiar i, tot seguit, les primeres campanades infantils de Lloret amb raïm de la sort per als nens. Gratuït.",
+      "price": "Gratuït",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
     }
   ]
 }
