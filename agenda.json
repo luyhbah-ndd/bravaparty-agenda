@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T10:30:00Z",
+  "updated_at": "2026-12-23T10:40:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -9346,6 +9346,20 @@
       "source_label": "@chicdeluxeoriginal"
     },
     {
+      "venue": "El Federal Cafè – Sala Epik",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhOv6HEDdcR/",
+      "source_label": "@el_federal_cafe_figueres / @epik_figueres",
+      "checked_on": "2026-12-23",
+      "id": "2026-12-24-23-59-nit-de-nadal-federal-cafe-epik-figueres",
+      "title": "Nit de Nadal a El Federal Café",
+      "date": "2026-12-24",
+      "start_time": "23:59",
+      "description": "Després del sopar, la discoteca del poble: rumba i ambient de casa al carrer d'Alemanya."
+    },
+    {
       "id": "2026-12-24-nit-972-kinki-will-yu-lee-roto-el-club-girona",
       "title": "972 · Kinki · Will · Yu Lee · Roto",
       "date": "2026-12-24",
@@ -9886,6 +9900,23 @@
       "checked_on": "2026-12-03",
       "start_time": "22:00",
       "description": "Entrades a sunsetjazzclub.com"
+    },
+    {
+      "venue": "El Federal Cafè – Sala Epik",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhOv6HEDdcR/",
+      "source_label": "@el_federal_cafe_figueres / @epik_figueres",
+      "checked_on": "2026-12-23",
+      "id": "2026-12-25-23-30-nadal-dj-jordi-federal-cafe-epik-figueres",
+      "title": "Nadal amb DJ Jordi",
+      "date": "2026-12-25",
+      "start_time": "23:30",
+      "artists": [
+        "DJ Jordi"
+      ],
+      "description": "Nit de Nadal a la Sala Epik amb DJ Jordi."
     },
     {
       "id": "2026-12-25-23-55-la-tomatera-club-christmas-edition-origen-girona",
@@ -10600,6 +10631,23 @@
       "checked_on": "2026-12-23",
       "start_time": "23:30",
       "description": "Segona edició de la Fiesta Latina, l'última de l'any: música llatina amb DJ Lao i IamCubaa. Reserva de taula per DM."
+    },
+    {
+      "venue": "El Federal Cafè – Sala Epik",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhOv6HEDdcR/",
+      "source_label": "@el_federal_cafe_figueres / @epik_figueres",
+      "checked_on": "2026-12-23",
+      "id": "2026-12-26-23-30-sr-trombon-federal-cafe-epik-figueres",
+      "title": "Sr. Trombón en concert",
+      "date": "2026-12-26",
+      "start_time": "23:30",
+      "artists": [
+        "Sr. Trombón"
+      ],
+      "description": "Concert de rumba per Sant Esteve a El Federal Café."
     },
     {
       "id": "2026-12-26-nit-mishima-concert-de-nadal-salt",
