@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T12:42:23Z",
+  "updated_at": "2026-12-23T13:05:34Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -16545,6 +16545,48 @@
       "source_url": "https://www.instagram.com/p/DhSoQtJIrYC/",
       "source_label": "@gastroclubgirona",
       "checked_on": "2026-12-23",
+      "status": "confirmed"
+    },
+    {
+      "venue": "Charley's Bar",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "start_time": "00:15",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "source_label": "@charleysbar via @arionpda",
+      "checked_on": "2026-12-23",
+      "description": "Festa de Nadal a Charley's Bar, a partir de les 00:15.",
+      "id": "2026-12-24-00-15-nadal-charleys-bar-platja-d-aro",
+      "title": "Nit de Nadal a Charley's Bar",
+      "date": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "venue": "Charley's Bar",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "start_time": "00:15",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "source_label": "@charleysbar via @arionpda",
+      "checked_on": "2026-12-23",
+      "description": "Festa de Nadal a Charley's Bar, a partir de les 00:15.",
+      "id": "2026-12-25-00-15-nadal-charleys-bar-platja-d-aro",
+      "title": "Nadal a Charley's Bar",
+      "date": "2026-12-25",
+      "status": "confirmed"
+    },
+    {
+      "venue": "Charley's Bar",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "start_time": "00:15",
+      "source_url": "https://www.instagram.com/stories/arionpda/",
+      "source_label": "@charleysbar via @arionpda",
+      "checked_on": "2026-12-23",
+      "description": "Festa de Nadal a Charley's Bar, a partir de les 00:15.",
+      "id": "2026-12-26-00-15-nadal-charleys-bar-platja-d-aro",
+      "title": "Sant Esteve a Charley's Bar",
+      "date": "2026-12-26",
       "status": "confirmed"
     }
   ]
