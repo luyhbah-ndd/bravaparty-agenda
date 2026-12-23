@@ -10109,12 +10109,12 @@
       "id": "2026-12-25-nit-nadal-dj-office-la-sonora-figueres",
       "title": "Nadal amb DJ Office",
       "date": "2026-12-25",
-      "time_label": "Nit",
       "artists": [
         "DJ Office"
       ],
       "status": "confirmed",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-23",
+      "start_time": "23:30"
     },
     {
       "id": "2026-12-25-nit-karaoke-nadal-sant-antoni-pub-tossa",
@@ -10887,12 +10887,12 @@
       "id": "2026-12-26-nit-sant-esteve-dj-carrasco-la-sonora-figueres",
       "title": "Sant Esteve amb DJ Carrasco",
       "date": "2026-12-26",
-      "time_label": "Nit",
       "artists": [
         "DJ Carrasco"
       ],
       "status": "confirmed",
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-23",
+      "start_time": "23:30"
     },
     {
       "venue": "Casa Club",
