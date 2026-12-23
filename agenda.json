@@ -9692,7 +9692,6 @@
       "id": "2026-12-24-nit-972-kinki-will-yu-lee-roto-el-club-girona",
       "title": "972 · Kinki · Will · Yu Lee · Roto",
       "date": "2026-12-24",
-      "time_label": "Nit",
       "venue": "El Club (sala de dalt de Platea)",
       "municipality": "Girona",
       "comarca": "Gironès",
@@ -9701,8 +9700,10 @@
       "description": "Programació de desembre de la sala de dalt de Platea (techno i electrònica).",
       "source_url": "https://www.instagram.com/p/DgiU5PiqcpQ/",
       "source_label": "@elclubgirona",
-      "checked_on": "2026-12-04",
-      "artists": "Kinki, Will, Yu Lee, Roto"
+      "checked_on": "2026-12-23",
+      "artists": "Kinki, Will, Yu Lee, Roto",
+      "start_time": "00:30",
+      "end_time": "06:00"
     },
     {
       "id": "2026-12-24-00-00-52a-exposicio-de-pessebres-i-diorames-lloret-de-mar",
@@ -10467,7 +10468,6 @@
       "id": "2026-12-25-nit-krasi-friends-el-club-girona",
       "title": "Krasi & Friends",
       "date": "2026-12-25",
-      "time_label": "Nit",
       "venue": "El Club (sala de dalt de Platea)",
       "municipality": "Girona",
       "comarca": "Gironès",
@@ -10476,8 +10476,10 @@
       "description": "Programació de desembre de la sala de dalt de Platea (techno i electrònica).",
       "source_url": "https://www.instagram.com/p/DgiU5PiqcpQ/",
       "source_label": "@elclubgirona",
-      "checked_on": "2026-12-04",
-      "artists": "Krasi"
+      "checked_on": "2026-12-23",
+      "artists": "Krasi",
+      "start_time": "00:30",
+      "end_time": "06:00"
     },
     {
       "id": "2026-12-25-nit-magn-tic-techno-connection-boiler-room-especial-nadal-salt",
@@ -13302,10 +13304,12 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/origen.girona/",
       "source_label": "@origen.girona",
-      "checked_on": "2026-12-02",
+      "checked_on": "2026-12-23",
       "start_time": "01:00",
       "end_time": "07:00",
-      "description": "Nit del 31/12 a l'1/1, house i electrònica, esmorzar inclòs."
+      "description": "Nit del 31/12 a l'1/1, house i electrònica, esmorzar inclòs. Segons el post del 23/12: Gaku Baby porta el seu show, amb Falkone i Ale DJ a la cabina, de 01:00 a 07:00.",
+      "artists": "Gaku Baby's Show, Falkone, Ale DJ",
+      "price": "Des de 20 € amb 2 copes i esmorzar inclòs"
     },
     {
       "status": "confirmed",
