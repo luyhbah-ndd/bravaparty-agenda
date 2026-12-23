@@ -10089,7 +10089,6 @@
       "id": "2026-12-25-nit-rumba-beats-poca-soltes-girona",
       "title": "Rumba al Beats: Poca Soltes",
       "date": "2026-12-25",
-      "time_label": "Nit",
       "venue": "BEATS",
       "municipality": "Girona",
       "comarca": "Gironès",
@@ -10098,7 +10097,8 @@
       "source_url": "https://www.instagram.com/p/DgujAfoq-l4/",
       "source_label": "@beatsgirona",
       "status": "confirmed",
-      "checked_on": "2026-12-10"
+      "checked_on": "2026-12-23",
+      "start_time": "23:15"
     },
     {
       "venue": "La Sonora (Ronda Sud, 17)",
