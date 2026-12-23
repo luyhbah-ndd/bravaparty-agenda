@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T10:50:00Z",
+  "updated_at": "2026-12-23T11:05:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -9163,6 +9163,20 @@
       ]
     },
     {
+      "venue": "Sassy Social Club",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhQ5L4rkfQi/",
+      "source_label": "@sassysocialclub",
+      "checked_on": "2026-12-23",
+      "start_time": "01:00",
+      "id": "2026-12-24-01-00-grinch-tio-sassy-lloret",
+      "title": "Grinch & Tió",
+      "date": "2026-12-24",
+      "description": "Primera de les tres nits de Nadal a Sassy."
+    },
+    {
       "venue": "ONA Discoteca",
       "municipality": "L'Escala",
       "comarca": "Alt Empordà",
@@ -9535,6 +9549,20 @@
       "description": "Entrada prioritària amb anticipada fins a les 01:30.",
       "status": "confirmed",
       "checked_on": "2026-12-09"
+    },
+    {
+      "venue": "Sassy Social Club",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhQ5L4rkfQi/",
+      "source_label": "@sassysocialclub",
+      "checked_on": "2026-12-23",
+      "start_time": "01:00",
+      "id": "2026-12-25-01-00-all-i-want-is-sassy-lloret",
+      "title": "All I Want Is Sassy",
+      "date": "2026-12-25",
+      "description": "La nit de Nadal a Sassy, la segona de les tres cites."
     },
     {
       "id": "2026-12-25-17-00-sundown-christmas-edition-girona",
@@ -10074,6 +10102,20 @@
       "end_time": "06:00"
     },
     {
+      "venue": "Sassy Social Club",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhQ5L4rkfQi/",
+      "source_label": "@sassysocialclub",
+      "checked_on": "2026-12-23",
+      "start_time": "01:00",
+      "id": "2026-12-26-01-00-sant-esteve-sassy-lloret",
+      "title": "Sant Esteve a Sassy",
+      "date": "2026-12-26",
+      "description": "Tanca la trilogia nadalenca de Sassy."
+    },
+    {
       "id": "2026-12-26-10-30-recepcio-del-patge-reial-i-taller-de-fan-hostalric",
       "title": "Recepció del patge reial i taller de fanalets",
       "date": "2026-12-26",
@@ -10567,6 +10609,25 @@
       ],
       "status": "confirmed",
       "checked_on": "2026-12-09"
+    },
+    {
+      "id": "2026-12-26-22-00-festa-de-nadal-sala-mariscal-lestartit",
+      "title": "Festa de Nadal: grup sorpresa + Algo Más Duro",
+      "date": "2026-12-26",
+      "start_time": "22:00",
+      "venue": "Sala Mariscal",
+      "municipality": "L'Estartit",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Grup sorpresa (Creepy Gentleman, Hot Penguins, Backwards, Cala Vento, Xiprer, Ota Brown, Please Wait)",
+        "Algo Más Duro"
+      ],
+      "price": "3 € a taquilla",
+      "status": "confirmed",
+      "description": "A les 22.30 h, directe d'un grup inventat per l'ocasió amb músics de bandes de casa; a partir de la 1.30 h punxen els DJs d'Algo Más Duro.",
+      "source_url": "https://www.instagram.com/p/DhRCG3jDrm4/",
+      "source_label": "@salamariscal",
+      "checked_on": "2026-12-23"
     },
     {
       "id": "2026-12-26-23-00-reggaeton-origen-sant-esteve-millennium-sils",
@@ -12361,7 +12422,7 @@
     },
     {
       "status": "confirmed",
-      "checked_on": "2026-12-04",
+      "checked_on": "2026-12-23",
       "id": "2027-01-01-00-45-cap-d-any-2027-la-mirona-salt",
       "title": "Cap d'Any 2027 a La Mirona",
       "date": "2027-01-01",
@@ -12376,7 +12437,7 @@
         "DJ Office"
       ],
       "price": "21–28 € amb consumició (segons tram d'anticipada)",
-      "description": "Nit del 31/12. Obertura de portes 00:45. +18. Entrades a lamirona.cat"
+      "description": "Nit del 31/12. Obertura de portes 00:45. +18. Entrades a lamirona.cat Entrades anticipades exhaurides; a partir de les 2.30 h es vendran a taquilla (28 €) si s'allibera aforament."
     },
     {
       "id": "2027-01-01-01-00-cap-d-any-origen-technostars-girona",
