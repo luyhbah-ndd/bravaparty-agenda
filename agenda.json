@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T17:42:43Z",
+  "updated_at": "2026-12-23T17:43:46Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -17357,6 +17357,65 @@
       "start_time": "17:30",
       "source_url": "https://www.instagram.com/p/DhTCm19IW1E/",
       "description": "Gastro Club Girona: cada participant prepara i tasta tres còctels (aperitiu, long drink i còctel d'autor). Places limitades, reserves a gastroclubgirona.com.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2026-12-27-18-00-quina-de-nadal-castello-d-empuries",
+      "title": "Quina de Nadal",
+      "date": "2026-12-27",
+      "start_time": "18:00",
+      "venue": "Sala Polivalent",
+      "municipality": "Castelló d'Empúries",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/aj_castellodempuries/",
+      "source_label": "@aj_castellodempuries (story 22/12)",
+      "description": "Quina de Nadal amb servei de bar i rifes.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "venue": "Fira de Nadal (passeig marítim)",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/ajuntlloret/",
+      "source_label": "@ajuntlloret (story 23/12)",
+      "start_time": "17:00",
+      "end_time": "19:00",
+      "id": "2026-12-26-17-00-taller-barrets-de-cap-d-any-lloret-de-mar",
+      "title": "Taller de Nadal: barrets de Cap d'Any",
+      "date": "2026-12-26",
+      "description": "Taller infantil a la Fira de Nadal, de 17h a 19h.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "venue": "Fira de Nadal (passeig marítim)",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/ajuntlloret/",
+      "source_label": "@ajuntlloret (story 23/12)",
+      "start_time": "17:00",
+      "end_time": "19:00",
+      "id": "2027-01-02-17-00-taller-fanalets-de-reis-lloret-de-mar",
+      "title": "Taller de Nadal: fanalets de Reis",
+      "date": "2027-01-02",
+      "description": "Taller infantil a la Fira de Nadal, de 17h a 19h.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "venue": "Fira de Nadal (passeig marítim)",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "source_url": "https://www.instagram.com/ajuntlloret/",
+      "source_label": "@ajuntlloret (story 23/12)",
+      "start_time": "17:00",
+      "end_time": "19:00",
+      "id": "2027-01-09-17-00-taller-pintacares-lloret-de-mar",
+      "title": "Taller de Nadal: pintacares",
+      "date": "2027-01-09",
+      "description": "Taller infantil a la Fira de Nadal, de 17h a 19h.",
       "status": "confirmed",
       "checked_on": "2026-12-23"
     }
