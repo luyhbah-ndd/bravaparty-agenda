@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T10:20:00Z",
+  "updated_at": "2026-12-23T10:30:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -10584,6 +10584,24 @@
       "checked_on": "2026-12-23"
     },
     {
+      "venue": "Kandinsky Lounge Club",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "source_url": "https://www.instagram.com/p/DhP8Al8vBhH/",
+      "source_label": "@kandinskyloungeclub",
+      "id": "2026-12-26-nit-fiesta-latina-kandinsky-figueres",
+      "title": "Fiesta Latina",
+      "date": "2026-12-26",
+      "artists": [
+        "DJ Lao Mastermind",
+        "IamCubaa"
+      ],
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "start_time": "23:30",
+      "description": "Segona edició de la Fiesta Latina, l'última de l'any: música llatina amb DJ Lao i IamCubaa. Reserva de taula per DM."
+    },
+    {
       "id": "2026-12-26-nit-mishima-concert-de-nadal-salt",
       "title": "Mishima: concert de Nadal",
       "date": "2026-12-26",
@@ -10596,23 +10614,6 @@
       "checked_on": "2026-12-04",
       "time_label": "Nit",
       "artists": "Mishima"
-    },
-    {
-      "venue": "Kandinsky Lounge Club",
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "source_url": "https://www.instagram.com/p/DgnKlMaMDo7/",
-      "source_label": "@kandinskyloungeclub",
-      "time_label": "Nit",
-      "id": "2026-12-26-nit-fiesta-latina-kandinsky-figueres",
-      "title": "Fiesta Latina",
-      "date": "2026-12-26",
-      "artists": [
-        "DJ Lao",
-        "William López"
-      ],
-      "status": "confirmed",
-      "checked_on": "2026-12-07"
     },
     {
       "id": "2026-12-26-nit-soldout-costabrava-x-zsa-zsa-platja-d-aro",
@@ -12671,6 +12672,26 @@
       "source_label": "@allegoryofbeats · @origen.girona",
       "status": "confirmed",
       "checked_on": "2026-12-20"
+    },
+    {
+      "id": "2027-01-01-23-55-lost-signal-origen-girona",
+      "title": "Lost Signal: Euphorix & M4rkus",
+      "date": "2027-01-01",
+      "start_time": "23:55",
+      "end_time": "06:00",
+      "venue": "Origen",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Euphorix",
+        "M4rkus"
+      ],
+      "price": "Anticipada des de 6 € + despeses",
+      "status": "confirmed",
+      "description": "El primer divendres del 2027: hard groove, hard dance, neorave, hard trance i makina. Sense mòbils, +18.",
+      "source_url": "https://www.instagram.com/p/DhLcbMsp-D6/",
+      "source_label": "@allegoryofbeats / @origen.girona",
+      "checked_on": "2026-12-23"
     },
     {
       "status": "confirmed",
