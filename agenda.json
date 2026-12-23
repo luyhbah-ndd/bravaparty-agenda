@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T16:19:08Z",
+  "updated_at": "2026-12-23T16:20:40Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -13267,7 +13267,8 @@
       ],
       "description": "La festa de Cap d'Any de les entitats de Sant Feliu, amb banda en directe i DJ.",
       "source_label": "@santfeliuradio · @uuhquexungu",
-      "source_url": "https://www.instagram.com/p/Dg61Dp8I1au/"
+      "source_url": "https://www.instagram.com/p/Dg61Dp8I1au/",
+      "price": "Anticipada fins al 30/12: 15 € sense consumició o 18 € amb consumició; el 31 puja"
     },
     {
       "status": "confirmed",
@@ -17281,6 +17282,22 @@
       "source_url": "https://www.instagram.com/ajuntamentdepalamosisantjoan/",
       "source_label": "@ajuntamentdepalamosisantjoan (story 23/12)",
       "description": "Parc infantil amb jocs, inflables i activitats nadalenques per a infants de 0 a 12 anys, del 27 al 30 de desembre. Horari per confirmar.",
+      "status": "confirmed",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2027-01-09-12-00-fem-1-any-canela-fina-la-bisbal",
+      "title": "Fem 1 any! Presentació de la ginebra Sa Tuna + DJ i tapes",
+      "date": "2027-01-09",
+      "start_time": "12:00",
+      "end_time": "16:00",
+      "venue": "Atelier Gastronòmic de Canela Fina",
+      "municipality": "La Bisbal d'Empordà",
+      "comarca": "Baix Empordà",
+      "source_url": "https://www.instagram.com/activitats_baixemporda/",
+      "source_label": "@activitats_baixemporda (story 23/12)",
+      "artists": "Joel DJ",
+      "description": "Primer aniversari de l'Atelier de Canela Fina: a les 12h, presentació del projecte Ginebra Sa Tuna i còctel de benvinguda; de 13h a 16h, tapes i sessió de free jazz en vinil amb Joel DJ.",
       "status": "confirmed",
       "checked_on": "2026-12-23"
     }
