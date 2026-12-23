@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T10:32:03Z",
+  "updated_at": "2026-12-23T10:52:26Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -16232,6 +16232,21 @@
       "description": "Obertura de portes a les 20 h. Entrades a La Mirona i woutick.",
       "source_url": "https://www.instagram.com/stories/salalamirona/",
       "source_label": "Story @salalamirona",
+      "checked_on": "2026-12-23",
+      "status": "confirmed"
+    },
+    {
+      "id": "2027-01-04-18-00-campament-reial-calonge",
+      "title": "Campament Reial i arribada dels Carters Reials",
+      "date": "2027-01-04",
+      "start_time": "18:00",
+      "venue": "El Collet",
+      "municipality": "Calonge i Sant Antoni",
+      "comarca": "Baix Empordà",
+      "price": "Gratuït amb entrada prèvia (aforament limitat)",
+      "description": "De 18 a 21 h. Entrades: empadronats 28-29/12 a les oficines de Turisme (Sant Antoni) i Cultura (Calonge); en línia a calongeisantantoni.cat des del 30/12 a les 9.30 h. Màxim 4 per família.",
+      "source_url": "https://www.instagram.com/p/DhSb7AhAOS_/",
+      "source_label": "@ajcalongeisantantoni",
       "checked_on": "2026-12-23",
       "status": "confirmed"
     }
