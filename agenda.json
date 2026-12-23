@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T10:28:11Z",
+  "updated_at": "2026-12-23T10:32:03Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -16193,6 +16193,43 @@
       "checked_on": "2026-12-23",
       "status": "confirmed",
       "time_label": "Nit"
+    },
+    {
+      "id": "2027-04-16-nit-orchestra-fireluche-strenes-girona",
+      "title": "Orchestra Fireluche 25 · Festival Strenes",
+      "date": "2027-04-16",
+      "venue": "Auditori de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Orchestra Fireluche"
+      ],
+      "price": "Entrades a festivalstrenes.cat",
+      "source_url": "https://www.festivalstrenes.cat/",
+      "source_label": "festivalstrenes.cat",
+      "checked_on": "2026-12-23",
+      "status": "confirmed",
+      "time_label": "Nit"
+    },
+    {
+      "id": "2027-01-29-20-00-radikal-fest-la-mirona-salt",
+      "title": "Radikal Fest: Soziedad Alkoholika, Kaos Urbano, KOP, Último Rekurso",
+      "date": "2027-01-29",
+      "start_time": "20:00",
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "artists": [
+        "Soziedad Alkoholika",
+        "Kaos Urbano",
+        "KOP",
+        "Último Rekurso"
+      ],
+      "description": "Obertura de portes a les 20 h. Entrades a La Mirona i woutick.",
+      "source_url": "https://www.instagram.com/stories/salalamirona/",
+      "source_label": "Story @salalamirona",
+      "checked_on": "2026-12-23",
+      "status": "confirmed"
     }
   ]
 }
