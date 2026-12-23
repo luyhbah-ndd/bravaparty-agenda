@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T12:33:38Z",
+  "updated_at": "2026-12-23T12:42:23Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -16530,6 +16530,21 @@
       "artists": [
         "Grrz"
       ],
+      "status": "confirmed"
+    },
+    {
+      "id": "2027-02-20-10-00-taller-arrossos-gastroclub-girona",
+      "title": "Taller d'arrossos amb Tomàs Brull",
+      "date": "2027-02-20",
+      "start_time": "10:00",
+      "venue": "Centre del Foment",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "price": "Places limitades (gastroclubgirona.com)",
+      "description": "Dos arrossos diferents: sofregit, brou i picada.",
+      "source_url": "https://www.instagram.com/p/DhSoQtJIrYC/",
+      "source_label": "@gastroclubgirona",
+      "checked_on": "2026-12-23",
       "status": "confirmed"
     }
   ]
