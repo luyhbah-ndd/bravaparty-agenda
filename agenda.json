@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T13:33:46Z",
+  "updated_at": "2026-12-23T14:06:16Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -12731,13 +12731,13 @@
       "comarca": "Gironès",
       "source_url": "https://www.larevogirona.com/en/new-years-eve-girona-dinner-party/",
       "source_label": "larevogirona.com",
-      "price": "115 €",
+      "price": "Complet (115 €)",
       "artists": [
         "DJ Vangelderen"
       ],
-      "description": "Sopar de gala, raïm, cotilló i festa amb DJ fins a les 2 h.",
+      "description": "Entrades exhaurides. Sopar de gala, raïm, cotilló i festa amb DJ fins a les 2 h.",
       "status": "confirmed",
-      "checked_on": "2026-12-04",
+      "checked_on": "2026-12-23",
       "time_label": "Nit"
     },
     {
@@ -13076,6 +13076,21 @@
       "source_label": "@malavida_platjadaro via @arionpda",
       "status": "confirmed",
       "checked_on": "2026-12-09"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "id": "2027-01-01-00-00-gran-festa-cap-d-any-casino-girona",
+      "title": "Gran Festa de Cap d'Any a Casino Girona",
+      "date": "2027-01-01",
+      "start_time": "00:00",
+      "time_label": "Fins a la matinada",
+      "venue": "Casino Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "description": "Dos ambients al centre de Girona, amb esmorzar per qui aguanti.",
+      "source_label": "@casinogirona",
+      "source_url": "https://www.instagram.com/p/DhCgx1DsXC3/"
     },
     {
       "id": "2027-01-01-00-30-cap-d-any-lloret-de-mar",
@@ -16188,6 +16203,23 @@
       "time_label": "Nit"
     },
     {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "comarca": "Pla de l'Estany",
+      "time_label": "Nit",
+      "source_label": "@topgirona",
+      "source_url": "https://www.instagram.com/p/DhNX78DgITy/",
+      "id": "2027-04-16-nit-brams-festival-recondit-crespia",
+      "title": "Brams (Festival Recòndit)",
+      "date": "2027-04-16",
+      "venue": "Crespià",
+      "municipality": "Crespià",
+      "artists": [
+        "Brams"
+      ],
+      "description": "Presenten «Tornar-hi, tornar-hi, tornar-hi». Amb grup teloner."
+    },
+    {
       "id": "2027-04-17-nit-strenes-figa-flawas-salt",
       "title": "Figa Flawas · Festival Strenes",
       "date": "2027-04-17",
@@ -16607,6 +16639,23 @@
       "checked_on": "2026-12-11"
     },
     {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "comarca": "Pla de l'Estany",
+      "time_label": "Nit",
+      "source_label": "@topgirona",
+      "source_url": "https://www.instagram.com/p/DhNX78DgITy/",
+      "id": "2027-05-29-nit-manu-guix-festival-recondit-serinya",
+      "title": "Manu Guix en acústic (Festival Recòndit)",
+      "date": "2027-05-29",
+      "venue": "Pla de Martís",
+      "municipality": "Serinyà",
+      "artists": [
+        "Manu Guix"
+      ],
+      "description": "Repertori propi, versions i peticions del públic."
+    },
+    {
       "id": "2027-05-30-18-00-monstrua-fabulosa-girona",
       "title": "Monstrua fabulosa",
       "date": "2027-05-30",
@@ -16637,6 +16686,25 @@
       "start_time": "19:00",
       "price": "Entrades a istiu.com",
       "status": "confirmed"
+    },
+    {
+      "status": "confirmed",
+      "checked_on": "2026-12-23",
+      "comarca": "Pla de l'Estany",
+      "time_label": "Nit",
+      "source_label": "@topgirona",
+      "source_url": "https://www.instagram.com/p/DhNX78DgITy/",
+      "id": "2027-07-17-nit-llach-gener-76-festival-recondit-fontcoberta",
+      "title": "Llach – Gener 76 (Festival Recòndit)",
+      "date": "2027-07-17",
+      "venue": "Fontcoberta",
+      "municipality": "Fontcoberta",
+      "artists": [
+        "Gemma Humet",
+        "Joan Reig",
+        "Manel Camp"
+      ],
+      "description": "Homenatge al concert de Lluís Llach al Palau d'Esports."
     }
   ]
 }
