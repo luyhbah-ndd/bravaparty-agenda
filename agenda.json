@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-24T11:13:04Z",
+  "updated_at": "2026-12-24T11:15:49Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -10482,23 +10482,9 @@
       "end_time": "06:00"
     },
     {
-      "id": "2026-12-25-nit-magn-tic-techno-connection-boiler-room-especial-nadal-salt",
-      "title": "Magnètic: techno connection (Boiler Room especial Nadal)",
-      "date": "2026-12-25",
-      "venue": "La Mirona (Mirona Clubs)",
-      "municipality": "Salt",
-      "comarca": "Gironès",
-      "status": "confirmed",
-      "source_url": "https://lamirona.cat/",
-      "source_label": "lamirona.cat",
-      "checked_on": "2026-12-04",
-      "time_label": "Nit"
-    },
-    {
       "id": "2026-12-25-nit-nadal-solidari-millennium-sils",
       "title": "Nadal Solidari: festival solidari",
       "date": "2026-12-25",
-      "time_label": "Nit",
       "venue": "Ultraclub Millennium",
       "municipality": "Sils",
       "comarca": "Selva",
@@ -10514,7 +10500,9 @@
       "source_url": "https://www.instagram.com/ultraclubmillennium/reel/Dgsm2iKABDl/",
       "source_label": "@ultraclubmillennium",
       "status": "confirmed",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-24",
+      "start_time": "23:00",
+      "end_time": "05:00"
     },
     {
       "venue": "Mala Vida",
@@ -11335,18 +11323,19 @@
       "id": "2026-12-26-nit-soldout-costabrava-x-zsa-zsa-platja-d-aro",
       "title": "Soldout Costa Brava x Zsa Zsa: Juanpa Claret & Gerard Roig",
       "date": "2026-12-26",
-      "time_label": "Nit",
       "venue": "Zsa Zsa",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/stories/arionpda/",
-      "source_label": "@zsazsadiscotheque via @arionpda",
+      "source_url": "https://zsazsadiscotheque.com/esdeveniments/sold-out/",
+      "source_label": "zsazsadiscotheque.com",
       "status": "confirmed",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-24",
       "artists": [
         "Juanpa Claret",
         "Gerard Roig"
-      ]
+      ],
+      "start_time": "01:00",
+      "end_time": "06:00"
     },
     {
       "venue": "La Mirona",
@@ -11386,14 +11375,16 @@
       "venue": "Casa Club",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/casaclubpda/",
-      "source_label": "@casaclubpda",
+      "source_url": "https://site.fourvenues.com/casa-club-pda/events",
+      "source_label": "Fourvenues · @casaclubpda",
       "id": "2026-12-26-nit-casa-club-platja-d-aro",
       "title": "Casoplón: nit de Sant Esteve a Casa Club",
       "date": "2026-12-26",
       "status": "confirmed",
-      "checked_on": "2026-12-23",
-      "time_label": "Nit"
+      "checked_on": "2026-12-24",
+      "start_time": "00:00",
+      "end_time": "06:00",
+      "description": "Nit de dissabte 26. Entrades a Fourvenues."
     },
     {
       "id": "2026-12-26-nit-especial-vacances-nadal-arena-blanes",
@@ -12814,15 +12805,16 @@
       "id": "2026-12-31-nit-cap-d-any-zsa-zsa",
       "title": "Cap d'Any a Zsa Zsa",
       "date": "2026-12-31",
-      "time_label": "Nit",
       "venue": "Zsa Zsa",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
-      "price": "Entrades i reserves VIP a zsazsadiscotheque.com",
-      "source_url": "https://www.instagram.com/zsazsadiscotheque/",
-      "source_label": "@zsazsadiscotheque",
+      "price": "Anticipades des de 15 €; VIP a zsazsadiscotheque.com",
+      "source_url": "https://zsazsadiscotheque.com/esdeveniments/cap-dany-2026/",
+      "source_label": "zsazsadiscotheque.com",
       "status": "confirmed",
-      "checked_on": "2026-12-09"
+      "checked_on": "2026-12-24",
+      "start_time": "01:00",
+      "end_time": "06:00"
     },
     {
       "venue": "Kandinsky Lounge Club",
@@ -15372,11 +15364,11 @@
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
       "price": "Entrades a zsazsadiscotheque.com",
-      "description": "Desmayo Fest repeteix a Zsa Zsa després de la festa de Nadal.",
+      "description": "Desmayo Fest repeteix a Zsa Zsa després de la festa de Nadal. L'horari habitual del local és de 01:00 a 06:00.",
       "source_url": "https://www.instagram.com/p/DhTJ6HsiD74/",
       "source_label": "@zsazsadiscotheque · @desmayo_fest",
       "status": "confirmed",
-      "checked_on": "2026-12-23"
+      "checked_on": "2026-12-24"
     },
     {
       "venue": "Espai Ridaura",
