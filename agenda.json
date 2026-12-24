@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-23T22:08:22Z",
+  "updated_at": "2026-12-24T11:13:04Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -12078,19 +12078,19 @@
     {
       "title": "Els Pastorets dels Showboys: «20 anys no han estat res! La saga continua»",
       "start_time": "20:00",
-      "venue": "Per confirmar (habitualment Teatre La Gorga)",
+      "venue": "Teatre La Gorga",
       "municipality": "Palamós",
       "comarca": "Baix Empordà",
       "artists": [
         "Showboys"
       ],
       "description": "Els Pastorets més gamberros i palamosins, plens d'humor local.",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-palamos/272346",
-      "source_label": "surtdecasa.cat",
+      "source_url": "https://www.radiocapital.cat/palamos-obrira-el-parc-infantil-de-nadal-del-27-al-30-de-desembre-amb-inflables-atraccions-i-una-ludoteca/",
+      "source_label": "Ràdio Capital",
       "id": "2026-12-28-20-00-pastorets-showboys-palamos",
       "date": "2026-12-28",
       "status": "confirmed",
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-24"
     },
     {
       "id": "2026-12-28-23-00-mandie-blues-aces-can-shelabi-cadaques",
@@ -12255,19 +12255,19 @@
     {
       "title": "Els Pastorets dels Showboys: «20 anys no han estat res! La saga continua»",
       "start_time": "20:00",
-      "venue": "Per confirmar (habitualment Teatre La Gorga)",
+      "venue": "Teatre La Gorga",
       "municipality": "Palamós",
       "comarca": "Baix Empordà",
       "artists": [
         "Showboys"
       ],
       "description": "Els Pastorets més gamberros i palamosins, plens d'humor local.",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-palamos/272346",
-      "source_label": "surtdecasa.cat",
+      "source_url": "https://www.radiocapital.cat/palamos-obrira-el-parc-infantil-de-nadal-del-27-al-30-de-desembre-amb-inflables-atraccions-i-una-ludoteca/",
+      "source_label": "Ràdio Capital",
       "id": "2026-12-29-20-00-pastorets-showboys-palamos",
       "date": "2026-12-29",
       "status": "confirmed",
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-24"
     },
     {
       "id": "2026-12-29-21-30-micro-obert-can-shelabi-cadaques",
@@ -12357,19 +12357,19 @@
     {
       "title": "Els Pastorets dels Showboys: «20 anys no han estat res! La saga continua»",
       "start_time": "20:00",
-      "venue": "Per confirmar (habitualment Teatre La Gorga)",
+      "venue": "Teatre La Gorga",
       "municipality": "Palamós",
       "comarca": "Baix Empordà",
       "artists": [
         "Showboys"
       ],
       "description": "Els Pastorets més gamberros i palamosins, plens d'humor local.",
-      "source_url": "https://surtdecasa.cat/emporda/agenda/2026/nadal-palamos/272346",
-      "source_label": "surtdecasa.cat",
+      "source_url": "https://www.radiocapital.cat/palamos-obrira-el-parc-infantil-de-nadal-del-27-al-30-de-desembre-amb-inflables-atraccions-i-una-ludoteca/",
+      "source_label": "Ràdio Capital",
       "id": "2026-12-30-20-00-pastorets-showboys-palamos",
       "date": "2026-12-30",
       "status": "confirmed",
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-24"
     },
     {
       "id": "2026-12-31-00-30-cap-d-any-la-lluna-begur",
@@ -17257,57 +17257,65 @@
       "id": "2026-12-27-dia-parc-infantil-de-nadal-nau-dels-50-metres-palamos",
       "title": "Parc Infantil de Nadal de Palamós",
       "date": "2026-12-27",
-      "time_label": "Dia",
       "venue": "Nau dels 50 metres",
       "municipality": "Palamós",
       "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/ajuntamentdepalamosisantjoan/",
-      "source_label": "@ajuntamentdepalamosisantjoan (story 23/12)",
-      "description": "Parc infantil amb jocs, inflables i activitats nadalenques per a infants de 0 a 12 anys, del 27 al 30 de desembre. Horari per confirmar.",
+      "source_url": "https://infopalamos.cat/tot-a-punt-per-a-la-posada-en-marxa-del-parc-infantil-de-nadal-a-la-nau-dels-50-metres-amb-jocs-i-activitats-nadalenques/",
+      "source_label": "infopalamos.cat",
+      "description": "Parc infantil amb jocs recreatius, atraccions i inflables per a infants de 0 a 12 anys, i ludoteca per als de 0 a 3. Cada tarda de 17h a 20h.",
       "status": "confirmed",
-      "checked_on": "2026-12-23"
+      "checked_on": "2026-12-24",
+      "start_time": "17:00",
+      "end_time": "20:00",
+      "price": "3 € per infant; acompanyants gratis (entrades a l'accés)"
     },
     {
       "id": "2026-12-28-dia-parc-infantil-de-nadal-nau-dels-50-metres-palamos",
       "title": "Parc Infantil de Nadal de Palamós",
       "date": "2026-12-28",
-      "time_label": "Dia",
       "venue": "Nau dels 50 metres",
       "municipality": "Palamós",
       "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/ajuntamentdepalamosisantjoan/",
-      "source_label": "@ajuntamentdepalamosisantjoan (story 23/12)",
-      "description": "Parc infantil amb jocs, inflables i activitats nadalenques per a infants de 0 a 12 anys, del 27 al 30 de desembre. Horari per confirmar.",
+      "source_url": "https://infopalamos.cat/tot-a-punt-per-a-la-posada-en-marxa-del-parc-infantil-de-nadal-a-la-nau-dels-50-metres-amb-jocs-i-activitats-nadalenques/",
+      "source_label": "infopalamos.cat",
+      "description": "Parc infantil amb jocs recreatius, atraccions i inflables per a infants de 0 a 12 anys, i ludoteca per als de 0 a 3. Cada tarda de 17h a 20h.",
       "status": "confirmed",
-      "checked_on": "2026-12-23"
+      "checked_on": "2026-12-24",
+      "start_time": "17:00",
+      "end_time": "20:00",
+      "price": "3 € per infant; acompanyants gratis (entrades a l'accés)"
     },
     {
       "id": "2026-12-29-dia-parc-infantil-de-nadal-nau-dels-50-metres-palamos",
       "title": "Parc Infantil de Nadal de Palamós",
       "date": "2026-12-29",
-      "time_label": "Dia",
       "venue": "Nau dels 50 metres",
       "municipality": "Palamós",
       "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/ajuntamentdepalamosisantjoan/",
-      "source_label": "@ajuntamentdepalamosisantjoan (story 23/12)",
-      "description": "Parc infantil amb jocs, inflables i activitats nadalenques per a infants de 0 a 12 anys, del 27 al 30 de desembre. Horari per confirmar.",
+      "source_url": "https://infopalamos.cat/tot-a-punt-per-a-la-posada-en-marxa-del-parc-infantil-de-nadal-a-la-nau-dels-50-metres-amb-jocs-i-activitats-nadalenques/",
+      "source_label": "infopalamos.cat",
+      "description": "Parc infantil amb jocs recreatius, atraccions i inflables per a infants de 0 a 12 anys, i ludoteca per als de 0 a 3. Cada tarda de 17h a 20h.",
       "status": "confirmed",
-      "checked_on": "2026-12-23"
+      "checked_on": "2026-12-24",
+      "start_time": "17:00",
+      "end_time": "20:00",
+      "price": "3 € per infant; acompanyants gratis (entrades a l'accés)"
     },
     {
       "id": "2026-12-30-dia-parc-infantil-de-nadal-nau-dels-50-metres-palamos",
       "title": "Parc Infantil de Nadal de Palamós",
       "date": "2026-12-30",
-      "time_label": "Dia",
       "venue": "Nau dels 50 metres",
       "municipality": "Palamós",
       "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/ajuntamentdepalamosisantjoan/",
-      "source_label": "@ajuntamentdepalamosisantjoan (story 23/12)",
-      "description": "Parc infantil amb jocs, inflables i activitats nadalenques per a infants de 0 a 12 anys, del 27 al 30 de desembre. Horari per confirmar.",
+      "source_url": "https://infopalamos.cat/tot-a-punt-per-a-la-posada-en-marxa-del-parc-infantil-de-nadal-a-la-nau-dels-50-metres-amb-jocs-i-activitats-nadalenques/",
+      "source_label": "infopalamos.cat",
+      "description": "Parc infantil amb jocs recreatius, atraccions i inflables per a infants de 0 a 12 anys, i ludoteca per als de 0 a 3. Cada tarda de 17h a 20h.",
       "status": "confirmed",
-      "checked_on": "2026-12-23"
+      "checked_on": "2026-12-24",
+      "start_time": "17:00",
+      "end_time": "20:00",
+      "price": "3 € per infant; acompanyants gratis (entrades a l'accés)"
     },
     {
       "id": "2027-01-09-12-00-fem-1-any-canela-fina-la-bisbal",
@@ -18745,6 +18753,22 @@
       "description": "Festa de Cap d'Any organitzada per la UD Cassà, de 00:30 a 06:00.",
       "status": "confirmed",
       "checked_on": "2026-12-23"
+    },
+    {
+      "id": "2027-05-08-20-00-ignatius-farray-fascismo-del-bueno-sonats-sant-feliu-de-guixols",
+      "title": "Ignatius Farray: «Fascismo del bueno» (SONATS 2027)",
+      "date": "2027-05-08",
+      "start_time": "20:00",
+      "venue": "Sala Las Vegas (C/ Cristòfol Colom, 11)",
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "artists": "Ignatius Farray",
+      "price": "20 € + 2 € de gestió",
+      "source_url": "https://www.atrapalo.com/entradas/ignatius-farray-fascismo-del-bueno-sonats-2027_e4958085/",
+      "source_label": "Atrapalo",
+      "description": "Monòleg d'Ignatius Farray dins el cicle de comèdia SONATS. Durada: 90 minuts.",
+      "status": "confirmed",
+      "checked_on": "2026-12-24"
     }
   ]
 }
