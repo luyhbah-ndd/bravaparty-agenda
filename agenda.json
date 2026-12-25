@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-25T15:15:00Z",
+  "updated_at": "2026-12-25T16:05:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -1343,18 +1343,18 @@
       "venue": "Mala Vida",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/p/DhTOgKgqELd/",
-      "source_label": "@malavida_platjadaro",
+      "source_url": "https://www.instagram.com/malavida_platjadaro/",
+      "source_label": "@malavida_platjadaro (story 25/12)",
       "id": "2026-12-25-nit-nadals-de-mala-vida-tito-pianas-platja-d-aro",
       "title": "Els Nadals de Mala Vida: Deejay Tito Planas",
       "date": "2026-12-25",
       "artists": [
         "Deejay Tito Planas"
       ],
-      "description": "Reserves de zona privada per WhatsApp 651 840 498.",
+      "description": "Obren portes a les 22:30. Reserves de zona privada per WhatsApp 651 840 498.",
       "status": "confirmed",
-      "checked_on": "2026-12-23",
-      "start_time": "23:30"
+      "checked_on": "2026-12-25",
+      "start_time": "22:30"
     },
     {
       "id": "2026-12-26-nit-haus-of-beat-el-club-girona",
@@ -7680,7 +7680,7 @@
       "price": "Entrada gratuïta",
       "description": "Després dels torrons, festa al carrer: obren a les 18h, rumba en directe amb DCALLE a les 19h i DJ set de Juanpa Claret i Gerard Roig. Servei de bar i regals, tot a l'aire lliure.",
       "status": "confirmed",
-      "checked_on": "2026-12-23"
+      "checked_on": "2026-12-25"
     },
     {
       "venue": "El Bar de La Cate",
