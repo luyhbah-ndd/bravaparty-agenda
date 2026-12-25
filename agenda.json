@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-24T11:30:00Z",
+  "updated_at": "2026-12-25T15:15:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -9507,6 +9507,74 @@
       "description": "Monòleg d'Ignatius Farray dins el cicle de comèdia SONATS. Durada: 90 minuts.",
       "status": "confirmed",
       "checked_on": "2026-12-24"
+    },
+    {
+      "id": "2026-12-30-nit-dj-lady-groove-la-frontera-cadaques",
+      "title": "DJ Lady Groove a La Frontera",
+      "date": "2026-12-30",
+      "time_label": "Nit",
+      "venue": "La Frontera (C/ Miquel Rosset, 22)",
+      "municipality": "Cadaqués",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "DJ Lady Groove"
+      ],
+      "description": "Dimecres de festes amb sessió de DJ Lady Groove. El bar obre a les 22 h.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/lafronteracadaques/",
+      "source_label": "@lafronteracadaques",
+      "checked_on": "2026-12-25"
+    },
+    {
+      "id": "2026-12-31-nit-dj-kokopelli-la-frontera-cadaques",
+      "title": "Cap d'Any a La Frontera amb DJ Kokopelli",
+      "date": "2026-12-31",
+      "time_label": "Nit",
+      "venue": "La Frontera (C/ Miquel Rosset, 22)",
+      "municipality": "Cadaqués",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "DJ Kokopelli"
+      ],
+      "description": "Nit de Cap d'Any amb sessió de DJ Kokopelli. El bar obre a les 22 h.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/lafronteracadaques/",
+      "source_label": "@lafronteracadaques",
+      "checked_on": "2026-12-25"
+    },
+    {
+      "id": "2027-01-01-nit-dj-yerson-la-frontera-cadaques",
+      "title": "DJ Yerson a La Frontera",
+      "date": "2027-01-01",
+      "time_label": "Nit",
+      "venue": "La Frontera (C/ Miquel Rosset, 22)",
+      "municipality": "Cadaqués",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "DJ Yerson"
+      ],
+      "description": "Primera nit de l'any amb sessió de DJ Yerson. El bar obre a les 22 h.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/lafronteracadaques/",
+      "source_label": "@lafronteracadaques",
+      "checked_on": "2026-12-25"
+    },
+    {
+      "id": "2027-01-02-nit-dj-tena-la-frontera-cadaques",
+      "title": "DJ Tena a La Frontera",
+      "date": "2027-01-02",
+      "time_label": "Nit",
+      "venue": "La Frontera (C/ Miquel Rosset, 22)",
+      "municipality": "Cadaqués",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "DJ Tena"
+      ],
+      "description": "Dissabte de festes amb sessió de DJ Tena. El bar obre a les 22 h.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/lafronteracadaques/",
+      "source_label": "@lafronteracadaques",
+      "checked_on": "2026-12-25"
     }
   ]
 }
