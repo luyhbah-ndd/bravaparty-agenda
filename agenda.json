@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-29T14:55:31Z",
+  "updated_at": "2026-12-29T14:55:42Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -5159,6 +5159,21 @@
       "checked_on": "2026-12-06",
       "start_time": "17:30",
       "description": "De 17.30 a 20 h; cavalcada el 5/1 a les 17.30 h a la pl. Major"
+    },
+    {
+      "id": "2027-01-04-18-00-campament-reial-calonge",
+      "title": "Campament Reial i arribada dels Carters Reials",
+      "date": "2027-01-04",
+      "start_time": "18:00",
+      "venue": "El Collet",
+      "municipality": "Calonge i Sant Antoni",
+      "comarca": "Baix Empordà",
+      "price": "Gratuït amb entrada prèvia (aforament limitat)",
+      "description": "De 18 a 21 h. Entrades: empadronats 28-29/12 a les oficines de Turisme (Sant Antoni) i Cultura (Calonge); en línia a calongeisantantoni.cat des del 30/12 a les 9.30 h. Màxim 4 per família.",
+      "source_url": "https://www.instagram.com/p/DhSb7AhAOS_/",
+      "source_label": "@ajcalongeisantantoni",
+      "checked_on": "2026-12-23",
+      "status": "confirmed"
     },
     {
       "id": "2027-01-05-00-00-blitzzy-nit-de-reis-blitz-banyoles",
