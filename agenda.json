@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-29T07:55:00Z",
+  "updated_at": "2026-12-29T12:17:32Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -10021,6 +10021,220 @@
       "source_url": "https://surtdecasa.cat/girona/agenda/2027/cavalcada-de-reis-riells-i-viabrea/273282",
       "source_label": "surtdecasa.cat",
       "checked_on": "2026-12-29"
+    },
+    {
+      "id": "2026-12-31-23-30-cap-d-any-a-castello-d-empuries-dj-owlow-campanades-i-four-fiesta-castello-d-empuries",
+      "title": "Cap d'Any a Castelló d'Empúries: DJ Owlow, campanades i Four Fiesta",
+      "date": "2026-12-31",
+      "start_time": "23:30",
+      "venue": "Plaça Mossèn Cinto Verdaguer (i Sala Polivalent a les 00:45)",
+      "municipality": "Castelló d'Empúries",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhfXh1jFTgk/",
+      "source_label": "@aj_castellodempuries",
+      "checked_on": "2026-12-29",
+      "description": "23:30 DJ Owlow a la plaça; 00:00 campanades i brindis; 00:45 concert de Four Fiesta i DJ Owlow a la Sala Polivalent.",
+      "artists": [
+        "DJ Owlow",
+        "Four Fiesta"
+      ]
+    },
+    {
+      "id": "2026-12-31-23-45-cap-d-any-a-sant-narcis-amb-apaloseco-music-i-dj-geel-girona",
+      "title": "Cap d'Any a Sant Narcís amb Apaloseco Music i DJ Geel",
+      "date": "2026-12-31",
+      "start_time": "23:45",
+      "venue": "Plaça de l'Assumpció",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dhga9Dso0ll/",
+      "source_label": "@gironacultura",
+      "checked_on": "2026-12-29",
+      "artists": [
+        "Apaloseco Music",
+        "DJ Geel"
+      ]
+    },
+    {
+      "id": "2026-12-31-00-30-cap-d-any-2027-al-federal-cafe-sala-epik-figueres",
+      "title": "Cap d'Any 2027 al Federal Cafè – Sala Epik",
+      "date": "2026-12-31",
+      "start_time": "00:30",
+      "venue": "Federal Cafè – Sala Epik (C/ d'Alemanya, 18)",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dhgix-tt7za/",
+      "source_label": "@epik_figueres",
+      "checked_on": "2026-12-29",
+      "price": "Entrada gratuïta"
+    },
+    {
+      "id": "2026-12-31-00-00-cap-d-any-a-can-shelabi-amb-pata-cabra-cadaques",
+      "title": "Cap d'Any a Can Shelabi amb Pata Cabra",
+      "date": "2026-12-31",
+      "start_time": "00:00",
+      "venue": "Can Shelabi (Riera de Sant Vicenç, 9)",
+      "municipality": "Cadaqués",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dhc316xhS7W/",
+      "source_label": "@canshelabi",
+      "checked_on": "2026-12-29",
+      "artists": [
+        "Leila Claud",
+        "Ku4tro",
+        "Roberto Olori",
+        "Pepe J. Gómez"
+      ]
+    },
+    {
+      "id": "2026-12-30-22-00-karaoke-a-can-shelabi-cadaques",
+      "title": "Karaoke a Can Shelabi",
+      "date": "2026-12-30",
+      "start_time": "22:00",
+      "venue": "Can Shelabi (Riera de Sant Vicenç, 9)",
+      "municipality": "Cadaqués",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhXm5oupGtZ/",
+      "source_label": "@canshelabi",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "2027-01-02-23-00-band-the-duo-a-can-shelabi-cadaques",
+      "title": "Band the Duo a Can Shelabi",
+      "date": "2027-01-02",
+      "start_time": "23:00",
+      "venue": "Can Shelabi (Riera de Sant Vicenç, 9)",
+      "municipality": "Cadaqués",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhXm5oupGtZ/",
+      "source_label": "@canshelabi",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "2027-01-05-22-00-clara-botelho-i-pablo-pianista-a-can-shelabi-cadaques",
+      "title": "Clara Botelho i Pablo Pianista a Can Shelabi",
+      "date": "2027-01-05",
+      "start_time": "22:00",
+      "venue": "Can Shelabi (Riera de Sant Vicenç, 9)",
+      "municipality": "Cadaqués",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhXm5oupGtZ/",
+      "source_label": "@canshelabi",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "2027-01-02-Nit-la-mona-fake-d-any-amb-astraa-i-dj-office-salt",
+      "title": "La Mona Fake d'Any amb Astraa i DJ Office",
+      "date": "2027-01-02",
+      "venue": "La Mirona",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhgGt-0I2nL/",
+      "source_label": "@salalamirona",
+      "checked_on": "2026-12-29",
+      "time_label": "Nit",
+      "artists": [
+        "Astraa",
+        "DJ Office"
+      ],
+      "price": "Anticipada a lamirona.cat"
+    },
+    {
+      "id": "2027-01-02-13-30-show-cooking-i-tast-escudella-de-palamos-palamos",
+      "title": "Show cooking i tast: Escudella de Palamós",
+      "date": "2027-01-02",
+      "start_time": "13:30",
+      "venue": "Espai del Peix (Moll pesquer, s/n)",
+      "municipality": "Palamós",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/activitats_baixemporda/",
+      "source_label": "història de @activitats_baixemporda",
+      "checked_on": "2026-12-29",
+      "end_time": "15:30",
+      "price": "29 €"
+    },
+    {
+      "id": "2027-01-09-10-30-experiencia-de-joieria-la-joia-centenaria-la-bisbal-d-emporda",
+      "title": "Experiència de joieria «La Joia Centenària»",
+      "date": "2027-01-09",
+      "start_time": "10:30",
+      "venue": "Monalisi Galeria (C/ Germans Sitjar, 9)",
+      "municipality": "La Bisbal d'Empordà",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/activitats_baixemporda/",
+      "source_label": "història de @activitats_baixemporda / @monalisi_galeria_totart",
+      "checked_on": "2026-12-29",
+      "end_time": "13:30",
+      "price": "125 € (tot inclòs), places limitades"
+    },
+    {
+      "id": "2026-12-29-16-00-parc-de-nadal-de-lloret-lloret-de-mar",
+      "title": "Parc de Nadal de Lloret",
+      "date": "2026-12-29",
+      "start_time": "16:00",
+      "venue": "Pavelló Municipal d'Esports",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dhfk2qdCDxb/",
+      "source_label": "@ajuntlloret",
+      "checked_on": "2026-12-29",
+      "end_time": "20:00",
+      "price": "3 €"
+    },
+    {
+      "id": "2026-12-30-16-00-parc-de-nadal-de-lloret-lloret-de-mar",
+      "title": "Parc de Nadal de Lloret",
+      "date": "2026-12-30",
+      "start_time": "16:00",
+      "venue": "Pavelló Municipal d'Esports",
+      "municipality": "Lloret de Mar",
+      "comarca": "Selva",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dhfk2qdCDxb/",
+      "source_label": "@ajuntlloret",
+      "checked_on": "2026-12-29",
+      "end_time": "20:00",
+      "price": "3 €"
+    },
+    {
+      "id": "2027-01-06-10-00-museus-gratuits-el-dia-de-reis-figueres",
+      "title": "Museus gratuïts el dia de Reis",
+      "date": "2027-01-06",
+      "start_time": "10:00",
+      "venue": "Casa Natal Dalí, Teatre-Museu Dalí, Museu del Joguet i Museu de l'Empordà",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhdE9MkBRoY/",
+      "source_label": "@ajfigueres",
+      "checked_on": "2026-12-29",
+      "price": "Gratuït (Casa Natal i Teatre-Museu amb reserva prèvia)",
+      "description": "Casa Natal Dalí 10-18 h; Teatre-Museu Dalí 10.30-17.15 h; Museu del Joguet 11-14 i 16-18 h; Museu de l'Empordà 10-14 h."
+    },
+    {
+      "id": "2027-01-01-18-30-super-quina-de-vall-llobrega-vall-llobrega",
+      "title": "Super Quina de Vall-llobrega",
+      "date": "2027-01-01",
+      "start_time": "18:30",
+      "venue": "Espai Polivalent",
+      "municipality": "Vall-llobrega",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhbaJ9sxdKJ/",
+      "source_label": "@activitats_baixemporda",
+      "checked_on": "2026-12-29",
+      "price": "Cartó 15 €"
     }
   ]
 }
