@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-30T18:13:42Z",
+  "updated_at": "2026-12-30T18:37:27Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -121,6 +121,22 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/p/DhlEcuLSa8a/",
       "source_label": "@salsasalsita1",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2026-12-31-10-30-pista-de-gel-natural-de-figueres-figueres",
+      "title": "Pista de gel natural de Figueres",
+      "date": "2026-12-31",
+      "start_time": "10:30",
+      "end_time": "19:00",
+      "venue": "Plaça Josep Pla",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "price": "6 € (30 min) · 9 € (1 hora) · guants 3 €",
+      "description": "De 10.30 a 14.30 h i de 16 a 19 h. De 16 a 17 h, hora tranquil·la.",
+      "status": "confirmed",
+      "source_url": "https://www.figueres.cat/actualitat/noticies/figueres-tindra-una-gran-pista-de-gel-natural-del-14-de-desembre-al-6-de-gener",
+      "source_label": "figueres.cat",
       "checked_on": "2026-12-30"
     },
     {
@@ -1302,6 +1318,22 @@
       "status": "confirmed"
     },
     {
+      "id": "2027-01-01-11-30-pista-de-gel-i-roda-de-fira-de-platja-d-aro-platja-d-aro",
+      "title": "Pista de gel i roda de fira de Platja d'Aro",
+      "date": "2027-01-01",
+      "start_time": "11:30",
+      "end_time": "21:00",
+      "venue": "Plaça dels Estanys",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "Pista: 9 € (45 min) · guants 3 €",
+      "description": "Pista de gel coberta i roda de 30 metres.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhLnoIZxv0S/",
+      "source_label": "@activitats_baixemporda · @pistadegelplatjadaro",
+      "checked_on": "2026-12-30"
+    },
+    {
       "municipality": "Roses",
       "comarca": "Alt Empordà",
       "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
@@ -1356,6 +1388,22 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/reel/DhiA7sgoGcQ/",
       "source_label": "@guixols_ajuntament",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2027-01-01-16-00-pista-de-gel-natural-de-figueres-figueres",
+      "title": "Pista de gel natural de Figueres",
+      "date": "2027-01-01",
+      "start_time": "16:00",
+      "end_time": "21:00",
+      "venue": "Plaça Josep Pla",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "price": "6 € (30 min) · 9 € (1 hora) · guants 3 €",
+      "description": "Matí tancat. De 16 a 17 h, hora tranquil·la.",
+      "status": "confirmed",
+      "source_url": "https://www.figueres.cat/actualitat/noticies/figueres-tindra-una-gran-pista-de-gel-natural-del-14-de-desembre-al-6-de-gener",
+      "source_label": "figueres.cat",
       "checked_on": "2026-12-30"
     },
     {
@@ -1687,6 +1735,22 @@
       "description": "10.30–13.30 h i 16.30–19.30 h"
     },
     {
+      "id": "2027-01-02-10-30-pista-de-gel-natural-de-figueres-figueres",
+      "title": "Pista de gel natural de Figueres",
+      "date": "2027-01-02",
+      "start_time": "10:30",
+      "end_time": "21:00",
+      "venue": "Plaça Josep Pla",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "price": "6 € (30 min) · 9 € (1 hora) · guants 3 €",
+      "description": "De 10.30 a 14.30 h i de 16 a 21 h. De 16 a 17 h, hora tranquil·la.",
+      "status": "confirmed",
+      "source_url": "https://www.figueres.cat/actualitat/noticies/figueres-tindra-una-gran-pista-de-gel-natural-del-14-de-desembre-al-6-de-gener",
+      "source_label": "figueres.cat",
+      "checked_on": "2026-12-30"
+    },
+    {
       "id": "2027-01-02-11-00-lliura-la-carta-al-patge-reial-la-jonquera",
       "title": "Lliura la carta al Patge Reial",
       "date": "2027-01-02",
@@ -2011,6 +2075,22 @@
       "description": "10.30–13.30 h i 16.30–19.30 h"
     },
     {
+      "id": "2027-01-03-10-30-pista-de-gel-natural-de-figueres-figueres",
+      "title": "Pista de gel natural de Figueres",
+      "date": "2027-01-03",
+      "start_time": "10:30",
+      "end_time": "21:00",
+      "venue": "Plaça Josep Pla",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "price": "6 € (30 min) · 9 € (1 hora) · guants 3 €",
+      "description": "De 10.30 a 14.30 h i de 16 a 21 h. De 16 a 17 h, hora tranquil·la.",
+      "status": "confirmed",
+      "source_url": "https://www.figueres.cat/actualitat/noticies/figueres-tindra-una-gran-pista-de-gel-natural-del-14-de-desembre-al-6-de-gener",
+      "source_label": "figueres.cat",
+      "checked_on": "2026-12-30"
+    },
+    {
       "id": "2027-01-03-11-00-lliura-la-carta-al-patge-reial-la-jonquera",
       "title": "Lliura la carta al Patge Reial",
       "date": "2027-01-03",
@@ -2057,6 +2137,22 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/reel/Dhkl2Ihoxe-/",
       "source_label": "@guixols_ajuntament",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2027-01-03-13-00-concert-vermut-amb-acoustic-cafe-duo-sant-feliu-de-guixols",
+      "title": "Concert vermut amb Acoustic Cafè Duo",
+      "date": "2027-01-03",
+      "start_time": "13:00",
+      "venue": "Terrassa Fènix · Sala Las Vegas (C/ Cristòfol Colom, 11)",
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Acoustic Cafè Duo"
+      ],
+      "status": "confirmed",
+      "source_url": "https://visitguixols.com/ca/agenda/esdeveniments/concerts-vermut",
+      "source_label": "visitguixols.com · @acousticafeduo",
       "checked_on": "2026-12-30"
     },
     {
@@ -2313,6 +2409,22 @@
       "checked_on": "2026-12-17"
     },
     {
+      "id": "2027-01-04-10-30-pista-de-gel-natural-de-figueres-figueres",
+      "title": "Pista de gel natural de Figueres",
+      "date": "2027-01-04",
+      "start_time": "10:30",
+      "end_time": "21:00",
+      "venue": "Plaça Josep Pla",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "price": "6 € (30 min) · 9 € (1 hora) · guants 3 €",
+      "description": "De 10.30 a 14.30 h i de 16 a 21 h. De 16 a 17 h, hora tranquil·la.",
+      "status": "confirmed",
+      "source_url": "https://www.figueres.cat/actualitat/noticies/figueres-tindra-una-gran-pista-de-gel-natural-del-14-de-desembre-al-6-de-gener",
+      "source_label": "figueres.cat",
+      "checked_on": "2026-12-30"
+    },
+    {
       "id": "2027-01-04-11-00-lliura-la-carta-al-patge-reial-la-jonquera",
       "title": "Lliura la carta al Patge Reial",
       "date": "2027-01-04",
@@ -2419,6 +2531,22 @@
       "source_label": "@whynot.fest",
       "status": "confirmed",
       "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2027-01-05-10-30-pista-de-gel-natural-de-figueres-figueres",
+      "title": "Pista de gel natural de Figueres",
+      "date": "2027-01-05",
+      "start_time": "10:30",
+      "end_time": "19:00",
+      "venue": "Plaça Josep Pla",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "price": "6 € (30 min) · 9 € (1 hora) · guants 3 €",
+      "description": "De 10.30 a 14.30 h i de 16 a 19 h. De 16 a 17 h, hora tranquil·la.",
+      "status": "confirmed",
+      "source_url": "https://www.figueres.cat/actualitat/noticies/figueres-tindra-una-gran-pista-de-gel-natural-del-14-de-desembre-al-6-de-gener",
+      "source_label": "figueres.cat",
+      "checked_on": "2026-12-30"
     },
     {
       "id": "2027-01-05-11-30-pista-de-gel-i-roda-de-fira-de-platja-d-aro-platja-d-aro",
@@ -2746,6 +2874,38 @@
       "source_url": "https://www.instagram.com/p/DhS0gaDkaM8/"
     },
     {
+      "id": "2027-01-06-10-30-pista-de-gel-natural-de-figueres-figueres",
+      "title": "Pista de gel natural de Figueres",
+      "date": "2027-01-06",
+      "start_time": "10:30",
+      "end_time": "21:00",
+      "venue": "Plaça Josep Pla",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "price": "6 € (30 min) · 9 € (1 hora) · guants 3 €",
+      "description": "De 10.30 a 14.30 h i de 16 a 21 h. De 16 a 17 h, hora tranquil·la.",
+      "status": "confirmed",
+      "source_url": "https://www.figueres.cat/actualitat/noticies/figueres-tindra-una-gran-pista-de-gel-natural-del-14-de-desembre-al-6-de-gener",
+      "source_label": "figueres.cat",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2027-01-06-11-30-pista-de-gel-i-roda-de-fira-de-platja-d-aro-platja-d-aro",
+      "title": "Pista de gel i roda de fira de Platja d'Aro",
+      "date": "2027-01-06",
+      "start_time": "11:30",
+      "end_time": "21:00",
+      "venue": "Plaça dels Estanys",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "Pista: 9 € (45 min) · guants 3 €",
+      "description": "Pista de gel coberta i roda de 30 metres.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhLnoIZxv0S/",
+      "source_label": "@activitats_baixemporda · @pistadegelplatjadaro",
+      "checked_on": "2026-12-30"
+    },
+    {
       "status": "confirmed",
       "checked_on": "2026-12-11",
       "source_url": "https://www.instagram.com/p/Dg0NxE4CGYa/",
@@ -2939,6 +3099,23 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/p/DhiZQb2B_GM/",
       "source_label": "@femplatjadaro",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2027-01-09-19-30-trebor-blues-band-sant-feliu-de-guixols",
+      "title": "Trebor Blues Band",
+      "date": "2027-01-09",
+      "start_time": "19:30",
+      "venue": "Bar Casa Irla (C/ Algavira, 65-69)",
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Trebor Blues Band"
+      ],
+      "price": "Taquilla inversa",
+      "status": "confirmed",
+      "source_url": "https://visitguixols.com/en/agenda/esdeveniments/concert-de-la-trebor-blues-band",
+      "source_label": "visitguixols.com",
       "checked_on": "2026-12-30"
     },
     {
@@ -3405,6 +3582,24 @@
       "description": "Vermut musical per tancar el NEU! Festival."
     },
     {
+      "id": "2027-01-23-18-00-ioga-nidra-electronic-vibes-sant-feliu-de-guixols",
+      "title": "Ioga Nidra + Electrònic Vibes",
+      "date": "2027-01-23",
+      "start_time": "18:00",
+      "venue": "Sala Las Vegas (C/ Cristòfol Colom, 11)",
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Crissba",
+        "Tropical Mistic"
+      ],
+      "description": "Ioga Nidra amb la Crissba i sessió electrònica amb la Tropical Mistic.",
+      "status": "confirmed",
+      "source_url": "https://salalasvegas.com/event/ioga-electr-nic-vibes",
+      "source_label": "salalasvegas.com",
+      "checked_on": "2026-12-30"
+    },
+    {
       "id": "2027-01-23-22-00-gael-horellou-sticks-in-the-wheels-trio-girona",
       "title": "Gaël Horellou & Sticks in the Wheels Trio",
       "date": "2027-01-23",
@@ -3703,19 +3898,21 @@
     {
       "municipality": "Sant Feliu de Guíxols",
       "comarca": "Baix Empordà",
-      "source_url": "https://www.instagram.com/sala_lasvegas/",
-      "source_label": "@sala_lasvegas",
+      "source_url": "https://salalasvegas.com/event/latin-groove-presenta-tribut-a-fania-all-stars",
+      "source_label": "salalasvegas.com",
       "id": "2027-01-30-22-00-latin-groove-fania-las-vegas-sant-feliu-de-guixols",
       "title": "Latin Groove: tribut a Fania All-Stars",
       "date": "2027-01-30",
-      "start_time": "22:00",
+      "start_time": "23:00",
       "venue": "Sala Las Vegas",
       "artists": [
-        "Latin Groove"
+        "Afro Latin Jam All Stars",
+        "DJ Emty"
       ],
-      "description": "Concert i social de salsa i bachata.",
+      "description": "Social de salsa i bachata a les 23 h, concert a mitjanit i més ball a partir de la 1.30 h.",
       "status": "confirmed",
-      "checked_on": "2026-12-15"
+      "checked_on": "2026-12-30",
+      "price": "14 € anticipada · 17 € taquilla"
     },
     {
       "venue": "Ultraclub Millennium",
@@ -5068,6 +5265,22 @@
       "source_label": "Teatre Municipal de Girona (web)",
       "status": "confirmed",
       "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-05-08-10-00-taller-barista-latte-art-girona",
+      "title": "Taller Barista & Latte Art",
+      "date": "2027-05-08",
+      "start_time": "10:00",
+      "end_time": "12:00",
+      "venue": "Espai Hivernacle (C/ Cristòfol Grober, 4a)",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "price": "45 €",
+      "description": "Amb dues baristes de Cafès Cornellà i esmorzar inclòs. No cal experiència. L'espai és en un entresol sense ascensor.",
+      "status": "confirmed",
+      "source_url": "https://www.espaihivernacle.com/cataleg-de-cursos-i-tallers/taller-barista-latte-art/",
+      "source_label": "espaihivernacle.com",
+      "checked_on": "2026-12-30"
     },
     {
       "id": "2027-05-08-20-00-larkin-poe-girona",
