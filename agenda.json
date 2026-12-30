@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-29T14:55:42Z",
+  "updated_at": "2026-12-30T08:32:04Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -3200,7 +3200,7 @@
     {
       "id": "2026-12-31-00-30-cap-d-any-la-lluna-begur",
       "title": "Cap d'Any a La Lluna amb DJ Tavi Mills",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "start_time": "00:30",
       "venue": "La Lluna",
       "municipality": "Begur",
@@ -3217,7 +3217,7 @@
     {
       "id": "2026-12-31-nit-cap-d-any-la-cerve-girona",
       "title": "Cap d'Any a La Cerve",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "venue": "La Cerveseria del Barri Vell",
       "municipality": "Girona",
       "comarca": "Gironès",
@@ -3227,7 +3227,8 @@
       "price": "Accés gratuït",
       "description": "Nit de Cap d'Any de 00:30 a 04:00, DJ Top Hits. De la Catedral a La Cerve: bona música i bons preus.",
       "status": "confirmed",
-      "start_time": "00:30"
+      "start_time": "00:30",
+      "end_time": "04:00"
     },
     {
       "venue": "ONA Discoteca",
@@ -3485,20 +3486,17 @@
       "id": "2026-12-31-nit-cap-d-any-popular-roses",
       "title": "Cap d'Any popular a Roses: campanades, focs i drons",
       "date": "2026-12-31",
-      "venue": "Plaça Frederic Rahola",
+      "venue": "Platja de la Punta",
       "municipality": "Roses",
       "comarca": "Alt Empordà",
       "status": "confirmed",
       "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
       "source_label": "Llibret Nadal Roses 2026-27",
-      "checked_on": "2026-12-04",
+      "checked_on": "2026-12-30",
       "time_label": "Nit",
-      "description": "23:45 drons i campanades pirotècniques a la Platja de la Punta; de 00:30 a 05:30 festa de Cap d'Any a la plaça de Frederic Rahola amb Tapeo Sound System i DJ Adrià Giner. Gratuït.",
+      "description": "Drons i campanades pirotècniques a la Platja de la Punta.",
       "start_time": "23:45",
-      "artists": [
-        "Tapeo Sound System",
-        "DJ Adrià Giner"
-      ]
+      "price": "Gratuït"
     },
     {
       "status": "confirmed",
@@ -4087,7 +4085,7 @@
     },
     {
       "status": "confirmed",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-30",
       "id": "2027-01-01-00-30-la-festassa-cap-d-any-guixols-arena",
       "title": "La Festassa de Cap d'Any: La Divand + D-SanDj",
       "date": "2027-01-01",
@@ -4100,9 +4098,9 @@
         "D-SanDj"
       ],
       "description": "La festa de Cap d'Any de les entitats de Sant Feliu, amb banda en directe i DJ.",
-      "source_label": "@santfeliuradio · @uuhquexungu",
-      "source_url": "https://www.instagram.com/p/Dg61Dp8I1au/",
-      "price": "Anticipada fins al 30/12: 15 € sense consumició o 18 € amb consumició; el 31 puja"
+      "source_label": "portal.wetown.app",
+      "source_url": "https://portal.wetown.app/sant-feliu-de-guixols/tickets/970",
+      "price": "15,20 € / 18,20 € amb consumició fins al 30/12; 20,20 € / 25,20 € amb consumició des del 31/12"
     },
     {
       "status": "confirmed",
@@ -9609,7 +9607,7 @@
     {
       "id": "2026-12-31-00-30-cap-d-any-a-beats-loisan-b2b-telastika-girona",
       "title": "Cap d'Any a Beats: Loisan B2B Telästika",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "start_time": "00:30",
       "end_time": "04:00",
       "venue": "Beats (Pl. Jaume Vicens Vives)",
@@ -9730,17 +9728,17 @@
     {
       "id": "2026-12-31-00-30-festa-de-cap-d-any-amb-tapeo-sound-system-i-dj-adria-giner-roses",
       "title": "Festa de Cap d'Any amb Tapeo Sound System i DJ Adrià Giner",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "start_time": "00:30",
       "end_time": "05:30",
-      "venue": "Plaça Frederic Rahola",
+      "venue": "Plaça de Frederic Rahola",
       "municipality": "Roses",
       "comarca": "Alt Empordà",
       "status": "confirmed",
-      "source_url": "https://femturisme.cat/agenda/cap-d-any-drons-i-campanades-pirotecniques-a-roses",
-      "source_label": "femturisme.cat",
-      "checked_on": "2026-12-29",
-      "description": "Després de les campanades i el castell de focs (matinada de l'1 de gener).",
+      "source_url": "https://visitroses.cat/uploads/agenda/nadal/nadal_2026-27/llibret_nadal_2026.pdf",
+      "source_label": "Llibret Nadal Roses 2026-27",
+      "checked_on": "2026-12-30",
+      "description": "Després de les campanades (matinada de l'1 de gener).",
       "price": "Gratuït"
     },
     {
@@ -10679,21 +10677,6 @@
       "checked_on": "2026-12-29",
       "end_time": "06:00",
       "price": "25 € anticipada amb consumició / 30 € a taquilla"
-    },
-    {
-      "id": "2026-12-31-00-30-cap-d-any-al-guixols-arena-amb-la-divand-i-d-san-dj-sant-feliu-de-guixols",
-      "title": "Cap d'Any al Guíxols Arena amb La Divand i D-San DJ",
-      "date": "2026-12-31",
-      "start_time": "00:30",
-      "venue": "Guíxols Arena",
-      "municipality": "Sant Feliu de Guíxols",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/reel/DhdKKLXI8sm/",
-      "source_label": "@uuhquexungu",
-      "checked_on": "2026-12-29",
-      "description": "Horari: 00:30 (obertura de portes).",
-      "price": "15 € sense consumició / 18 € amb consumició fins al 30/12; 20 € / 25 € des del 31/12"
     },
     {
       "id": "2026-12-31-01-00-girona-social-especial-cap-d-any-girona",
