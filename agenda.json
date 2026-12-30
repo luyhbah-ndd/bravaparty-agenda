@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-30T08:32:04Z",
+  "updated_at": "2026-12-30T11:27:13Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -4090,6 +4090,7 @@
       "title": "La Festassa de Cap d'Any: La Divand + D-SanDj",
       "date": "2027-01-01",
       "start_time": "00:30",
+      "end_time": "05:30",
       "venue": "Guíxols Arena",
       "municipality": "Sant Feliu de Guíxols",
       "comarca": "Baix Empordà",
@@ -4097,7 +4098,7 @@
         "La Divand",
         "D-SanDj"
       ],
-      "description": "La festa de Cap d'Any de les entitats de Sant Feliu, amb banda en directe i DJ.",
+      "description": "La festa de Cap d'Any de les entitats de Sant Feliu. Portes a les 00:30; a la 01:00, La Divand en directe, i després D-SAN DJ.",
       "source_label": "portal.wetown.app",
       "source_url": "https://portal.wetown.app/sant-feliu-de-guixols/tickets/970",
       "price": "15,20 € / 18,20 € amb consumició fins al 30/12; 20,20 € / 25,20 € amb consumició des del 31/12"
