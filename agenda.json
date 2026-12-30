@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-30T11:27:13Z",
+  "updated_at": "2026-12-30T17:49:53Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -4830,6 +4830,23 @@
       "checked_on": "2026-12-04"
     },
     {
+      "id": "2027-01-02-22-00-gustav-lundgren-trio-girona",
+      "title": "Gustav Lundgren Trio",
+      "date": "2027-01-02",
+      "start_time": "22:00",
+      "venue": "Sunset Jazz Club",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Gustav Lundgren Trio"
+      ],
+      "description": "Jazz. Reserves a sunsetjazzclub.com.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkzaaMqghH/",
+      "source_label": "@sunsetjazzclub",
+      "checked_on": "2026-12-30"
+    },
+    {
       "venue": "Ultraclub Millennium",
       "municipality": "Sils",
       "comarca": "Selva",
@@ -5619,6 +5636,23 @@
       "checked_on": "2026-12-11"
     },
     {
+      "id": "2027-01-09-22-00-carmen-mcrae-legacy-girona",
+      "title": "Carmen McRae Legacy",
+      "date": "2027-01-09",
+      "start_time": "22:00",
+      "venue": "Sunset Jazz Club",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Carmen McRae Legacy"
+      ],
+      "description": "Jazz: tribut a Carmen McRae. Reserves a sunsetjazzclub.com.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkzaaMqghH/",
+      "source_label": "@sunsetjazzclub",
+      "checked_on": "2026-12-30"
+    },
+    {
       "venue": "La Mirona",
       "municipality": "Salt",
       "comarca": "Gironès",
@@ -5766,6 +5800,23 @@
       "checked_on": "2026-12-11"
     },
     {
+      "id": "2027-01-16-22-00-yves-brouqui-quartet-girona",
+      "title": "Yves Brouqui Quartet",
+      "date": "2027-01-16",
+      "start_time": "22:00",
+      "venue": "Sunset Jazz Club",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Yves Brouqui Quartet"
+      ],
+      "description": "Jazz. Reserves a sunsetjazzclub.com.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkzaaMqghH/",
+      "source_label": "@sunsetjazzclub",
+      "checked_on": "2026-12-30"
+    },
+    {
       "id": "2027-01-16-nit-cherry-sisters-sala-mariscal-lestartit",
       "title": "Cherry Sisters",
       "date": "2027-01-16",
@@ -5799,6 +5850,23 @@
       "description": "Una de les actuacions fortes de l'hivern a Millennium.",
       "source_label": "@ultraclubmillennium",
       "source_url": "https://www.instagram.com/p/DhLmHaRPSFP/"
+    },
+    {
+      "id": "2027-01-17-20-00-sebastien-falzon-trio-jazz-jam-session-girona",
+      "title": "Sébastien Falzon Trio + Jazz Jam Session",
+      "date": "2027-01-17",
+      "start_time": "20:00",
+      "venue": "Sunset Jazz Club",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Sébastien Falzon Trio"
+      ],
+      "description": "Concert de jazz i jam session. Reserves a sunsetjazzclub.com.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkzaaMqghH/",
+      "source_label": "@sunsetjazzclub",
+      "checked_on": "2026-12-30"
     },
     {
       "status": "confirmed",
@@ -5880,6 +5948,23 @@
       "description": "Guitarra flamenca al cartell del NEU! Festival."
     },
     {
+      "id": "2027-01-22-22-00-kelly-green-trio-girona",
+      "title": "Kelly Green Trio",
+      "date": "2027-01-22",
+      "start_time": "22:00",
+      "venue": "Sunset Jazz Club",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Kelly Green Trio"
+      ],
+      "description": "Jazz. Reserves a sunsetjazzclub.com.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkzaaMqghH/",
+      "source_label": "@sunsetjazzclub",
+      "checked_on": "2026-12-30"
+    },
+    {
       "venue": "La Mirona",
       "municipality": "Salt",
       "comarca": "Gironès",
@@ -5931,6 +6016,24 @@
         "Sant Rocs"
       ],
       "description": "Vermut musical per tancar el NEU! Festival."
+    },
+    {
+      "id": "2027-01-23-22-00-gael-horellou-sticks-in-the-wheels-trio-girona",
+      "title": "Gaël Horellou & Sticks in the Wheels Trio",
+      "date": "2027-01-23",
+      "start_time": "22:00",
+      "venue": "Sunset Jazz Club",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Gaël Horellou",
+        "Sticks in the Wheels Trio"
+      ],
+      "description": "Jazz. Reserves a sunsetjazzclub.com.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkzaaMqghH/",
+      "source_label": "@sunsetjazzclub",
+      "checked_on": "2026-12-30"
     },
     {
       "municipality": "Sant Feliu de Guíxols",
@@ -6002,6 +6105,58 @@
       "source_label": "Teatre Municipal de Girona (web)",
       "status": "confirmed",
       "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-01-24-20-00-marina-albero-chano-dominguez-girona",
+      "title": "Marina Albero & Chano Domínguez",
+      "date": "2027-01-24",
+      "start_time": "20:00",
+      "venue": "Sunset Jazz Club",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Marina Albero",
+        "Chano Domínguez"
+      ],
+      "description": "Jazz. Reserves a sunsetjazzclub.com.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkzaaMqghH/",
+      "source_label": "@sunsetjazzclub",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2027-01-25-19-00-dani-alonso-alumnes-sant-gregori-girona",
+      "title": "Dani Alonso: concert d'alumnes de Sant Gregori",
+      "date": "2027-01-25",
+      "start_time": "19:00",
+      "venue": "Sunset Jazz Club",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Dani Alonso"
+      ],
+      "description": "Alumnes de Sant Gregori, segons el cartell del club. Reserves a sunsetjazzclub.com.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkzaaMqghH/",
+      "source_label": "@sunsetjazzclub",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2027-01-28-20-00-sabrina-banfi-alumnes-sant-gregori-girona",
+      "title": "Sabrina Banfi: concert d'alumnes de Sant Gregori",
+      "date": "2027-01-28",
+      "start_time": "20:00",
+      "venue": "Sunset Jazz Club",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Sabrina Banfi"
+      ],
+      "description": "Alumnes de Sant Gregori, segons el cartell del club. Reserves a sunsetjazzclub.com.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkzaaMqghH/",
+      "source_label": "@sunsetjazzclub",
+      "checked_on": "2026-12-30"
     },
     {
       "id": "2027-01-29-20-00-la-promesa-sixto-paz-i-focus-blanes",
@@ -6143,6 +6298,23 @@
       "checked_on": "2026-12-17"
     },
     {
+      "id": "2027-01-30-22-00-punch-trio-girona",
+      "title": "Punch Trio",
+      "date": "2027-01-30",
+      "start_time": "22:00",
+      "venue": "Sunset Jazz Club",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Punch Trio"
+      ],
+      "description": "Jazz manouche. Reserves a sunsetjazzclub.com.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkzaaMqghH/",
+      "source_label": "@sunsetjazzclub",
+      "checked_on": "2026-12-30"
+    },
+    {
       "id": "2027-01-30-tot-el-dia-fins-al-10-2-carnaval-de-platja-d-aro",
       "title": "50è Carnaval de Platja d'Aro",
       "date": "2027-01-30",
@@ -6220,6 +6392,23 @@
       ],
       "status": "confirmed",
       "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2027-01-31-20-00-sunset-rhythm-kings-girona",
+      "title": "Sunset Rhythm Kings",
+      "date": "2027-01-31",
+      "start_time": "20:00",
+      "venue": "Sunset Jazz Club",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Sunset Rhythm Kings"
+      ],
+      "description": "Jazz de Nova Orleans. Reserves a sunsetjazzclub.com.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkzaaMqghH/",
+      "source_label": "@sunsetjazzclub",
+      "checked_on": "2026-12-30"
     },
     {
       "id": "2027-02-05-19-00-febrefest-heura-coloma-bertran-blanes",
