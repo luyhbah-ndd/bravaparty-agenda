@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-30T17:58:40Z",
+  "updated_at": "2026-12-30T18:13:42Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -109,6 +109,116 @@
       "date": "2026-12-30",
       "status": "confirmed",
       "checked_on": "2026-12-24"
+    },
+    {
+      "id": "2026-12-30-nit-de-noche-latina-ultim-dimecres-de-l-any-l-escala",
+      "title": "De Noche Latina: últim dimecres de l'any",
+      "date": "2026-12-30",
+      "time_label": "Nit",
+      "venue": "Pub L'Antic",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhlEcuLSa8a/",
+      "source_label": "@salsasalsita1",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2026-12-31-11-30-pista-de-gel-i-roda-de-fira-de-platja-d-aro-platja-d-aro",
+      "title": "Pista de gel i roda de fira de Platja d'Aro",
+      "date": "2026-12-31",
+      "start_time": "11:30",
+      "end_time": "17:00",
+      "venue": "Plaça dels Estanys",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "Pista: 9 € (45 min) · guants 3 €",
+      "description": "Pista de gel coberta i roda de 30 metres.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkvtD_BHYA/",
+      "source_label": "@femplatjadaro",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2026-12-31-17-30-cap-d-any-infantil-amb-mil-notes-blanes",
+      "title": "Cap d'Any Infantil amb Mil Notes",
+      "date": "2026-12-31",
+      "start_time": "17:30",
+      "end_time": "19:30",
+      "venue": "Fira EnNadala't (esplanada de l'antic pavelló d'esports)",
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "artists": [
+        "Mil Notes"
+      ],
+      "price": "Gratuït",
+      "description": "Campanades infantils a les 18 h, amb participació de la canalla.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/reel/Dhksj2LOvxf/",
+      "source_label": "@blanes_cat",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2026-12-31-18-00-vespreig-previ-al-sopar-de-cap-d-any-l-escala",
+      "title": "Vespreig previ al sopar de Cap d'Any",
+      "date": "2026-12-31",
+      "start_time": "18:00",
+      "end_time": "21:00",
+      "venue": "Can Mallarenga",
+      "municipality": "L'Escala",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/can.mallarenga/",
+      "source_label": "@can.mallarenga (story 30/12)",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2026-12-31-23-00-nit-de-cap-d-any-amb-dj-goldenbug-cadaques",
+      "title": "Nit de Cap d'Any amb DJ Goldenbug",
+      "date": "2026-12-31",
+      "start_time": "23:00",
+      "venue": "Cafè de la Habana",
+      "municipality": "Cadaqués",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "DJ Goldenbug"
+      ],
+      "description": "Obertura a les 23 h, campanades amb raïm per a tothom i DJ a partir de la 1 h. Reserves: 650 94 84 19.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dhk3xMOK5Ld/",
+      "source_label": "@cafedelahabana.cadaques",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2027-01-01-00-00-sessio-lolailo-a-lola-cafe-girona",
+      "title": "Sessió Lolailo a Lola Cafè",
+      "date": "2027-01-01",
+      "start_time": "00:00",
+      "venue": "Lola Cafè",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "description": "Copes, música i ambient lolailo per començar l'any.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dhi1uZaoVH6/",
+      "source_label": "@lolagirona",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2027-01-01-00-15-cap-d-any-a-different-pub-castello-d-empuries",
+      "title": "Cap d'Any a Different Pub",
+      "date": "2027-01-01",
+      "start_time": "00:15",
+      "venue": "Different Pub (Empuriabrava)",
+      "municipality": "Castelló d'Empúries",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "DJ Buddy"
+      ],
+      "description": "Nit del 31/12, després del raïm.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/reel/DhlMRwKOeFm/",
+      "source_label": "@differentempuriabrava",
+      "checked_on": "2026-12-30"
     },
     {
       "id": "2026-12-31-00-30-cap-d-any-la-lluna-begur",
@@ -1037,18 +1147,18 @@
     },
     {
       "id": "2027-01-01-01-00-cap-d-any-origen-technostars-girona",
-      "title": "Cap d'Any: 1r aniversari de Technostars",
-      "date": "2027-01-01",
-      "venue": "Origen",
+      "title": "Cap d'Any a Origen: Gaku Baby's Show, Falkone i Ale DJ",
+      "date": "2026-12-31",
+      "venue": "Origen (C/ Figuerola, 12)",
       "municipality": "Girona",
       "comarca": "Gironès",
       "status": "confirmed",
-      "source_url": "https://www.instagram.com/origen.girona/",
+      "source_url": "https://www.instagram.com/reel/DhkixdehZ9k/",
       "source_label": "@origen.girona",
-      "checked_on": "2026-12-23",
-      "start_time": "01:00",
+      "checked_on": "2026-12-30",
+      "start_time": "23:00",
       "end_time": "07:00",
-      "description": "Nit del 31/12 a l'1/1, house i electrònica, esmorzar inclòs. Segons el post del 23/12: Gaku Baby porta el seu show, amb Falkone i Ale DJ a la cabina, de 01:00 a 07:00.",
+      "description": "Portes a les 23 h, raïm a mitjanit i festa de 01 a 07 h.",
       "artists": "Gaku Baby's Show, Falkone, Ale DJ",
       "price": "Des de 20 € amb 2 copes i esmorzar inclòs"
     },
@@ -1216,6 +1326,37 @@
       "start_time": "12:00",
       "status": "confirmed",
       "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2027-01-01-12-00-vespreig-d-any-nou-a-can-casadella-serra-de-daro",
+      "title": "Vespreig d'Any Nou a Can Casadellà",
+      "date": "2027-01-01",
+      "start_time": "12:00",
+      "venue": "Can Casadellà",
+      "municipality": "Serra de Daró",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "DJ Raoul Buenanoche"
+      ],
+      "description": "Vermut Canalla a L'Era a les 12 h, amb còctel de benvinguda, i vespreig amb DJ després de dinar.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkilB0Ony0/",
+      "source_label": "@can_casadella",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2027-01-01-13-00-primer-bany-de-l-any-a-sant-feliu-sant-feliu-de-guixols",
+      "title": "Primer bany de l'any a Sant Feliu",
+      "date": "2027-01-01",
+      "start_time": "13:00",
+      "venue": "Platja gran de Sant Feliu",
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "description": "Després del bany, caldo o xocolata calenta. Organitzen l'Aquàtic Club Xaloc i el Centre Excursionista Montclar.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/reel/DhiA7sgoGcQ/",
+      "source_label": "@guixols_ajuntament",
+      "checked_on": "2026-12-30"
     },
     {
       "id": "2027-01-01-17-00-posta-de-sol-de-cap-d-any-al-castell-amb-hostalric",
@@ -1387,6 +1528,22 @@
       "checked_on": "2026-12-18"
     },
     {
+      "id": "2027-01-01-23-30-inauguracio-del-2027-a-la-sonora-figueres",
+      "title": "Inauguració del 2027 a La Sonora",
+      "date": "2027-01-01",
+      "start_time": "23:30",
+      "venue": "La Sonora (Ronda Sud, 17)",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "DJ Luis de Frutos"
+      ],
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dhkwu_hhygq/",
+      "source_label": "@lasonoradefigueres",
+      "checked_on": "2026-12-30"
+    },
+    {
       "id": "2027-01-01-23-55-lost-signal-euphorix-m4rkus-girona",
       "title": "Lost Signal: Euphorix + M4rkus",
       "date": "2027-01-01",
@@ -1482,6 +1639,20 @@
       "source_url": "https://www.instagram.com/p/Dfcy5-vMw_V/"
     },
     {
+      "id": "2027-01-02-00-00-sessio-lolailo-a-lola-cafe-girona",
+      "title": "Sessió Lolailo a Lola Cafè",
+      "date": "2027-01-02",
+      "start_time": "00:00",
+      "venue": "Lola Cafè",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "description": "Copes, música i ambient lolailo per començar l'any.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dhi1uZaoVH6/",
+      "source_label": "@lolagirona",
+      "checked_on": "2026-12-30"
+    },
+    {
       "venue": "Zsa Zsa Discotheque",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
@@ -1531,6 +1702,22 @@
       "price": "Gratuït"
     },
     {
+      "id": "2027-01-02-11-30-pista-de-gel-i-roda-de-fira-de-platja-d-aro-platja-d-aro",
+      "title": "Pista de gel i roda de fira de Platja d'Aro",
+      "date": "2027-01-02",
+      "start_time": "11:30",
+      "end_time": "21:00",
+      "venue": "Plaça dels Estanys",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "Pista: 9 € (45 min) · guants 3 €",
+      "description": "Pista de gel coberta i roda de 30 metres.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkvtD_BHYA/",
+      "source_label": "@femplatjadaro",
+      "checked_on": "2026-12-30"
+    },
+    {
       "id": "2027-01-02-16-00-arribada-dels-patges-reials-sant-pere-pescador",
       "title": "Arribada dels Patges Reials",
       "date": "2027-01-02",
@@ -1557,6 +1744,20 @@
       "checked_on": "2026-12-06",
       "start_time": "16:30",
       "description": "De 16.30 a 19 h"
+    },
+    {
+      "id": "2027-01-02-17-00-quina-de-la-penya-bons-aires-salt",
+      "title": "Quina de la Penya Bons Aires",
+      "date": "2027-01-02",
+      "start_time": "17:00",
+      "venue": "Pavelló Poliesportiu de Salt",
+      "municipality": "Salt",
+      "comarca": "Gironès",
+      "description": "Portes a les 16 h. Premi gros: PlayStation 5 + GTA.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/reel/Dhi0BiGOowv/",
+      "source_label": "@djcalvins_ · @c.e.penyabonsaires",
+      "checked_on": "2026-12-30"
     },
     {
       "id": "2027-01-02-18-00-cayena-l-estartit",
@@ -1760,6 +1961,23 @@
       "checked_on": "2026-12-30"
     },
     {
+      "id": "2027-01-02-23-30-el-primer-dissabte-del-2027-a-la-sonora-figueres",
+      "title": "El primer dissabte del 2027 a La Sonora",
+      "date": "2027-01-02",
+      "start_time": "23:30",
+      "venue": "La Sonora (Ronda Sud, 17)",
+      "municipality": "Figueres",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "DJ Carrasco"
+      ],
+      "price": "Gratuït",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhlOloNBgU7/",
+      "source_label": "@lasonoradefigueres",
+      "checked_on": "2026-12-30"
+    },
+    {
       "venue": "Ultraclub Millennium",
       "municipality": "Sils",
       "comarca": "Selva",
@@ -1806,6 +2024,40 @@
       "checked_on": "2026-12-11",
       "description": "D'11 a 13 h i de 15 a 19 h.",
       "price": "Gratuït"
+    },
+    {
+      "id": "2027-01-03-11-30-pista-de-gel-i-roda-de-fira-de-platja-d-aro-platja-d-aro",
+      "title": "Pista de gel i roda de fira de Platja d'Aro",
+      "date": "2027-01-03",
+      "start_time": "11:30",
+      "end_time": "21:00",
+      "venue": "Plaça dels Estanys",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "Pista: 9 € (45 min) · guants 3 €",
+      "description": "Pista de gel coberta i roda de 30 metres.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkvtD_BHYA/",
+      "source_label": "@femplatjadaro",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2027-01-03-12-00-teatre-spumae-de-la-cia-melabuffa-sant-feliu-de-guixols",
+      "title": "«Teatre Spumae», de la Cia. MelaBuffa",
+      "date": "2027-01-03",
+      "start_time": "12:00",
+      "venue": "Teatre-Auditori Narcís Masferrer",
+      "municipality": "Sant Feliu de Guíxols",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Cia. MelaBuffa"
+      ],
+      "price": "3 €",
+      "description": "Bombolles, escuma i clown, dins del cicle «El Nadal d'en Suret». Entrades a l'app Guíxols i a Codetickets.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/reel/Dhkl2Ihoxe-/",
+      "source_label": "@guixols_ajuntament",
+      "checked_on": "2026-12-30"
     },
     {
       "id": "2027-01-03-16-00-campament-del-carter-reial-roses",
@@ -2076,6 +2328,22 @@
       "price": "Gratuït"
     },
     {
+      "id": "2027-01-04-11-30-pista-de-gel-i-roda-de-fira-de-platja-d-aro-platja-d-aro",
+      "title": "Pista de gel i roda de fira de Platja d'Aro",
+      "date": "2027-01-04",
+      "start_time": "11:30",
+      "end_time": "21:00",
+      "venue": "Plaça dels Estanys",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "Pista: 9 € (45 min) · guants 3 €",
+      "description": "Pista de gel coberta i roda de 30 metres.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkvtD_BHYA/",
+      "source_label": "@femplatjadaro",
+      "checked_on": "2026-12-30"
+    },
+    {
       "id": "2027-01-04-17-30-campament-reial-amb-els-patges-i-el-patg-sant-jordi-desvalls",
       "title": "Campament Reial amb els patges i el Patge Carter (tallers)",
       "date": "2027-01-04",
@@ -2120,6 +2388,25 @@
       "checked_on": "2026-12-23"
     },
     {
+      "id": "2027-01-05-00-30-nit-de-reis-a-sant-hilari-sacalm-sant-hilari-sacalm",
+      "title": "Nit de Reis a Sant Hilari Sacalm",
+      "date": "2027-01-05",
+      "start_time": "00:30",
+      "venue": "Pavelló Municipal",
+      "municipality": "Sant Hilari Sacalm",
+      "comarca": "Selva",
+      "artists": [
+        "DJ Artikik",
+        "DJ Dadaa"
+      ],
+      "price": "Gratuït",
+      "description": "Matinada del 5 al 6 de gener.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhlI4s3nN2O/",
+      "source_label": "@festesmajors",
+      "checked_on": "2026-12-30"
+    },
+    {
       "venue": "Zsa Zsa Discotheque",
       "municipality": "Platja d'Aro",
       "comarca": "Baix Empordà",
@@ -2132,6 +2419,22 @@
       "source_label": "@whynot.fest",
       "status": "confirmed",
       "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2027-01-05-11-30-pista-de-gel-i-roda-de-fira-de-platja-d-aro-platja-d-aro",
+      "title": "Pista de gel i roda de fira de Platja d'Aro",
+      "date": "2027-01-05",
+      "start_time": "11:30",
+      "end_time": "17:00",
+      "venue": "Plaça dels Estanys",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "Pista: 9 € (45 min) · guants 3 €",
+      "description": "Pista de gel coberta i roda de 30 metres.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkvtD_BHYA/",
+      "source_label": "@femplatjadaro",
+      "checked_on": "2026-12-30"
     },
     {
       "id": "2027-01-05-15-00-recepcio-reial-cassa",
@@ -2188,6 +2491,20 @@
       "start_time": "17:30",
       "status": "confirmed",
       "checked_on": "2026-12-04"
+    },
+    {
+      "id": "2027-01-05-17-45-arribada-dels-reis-i-cavalcada-de-blanes-blanes",
+      "title": "Arribada dels Reis i Cavalcada de Blanes",
+      "date": "2027-01-05",
+      "start_time": "17:45",
+      "venue": "Port de Blanes",
+      "municipality": "Blanes",
+      "comarca": "Selva",
+      "description": "Arribada en vaixell amb piromusical a les 17.45 h i cavalcada a les 18 h pel passeig de Mar, carrer Ample i Rambla Joaquim Ruyra. Campament Reial a la plaça dels Dies Feiners.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkIP1aDkd6/",
+      "source_label": "@blanes_cat",
+      "checked_on": "2026-12-30"
     },
     {
       "municipality": "Palafrugell",
@@ -2271,6 +2588,20 @@
       "description": "Cavalcada pels carrers del poble."
     },
     {
+      "id": "2027-01-05-18-00-arribada-dels-reis-d-orient-a-begur-begur",
+      "title": "Arribada dels Reis d'Orient a Begur",
+      "date": "2027-01-05",
+      "start_time": "18:00",
+      "venue": "Plaça Lluís Esteva i Cruañas",
+      "municipality": "Begur",
+      "comarca": "Baix Empordà",
+      "description": "Entrada per l'av. Onze de Setembre fins a l'Ajuntament, amb la batucada Bakanards.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkcoO5jgkl/",
+      "source_label": "@ajbegur",
+      "checked_on": "2026-12-30"
+    },
+    {
       "id": "2027-01-05-18-15-cavalcada-de-reis-lloret",
       "title": "Cavalcada de Reis (accessible)",
       "date": "2027-01-05",
@@ -2297,6 +2628,19 @@
       "checked_on": "2026-12-06",
       "start_time": "18:30",
       "description": "Si plou, al Local Social"
+    },
+    {
+      "id": "2027-01-05-18-30-arribada-dels-reis-d-orient-a-esclanya-begur",
+      "title": "Arribada dels Reis d'Orient a Esclanyà",
+      "date": "2027-01-05",
+      "start_time": "18:30",
+      "venue": "Església d'Esclanyà (recorregut fins al Pavelló)",
+      "municipality": "Begur",
+      "comarca": "Baix Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkcoO5jgkl/",
+      "source_label": "@ajbegur",
+      "checked_on": "2026-12-30"
     },
     {
       "municipality": "Figueres",
@@ -2361,6 +2705,25 @@
       "source_label": "@riseupgirona",
       "status": "confirmed",
       "checked_on": "2026-12-18"
+    },
+    {
+      "id": "2027-01-05-23-00-festa-de-reis-a-palafrugell-palafrugell",
+      "title": "Festa de Reis a Palafrugell",
+      "date": "2027-01-05",
+      "start_time": "23:00",
+      "venue": "La Bòbila",
+      "municipality": "Palafrugell",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Marc Dunjó",
+        "Isaak DJ"
+      ],
+      "price": "Gratuït",
+      "description": "Torna la festa de Reis després d'uns anys sense fer-se.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhikE8OipAh/",
+      "source_label": "@festesmajors",
+      "checked_on": "2026-12-30"
     },
     {
       "status": "confirmed",
@@ -2467,6 +2830,38 @@
       "status": "confirmed"
     },
     {
+      "id": "2027-01-07-11-30-pista-de-gel-i-roda-de-fira-de-platja-d-aro-platja-d-aro",
+      "title": "Pista de gel i roda de fira de Platja d'Aro",
+      "date": "2027-01-07",
+      "start_time": "11:30",
+      "end_time": "21:00",
+      "venue": "Plaça dels Estanys",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "Pista: 9 € (45 min) · guants 3 €",
+      "description": "Pista de gel coberta i roda de 30 metres.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkvtD_BHYA/",
+      "source_label": "@femplatjadaro",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2027-01-08-11-30-pista-de-gel-i-roda-de-fira-de-platja-d-aro-platja-d-aro",
+      "title": "Pista de gel i roda de fira de Platja d'Aro",
+      "date": "2027-01-08",
+      "start_time": "11:30",
+      "end_time": "21:00",
+      "venue": "Plaça dels Estanys",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "Pista: 9 € (45 min) · guants 3 €",
+      "description": "Pista de gel coberta i roda de 30 metres.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkvtD_BHYA/",
+      "source_label": "@femplatjadaro",
+      "checked_on": "2026-12-30"
+    },
+    {
       "venue": "La Mirona",
       "municipality": "Salt",
       "comarca": "Gironès",
@@ -2499,6 +2894,22 @@
       "status": "confirmed"
     },
     {
+      "id": "2027-01-09-11-30-pista-de-gel-i-roda-de-fira-de-platja-d-aro-platja-d-aro",
+      "title": "Pista de gel i roda de fira de Platja d'Aro",
+      "date": "2027-01-09",
+      "start_time": "11:30",
+      "end_time": "21:00",
+      "venue": "Plaça dels Estanys",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "Pista: 9 € (45 min) · guants 3 €",
+      "description": "Pista de gel coberta i roda de 30 metres.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkvtD_BHYA/",
+      "source_label": "@femplatjadaro",
+      "checked_on": "2026-12-30"
+    },
+    {
       "municipality": "Sant Feliu de Guíxols",
       "comarca": "Baix Empordà",
       "source_url": "https://www.instagram.com/sala_lasvegas/",
@@ -2511,6 +2922,24 @@
       "description": "Sessió remember a la sala principal.",
       "status": "confirmed",
       "checked_on": "2026-12-15"
+    },
+    {
+      "id": "2027-01-09-18-00-xou-final-del-gran-sorteig-de-nadal-amb-xavi-platja-d-aro",
+      "title": "Xou final del Gran Sorteig de Nadal amb Xavi Espinosa",
+      "date": "2027-01-09",
+      "start_time": "18:00",
+      "venue": "Plaça de l'Ajuntament",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "artists": [
+        "Xavi Espinosa"
+      ],
+      "price": "Gratuït",
+      "description": "Humor i música amb l'actor de Polònia i Crackòvia, i elecció de les butlletes guanyadores.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhiZQb2B_GM/",
+      "source_label": "@femplatjadaro",
+      "checked_on": "2026-12-30"
     },
     {
       "venue": "Auditori de Girona",
@@ -2599,6 +3028,22 @@
       "source_label": "@salamariscal",
       "status": "confirmed",
       "checked_on": "2026-12-13"
+    },
+    {
+      "id": "2027-01-10-11-30-pista-de-gel-i-roda-de-fira-de-platja-d-aro-platja-d-aro",
+      "title": "Pista de gel i roda de fira de Platja d'Aro",
+      "date": "2027-01-10",
+      "start_time": "11:30",
+      "end_time": "21:00",
+      "venue": "Plaça dels Estanys",
+      "municipality": "Platja d'Aro",
+      "comarca": "Baix Empordà",
+      "price": "Pista: 9 € (45 min) · guants 3 €",
+      "description": "Pista de gel coberta i roda de 30 metres.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkvtD_BHYA/",
+      "source_label": "@femplatjadaro",
+      "checked_on": "2026-12-30"
     },
     {
       "status": "confirmed",
@@ -2782,6 +3227,20 @@
       "checked_on": "2026-12-30"
     },
     {
+      "id": "2027-01-18-19-00-club-de-lectura-toquio-blues-de-haruki-muraka-pals",
+      "title": "Club de lectura: «Tòquio Blues», de Haruki Murakami",
+      "date": "2027-01-18",
+      "start_time": "19:00",
+      "venue": "Biblioteca municipal",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "description": "Condueix el club Laura García.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkTzlShjxI/",
+      "source_label": "@ajuntamentdepals",
+      "checked_on": "2026-12-30"
+    },
+    {
       "status": "confirmed",
       "checked_on": "2026-12-23",
       "municipality": "Girona",
@@ -2859,6 +3318,21 @@
         "Yerai Cortés"
       ],
       "description": "Guitarra flamenca al cartell del NEU! Festival."
+    },
+    {
+      "id": "2027-01-22-21-00-ktatonik-teck-llanca",
+      "title": "KTATONIK TECK",
+      "date": "2027-01-22",
+      "start_time": "21:00",
+      "venue": "La Carpa (Esplanes)",
+      "municipality": "Llançà",
+      "comarca": "Alt Empordà",
+      "price": "Gratuït",
+      "description": "Electrònica. Portes a les 21 h.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/reel/DhiouXvo9-8/",
+      "source_label": "@electronicadebaile",
+      "checked_on": "2026-12-30"
     },
     {
       "id": "2027-01-22-22-00-kelly-green-trio-girona",
@@ -3107,6 +3581,24 @@
       "status": "confirmed"
     },
     {
+      "id": "2027-01-29-20-00-hallscape-by-gio-amb-magali-sare-girona",
+      "title": "HALLSCAPE by GIO amb Magalí Sare",
+      "date": "2027-01-29",
+      "start_time": "20:00",
+      "venue": "Vestíbul de l'Auditori de Girona",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "artists": [
+        "Magalí Sare",
+        "GIO Symphonia"
+      ],
+      "description": "GIO Symphonia presenta «Escena 2. Veu. Poder. Nostàlgia»: Bach, John Cage i Ólafur Arnalds. Entrades a auditori.girona.cat",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhSnW1fgmEv/",
+      "source_label": "@auditori_gi",
+      "checked_on": "2026-12-30"
+    },
+    {
       "municipality": "Sant Feliu de Guíxols",
       "comarca": "Baix Empordà",
       "source_url": "https://www.instagram.com/sala_lasvegas/",
@@ -3162,6 +3654,20 @@
       "checked_on": "2026-12-23"
     },
     {
+      "id": "2027-01-30-18-00-carnaval-de-pals-rua-de-la-disbauxa-pals",
+      "title": "Carnaval de Pals: Rua de la Disbauxa",
+      "date": "2027-01-30",
+      "start_time": "18:00",
+      "venue": "Sortida del c. Enginyer Algarra (entrada sud)",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "description": "Inscripcions: collaquermania@hotmail.com",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkTzlShjxI/",
+      "source_label": "@ajuntamentdepals",
+      "checked_on": "2026-12-30"
+    },
+    {
       "id": "2027-01-30-20-00-the-disappearing-act-girona",
       "title": "The disappearing act",
       "date": "2027-01-30",
@@ -3178,6 +3684,21 @@
       "source_label": "Teatre Municipal de Girona (web)",
       "status": "confirmed",
       "checked_on": "2026-12-11"
+    },
+    {
+      "id": "2027-01-30-20-30-carnaval-de-pals-sopar-popular-pals",
+      "title": "Carnaval de Pals: sopar popular",
+      "date": "2027-01-30",
+      "start_time": "20:30",
+      "venue": "Pavelló de Pals",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "price": "17,50 € adults · 14,50 € fins a 12 anys",
+      "description": "Càtering La tieta Rosa. Tiquets a l'Oficina de Turisme Ca la Pruna (972 637 380). Aforament limitat.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkTzlShjxI/",
+      "source_label": "@ajuntamentdepals",
+      "checked_on": "2026-12-30"
     },
     {
       "municipality": "Sant Feliu de Guíxols",
@@ -3225,6 +3746,21 @@
       "status": "confirmed",
       "source_url": "https://www.instagram.com/p/DhkzaaMqghH/",
       "source_label": "@sunsetjazzclub",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2027-01-30-22-00-carnaval-de-pals-ball-pals",
+      "title": "Carnaval de Pals: ball",
+      "date": "2027-01-30",
+      "start_time": "22:00",
+      "venue": "Pavelló de Pals",
+      "municipality": "Pals",
+      "comarca": "Baix Empordà",
+      "price": "Gratuït",
+      "description": "Amb servei de bar. Organitza la Colla Quermània.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhkTzlShjxI/",
+      "source_label": "@ajuntamentdepals",
       "checked_on": "2026-12-30"
     },
     {
@@ -6629,6 +7165,79 @@
       "checked_on": "2026-12-29"
     },
     {
+      "id": "2027-07-24-22-00-la-oreja-de-van-gogh-sons-del-mon-roses",
+      "title": "La Oreja de Van Gogh · Sons del Món",
+      "date": "2027-07-24",
+      "start_time": "22:00",
+      "venue": "Ciutadella de Roses",
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "La Oreja de Van Gogh"
+      ],
+      "price": "Des de 68 €",
+      "description": "Portes i zona village a les 19 h.",
+      "status": "confirmed",
+      "source_url": "https://sonsdelmon.cat/la-oreja-de-vang-gogh",
+      "source_label": "sonsdelmon.cat",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2027-07-30-22-00-jorge-drexler-sons-del-mon-roses",
+      "title": "Jorge Drexler · Sons del Món",
+      "date": "2027-07-30",
+      "start_time": "22:00",
+      "venue": "Ciutadella de Roses",
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "Jorge Drexler"
+      ],
+      "price": "Des de 35 €",
+      "description": "Portes i zona village a les 19 h.",
+      "status": "confirmed",
+      "source_url": "https://sonsdelmon.cat/jorge-drexler",
+      "source_label": "sonsdelmon.cat",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2027-07-31-22-00-silvia-perez-cruz-sons-del-mon-roses",
+      "title": "Sílvia Pérez Cruz · Sons del Món",
+      "date": "2027-07-31",
+      "start_time": "22:00",
+      "venue": "Ciutadella de Roses",
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "Sílvia Pérez Cruz"
+      ],
+      "price": "Des de 35 €",
+      "description": "Portes i zona village a les 19 h.",
+      "status": "confirmed",
+      "source_url": "https://sonsdelmon.cat/s-lvia-p-rez-cruz",
+      "source_label": "sonsdelmon.cat",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2027-08-06-21-45-la-ludwig-band-guillem-gisbert-sons-del-mon-roses",
+      "title": "La Ludwig Band + Guillem Gisbert · Sons del Món",
+      "date": "2027-08-06",
+      "start_time": "21:45",
+      "venue": "Ciutadella de Roses",
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "La Ludwig Band",
+        "Guillem Gisbert"
+      ],
+      "price": "Des de 35 €",
+      "description": "Portes i zona village a les 19 h.",
+      "status": "confirmed",
+      "source_url": "https://sonsdelmon.cat/la-ludwig-band-guillem-gisbert",
+      "source_label": "sonsdelmon.cat",
+      "checked_on": "2026-12-30"
+    },
+    {
       "id": "2027-08-06-22-00-portalblau-2027-al-lergiques-al-pol-len-l-escala",
       "title": "Portalblau 2027: Al·lèrgiques al Pol·len",
       "date": "2027-08-06",
@@ -6641,6 +7250,24 @@
       "source_label": "@portalblau",
       "checked_on": "2026-12-29",
       "description": "Obre la vetllada de Ginestà, Programa Proa."
+    },
+    {
+      "id": "2027-08-07-22-00-camela-sons-del-mon-roses",
+      "title": "Camela · Sons del Món",
+      "date": "2027-08-07",
+      "start_time": "22:00",
+      "venue": "Ciutadella de Roses",
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "artists": [
+        "Camela"
+      ],
+      "price": "Des de 39 €",
+      "description": "Portes i zona village a les 19 h.",
+      "status": "confirmed",
+      "source_url": "https://sonsdelmon.cat/camela",
+      "source_label": "sonsdelmon.cat",
+      "checked_on": "2026-12-30"
     },
     {
       "id": "2027-08-10-22-00-portalblau-2027-estoesemma-l-escala",
