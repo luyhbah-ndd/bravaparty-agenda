@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-30T18:37:27Z",
+  "updated_at": "2026-12-31T06:56:50Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -22,107 +22,6 @@
     }
   ],
   "events": [
-    {
-      "id": "2026-12-30-10-00-tallers-de-nadal-infantils-al-mac-l-escala",
-      "title": "Tallers de Nadal infantils al MAC",
-      "date": "2026-12-30",
-      "start_time": "10:00",
-      "venue": "MAC Empúries",
-      "municipality": "L'Escala",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/Dgzu3rLjWta/",
-      "source_label": "@empordaturisme",
-      "checked_on": "2026-12-11",
-      "description": "De 10 a 13.15 h, per a infants de 5 a 10 anys.",
-      "price": "5 € per sessió"
-    },
-    {
-      "id": "2026-12-30-10-30-pinxo-d-aigua-parc-aquatic-de-nadal-palafrugell",
-      "title": "Pinxo d'aigua. Parc aquàtic de Nadal",
-      "date": "2026-12-30",
-      "venue": "Piscina Municipal de Palafrugell",
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://nadal.palafrugell.cat/agenda.html",
-      "source_label": "nadal.palafrugell.cat",
-      "checked_on": "2026-12-08",
-      "start_time": "10:30",
-      "description": "Només matí, fins a les 13.30 h"
-    },
-    {
-      "id": "2026-12-30-15-30-42e-parc-infantil-i-juvenil-de-nadal-lle-girona",
-      "title": "42è Parc Infantil i Juvenil de Nadal (Lleuresport)",
-      "date": "2026-12-30",
-      "venue": "Complex esportiu GEiEG Sant Narcís",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "status": "confirmed",
-      "source_url": "https://web.girona.cat/noticies/-/asset_publisher/XSyGgXBoY2Z0/content/girona-recupera-tradicions-populars-catalanes-en-un-nadal-ple-d-activitats-als-barris",
-      "source_label": "web.girona.cat",
-      "checked_on": "2026-12-06",
-      "start_time": "15:30",
-      "description": "Fins a les 20 h; espectacle a les 18.30 h"
-    },
-    {
-      "id": "2026-12-30-17-30-cercavila-fabricants-de-caramels-palafrugell",
-      "title": "Cercavila «Fabricants de caramels»",
-      "date": "2026-12-30",
-      "venue": "Plaça Nova i carrers del centre",
-      "municipality": "Palafrugell",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://nadal.palafrugell.cat/agenda.html",
-      "source_label": "nadal.palafrugell.cat",
-      "checked_on": "2026-12-08",
-      "start_time": "17:30"
-    },
-    {
-      "id": "2026-12-30-18-00-visita-guiada-llums-de-nadal-dalinians-figueres",
-      "title": "Visita guiada: llums de Nadal dalinians",
-      "date": "2026-12-30",
-      "venue": "Casa Natal Dalí (centre històric)",
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DgZgDopCGeK/",
-      "source_label": "@casanataldali",
-      "checked_on": "2026-12-03",
-      "start_time": "18:00",
-      "price": "3-6 € (gratis menors d'11 anys)",
-      "description": "Recorregut d'1 h 30 pels 12 models de llums inspirats en les postals de Nadal de Dalí."
-    },
-    {
-      "title": "Els Pastorets dels Showboys: «20 anys no han estat res! La saga continua»",
-      "start_time": "20:00",
-      "venue": "Teatre La Gorga",
-      "municipality": "Palamós",
-      "comarca": "Baix Empordà",
-      "artists": [
-        "Showboys"
-      ],
-      "description": "Els Pastorets més gamberros i palamosins, plens d'humor local.",
-      "source_url": "https://www.radiocapital.cat/palamos-obrira-el-parc-infantil-de-nadal-del-27-al-30-de-desembre-amb-inflables-atraccions-i-una-ludoteca/",
-      "source_label": "Ràdio Capital",
-      "id": "2026-12-30-20-00-pastorets-showboys-palamos",
-      "date": "2026-12-30",
-      "status": "confirmed",
-      "checked_on": "2026-12-24"
-    },
-    {
-      "id": "2026-12-30-nit-de-noche-latina-ultim-dimecres-de-l-any-l-escala",
-      "title": "De Noche Latina: últim dimecres de l'any",
-      "date": "2026-12-30",
-      "time_label": "Nit",
-      "venue": "Pub L'Antic",
-      "municipality": "L'Escala",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DhlEcuLSa8a/",
-      "source_label": "@salsasalsita1",
-      "checked_on": "2026-12-30"
-    },
     {
       "id": "2026-12-31-10-30-pista-de-gel-natural-de-figueres-figueres",
       "title": "Pista de gel natural de Figueres",
@@ -5493,21 +5392,6 @@
       "comarca": "Alt Empordà",
       "source_url": "https://www.instagram.com/cafecasino_figueres/",
       "source_label": "@cafecasino_figueres (story 23/12)",
-      "id": "2026-12-30-19-00-tardeo-dj-anonims-cafe-del-casino-figueres",
-      "title": "Tardeo amb DJ Anònims",
-      "date": "2026-12-30",
-      "start_time": "19:00",
-      "description": "Sessió DJ de tarda a partir de les 19h.",
-      "artists": "DJ Anònims",
-      "status": "confirmed",
-      "checked_on": "2026-12-23"
-    },
-    {
-      "venue": "El Cafè del Casino",
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "source_url": "https://www.instagram.com/cafecasino_figueres/",
-      "source_label": "@cafecasino_figueres (story 23/12)",
       "id": "2027-01-02-12-00-vermut-ballada-lindy-hop-cafe-del-casino-figueres",
       "title": "Vermut musical: ballada de lindy hop amb The Dawn Beat",
       "date": "2027-01-02",
@@ -5646,22 +5530,6 @@
       "checked_on": "2026-12-23"
     },
     {
-      "id": "2026-12-30-dia-parc-infantil-de-nadal-nau-dels-50-metres-palamos",
-      "title": "Parc Infantil de Nadal de Palamós",
-      "date": "2026-12-30",
-      "venue": "Nau dels 50 metres",
-      "municipality": "Palamós",
-      "comarca": "Baix Empordà",
-      "source_url": "https://infopalamos.cat/tot-a-punt-per-a-la-posada-en-marxa-del-parc-infantil-de-nadal-a-la-nau-dels-50-metres-amb-jocs-i-activitats-nadalenques/",
-      "source_label": "infopalamos.cat",
-      "description": "Parc infantil amb jocs recreatius, atraccions i inflables per a infants de 0 a 12 anys, i ludoteca per als de 0 a 3. Cada tarda de 17h a 20h.",
-      "status": "confirmed",
-      "checked_on": "2026-12-24",
-      "start_time": "17:00",
-      "end_time": "20:00",
-      "price": "3 € per infant; acompanyants gratis (entrades a l'accés)"
-    },
-    {
       "id": "2027-01-09-12-00-fem-1-any-canela-fina-la-bisbal",
       "title": "Fem 1 any! Presentació de la ginebra Sa Tuna + DJ i tapes",
       "date": "2027-01-09",
@@ -5795,23 +5663,6 @@
       "checked_on": "2026-12-24"
     },
     {
-      "id": "2026-12-30-nit-dj-lady-groove-la-frontera-cadaques",
-      "title": "DJ Lady Groove a La Frontera",
-      "date": "2026-12-30",
-      "time_label": "Nit",
-      "venue": "La Frontera (C/ Miquel Rosset, 22)",
-      "municipality": "Cadaqués",
-      "comarca": "Alt Empordà",
-      "artists": [
-        "DJ Lady Groove"
-      ],
-      "description": "Dimecres de festes amb sessió de DJ Lady Groove. El bar obre a les 22 h.",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/lafronteracadaques/",
-      "source_label": "@lafronteracadaques",
-      "checked_on": "2026-12-25"
-    },
-    {
       "id": "2026-12-31-nit-dj-kokopelli-la-frontera-cadaques",
       "title": "Cap d'Any a La Frontera amb DJ Kokopelli",
       "date": "2026-12-31",
@@ -5861,21 +5712,6 @@
       "source_url": "https://www.instagram.com/lafronteracadaques/",
       "source_label": "@lafronteracadaques",
       "checked_on": "2026-12-25"
-    },
-    {
-      "id": "2026-12-30-10-00-parc-infantil-de-nadal-de-figueres-figueres",
-      "title": "Parc infantil de Nadal de Figueres",
-      "date": "2026-12-30",
-      "start_time": "10:00",
-      "end_time": "20:00",
-      "venue": "Poliesportiu Roser Llop",
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DhXf4FBBtju/",
-      "source_label": "@ajfigueres",
-      "checked_on": "2026-12-29",
-      "description": "Per a infants de 2 a 12 anys. Obert de 10 a 13 h i de 16 a 20 h."
     },
     {
       "id": "2026-12-31-00-30-cap-d-any-a-beats-loisan-b2b-telastika-girona",
@@ -6362,19 +6198,6 @@
       ]
     },
     {
-      "id": "2026-12-30-22-00-karaoke-a-can-shelabi-cadaques",
-      "title": "Karaoke a Can Shelabi",
-      "date": "2026-12-30",
-      "start_time": "22:00",
-      "venue": "Can Shelabi (Riera de Sant Vicenç, 9)",
-      "municipality": "Cadaqués",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DhXm5oupGtZ/",
-      "source_label": "@canshelabi",
-      "checked_on": "2026-12-29"
-    },
-    {
       "id": "2027-01-02-23-00-band-the-duo-a-can-shelabi-cadaques",
       "title": "Band the Duo a Can Shelabi",
       "date": "2027-01-02",
@@ -6450,21 +6273,6 @@
       "price": "125 € (tot inclòs), places limitades"
     },
     {
-      "id": "2026-12-30-16-00-parc-de-nadal-de-lloret-lloret-de-mar",
-      "title": "Parc de Nadal de Lloret",
-      "date": "2026-12-30",
-      "start_time": "16:00",
-      "venue": "Pavelló Municipal d'Esports",
-      "municipality": "Lloret de Mar",
-      "comarca": "Selva",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/Dhfk2qdCDxb/",
-      "source_label": "@ajuntlloret",
-      "checked_on": "2026-12-29",
-      "end_time": "20:00",
-      "price": "3 €"
-    },
-    {
       "id": "2027-01-06-10-00-museus-gratuits-el-dia-de-reis-figueres",
       "title": "Museus gratuïts el dia de Reis",
       "date": "2027-01-06",
@@ -6492,20 +6300,6 @@
       "source_label": "@activitats_baixemporda",
       "checked_on": "2026-12-29",
       "price": "Cartó 15 €"
-    },
-    {
-      "id": "2026-12-30-19-30-tardeo-a-cafeto-figueres",
-      "title": "Tardeo a Cafetó",
-      "date": "2026-12-30",
-      "start_time": "19:30",
-      "venue": "Cafetó Figueres",
-      "municipality": "Figueres",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/stories/cafetofigueres/4062863046431753456",
-      "source_label": "@cafetofigueres",
-      "checked_on": "2026-12-29",
-      "description": "Horari: des de les 19:30."
     },
     {
       "id": "2026-12-31-01-00-cap-d-any-a-hangar-18-dj-dopa-giucci-vidreres",
@@ -6560,20 +6354,6 @@
       "checked_on": "2026-12-29",
       "price": "Gratuït",
       "description": "FM del 2 al 5 de gener."
-    },
-    {
-      "id": "2026-12-30-10-00-pista-de-gel-de-girona-girona",
-      "title": "Pista de gel de Girona",
-      "date": "2026-12-30",
-      "start_time": "10:00",
-      "venue": "Palau de Fires de Girona",
-      "municipality": "Girona",
-      "comarca": "Gironès",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DhPsgGhN60_/",
-      "source_label": "@totoci_girona_costabrava",
-      "checked_on": "2026-12-29",
-      "description": "Horari: 10:00-21:00 (horaris especials: 31/12 10-19, 5/1 10-14, 1 i 6/1 16-21)."
     },
     {
       "id": "2026-12-31-10-00-pista-de-gel-de-girona-girona",
@@ -6714,37 +6494,6 @@
       "checked_on": "2026-12-29"
     },
     {
-      "id": "2026-12-30-16-00-31e-parc-infantil-de-nadal-el-mar-dels-nens-platja-d-aro",
-      "title": "31è Parc Infantil de Nadal «El Mar dels Nens»",
-      "date": "2026-12-30",
-      "start_time": "16:00",
-      "venue": "Palau d'Esports i Congressos",
-      "municipality": "Platja d'Aro",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/reel/Dhcgj8EgcQ7/",
-      "source_label": "@femplatjadaro",
-      "checked_on": "2026-12-29",
-      "end_time": "20:00",
-      "price": "5 €/dia; adults acompanyants gratis",
-      "description": "Infants d'1 a 12 anys; inclou 2x1 Pista de Gel."
-    },
-    {
-      "id": "2026-12-30-16-30-espai-de-joc-i-lleure-infantil-kincakau-l-escala",
-      "title": "Espai de joc i lleure infantil KINCAKAU",
-      "date": "2026-12-30",
-      "start_time": "16:30",
-      "venue": "Plaça Víctor Català",
-      "municipality": "L'Escala",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/Dhc_dmLuiaw/",
-      "source_label": "@ubet_lescala",
-      "checked_on": "2026-12-29",
-      "end_time": "19:00",
-      "description": "Tallers 0-8 anys i canguratge gratuït +3 anys."
-    },
-    {
       "id": "2026-12-31-16-30-espai-de-joc-i-lleure-infantil-kincakau-l-escala",
       "title": "Espai de joc i lleure infantil KINCAKAU",
       "date": "2026-12-31",
@@ -6758,50 +6507,6 @@
       "checked_on": "2026-12-29",
       "end_time": "19:00",
       "description": "Tallers 0-8 anys i canguratge gratuït +3 anys."
-    },
-    {
-      "id": "2026-12-30-11-00-nadal-al-museu-troba-l-intrus-repte-de-pistes-sant-feliu-de-guixols",
-      "title": "Nadal al Museu: «Troba l'intrús» (repte de pistes)",
-      "date": "2026-12-30",
-      "start_time": "11:00",
-      "venue": "Museu d'Història – Antic Hospital",
-      "municipality": "Sant Feliu de Guíxols",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DhfYHeWJTyc/",
-      "source_label": "@guixols_ajuntament",
-      "checked_on": "2026-12-29",
-      "end_time": "13:00",
-      "price": "Gratuït"
-    },
-    {
-      "id": "2026-12-30-16-30-visita-a-la-llotja-de-palamos-arribada-d-embarcacions-i-subh-palamos",
-      "title": "Visita a la llotja de Palamós: arribada d'embarcacions i subhasta del peix",
-      "date": "2026-12-30",
-      "start_time": "16:30",
-      "venue": "Llotja de Palamós (Museu de la Pesca)",
-      "municipality": "Palamós",
-      "comarca": "Baix Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/DhTO20zjrsz/",
-      "source_label": "@museudelapesca",
-      "checked_on": "2026-12-29",
-      "end_time": "17:30",
-      "price": "3,50 €"
-    },
-    {
-      "id": "2026-12-30-22-30-nanu-al-cafe-de-la-habana-cadaques",
-      "title": "NANU al Café de la Habana",
-      "date": "2026-12-30",
-      "start_time": "22:30",
-      "venue": "Café de la Habana",
-      "municipality": "Cadaqués",
-      "comarca": "Alt Empordà",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/stories/cafedelahabana.cadaques/4062238133396710370",
-      "source_label": "@cafedelahabana.cadaques",
-      "checked_on": "2026-12-29",
-      "end_time": "23:30"
     },
     {
       "id": "2026-12-31-00-10-cap-d-any-2027-a-stromboli-amb-deejay-juampi-i-dj-dark-angel-olot",
@@ -7037,21 +6742,6 @@
       "source_label": "@blanes_cat",
       "checked_on": "2026-12-29",
       "description": "Swing i blues, amb Mila Kuzmenko i Francesc Díaz."
-    },
-    {
-      "id": "2026-12-30-10-30-tallers-infantils-gratuits-de-vacances-escolars-blanes",
-      "title": "Tallers infantils gratuïts de vacances escolars",
-      "date": "2026-12-30",
-      "start_time": "10:30",
-      "venue": "Sala Municipal Maria Luisa García-Tornel, Carrer Ample",
-      "municipality": "Blanes",
-      "comarca": "Selva",
-      "status": "confirmed",
-      "source_url": "https://www.instagram.com/p/Dhh94I4jmPI/",
-      "source_label": "@blanes_cat",
-      "checked_on": "2026-12-29",
-      "description": "3-12 anys; 31/12 només matí, 01/01 sense servei. Horari: 10:30-13:00 i 17:00-19:30.",
-      "price": "Gratuït"
     },
     {
       "id": "2026-12-31-10-30-tallers-infantils-gratuits-de-vacances-escolars-blanes",
