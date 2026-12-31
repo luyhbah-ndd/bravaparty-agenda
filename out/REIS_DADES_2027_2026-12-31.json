@@ -1,0 +1,1673 @@
+{
+ "temporada": "Reis 2027",
+ "actualitzat": "2026-12-31",
+ "esdeveniments": [
+  {
+   "cat": "mercat",
+   "poble": "Ventalló",
+   "comarca": "Alt Empordà",
+   "nom": "1r Mercat de Nadal de Ventalló (artesania, gastronomia, Pare Noel, Patge Reial i Tió)",
+   "lloc": "Plaça Major",
+   "org": "Ajuntament de Ventalló",
+   "dies": [
+    [
+     "2026-12-05",
+     "10:00",
+     "De 10 a 18 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://ventallo.cat/mercat-de-nadal-2026/",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Blanes",
+   "comarca": "Selva",
+   "nom": "Patges reials pels barris (recollida de cartes)",
+   "lloc": "Diversos barris",
+   "org": "",
+   "dies": [
+    [
+     "2026-12-19",
+     "",
+     ""
+    ],
+    [
+     "2027-01-02",
+     "",
+     ""
+    ],
+    [
+     "2027-01-03",
+     "",
+     ""
+    ],
+    [
+     "2027-01-04",
+     "",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.escapadaambnens.com/festival/511/nadal-a-blanes-2026-programa-i-activitats/",
+   "pc": "",
+   "estat": "per confirmar: hores i barris; agregador"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Vidreres",
+   "comarca": "Selva",
+   "nom": "Patge Carter Reial a Aiguaviva Park",
+   "lloc": "Aiguaviva Park",
+   "org": "",
+   "dies": [
+    [
+     "2026-12-20",
+     "",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.vine.cat/esdeveniment/718062-patge-carter-reial-aiguaviva-park/",
+   "pc": "horari",
+   "estat": "per confirmar: hora"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Massanes",
+   "comarca": "Selva",
+   "nom": "El Nadal arriba a la plaça: Patge Reial i cagada del tió",
+   "lloc": "Plaça Catalunya",
+   "org": "Ajuntament de Massanes",
+   "dies": [
+    [
+     "2026-12-24",
+     "17:00",
+     "17 h Patge Reial (cartes); 17.45 h cagar el tió"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://massanes.cat/viu-el-nadal-a-massanes-2/",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Hostalric",
+   "comarca": "Selva",
+   "nom": "Recepció del patge reial i taller de fanalets",
+   "lloc": "Plaça de l'escola",
+   "org": "Ajuntament d'Hostalric",
+   "dies": [
+    [
+     "2026-12-26",
+     "10:30",
+     "Fins a les 13.30 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Vilafant",
+   "comarca": "Alt Empordà",
+   "nom": "Festa del Patge Reial (xocolatada, fanalets i cartes)",
+   "lloc": "Centre Cívic Les Mèlies",
+   "org": "Ajuntament de Vilafant",
+   "dies": [
+    [
+     "2026-12-27",
+     "17:00",
+     "De 17 a 19 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.vilafant.cat/per-temes/cultura/nadal/nadal-a-vilafant",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "",
+   "poble": "Sant Pere Pescador",
+   "comarca": "Alt Empordà",
+   "nom": "Taller de fanalets de Reis",
+   "lloc": "Biblioteca",
+   "org": "Ludis",
+   "dies": [
+    [
+     "2026-12-28",
+     "17:00",
+     ""
+    ]
+   ],
+   "rang": "",
+   "horari": "",
+   "preu": "Inscripció: biblioteca@santpere.cat",
+   "font": "https://empordaturisme.com/en/blog/christmas-in-the-alt-emporda-2026-lights-markets-new-years-eve-and-three-kings/",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Vilabertran",
+   "comarca": "Alt Empordà",
+   "nom": "Visita del Patge Reial",
+   "lloc": "Centre Cívic",
+   "org": "Ajuntament de Vilabertran",
+   "dies": [
+    [
+     "2026-12-28",
+     "17:00",
+     "De 17 a 19 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://vilabertran.cat/nadal-a-vilabertran-2026-2027/",
+   "pc": "hora (cartell petit)",
+   "estat": "per confirmar: hora (cartell petit)"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Torroella de Montgrí",
+   "comarca": "Baix Empordà",
+   "nom": "Lliurament de les cartes als patges reials (l'Estartit), amb Jordi Tonietti",
+   "lloc": "Plaça de l'Església de l'Estartit",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-01",
+     "16:30",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.vine.cat/nadal/cavalcades/",
+   "pc": "",
+   "estat": "per confirmar: llistat vine.cat, fitxa no oberta"
+  },
+  {
+   "cat": "",
+   "poble": "Navata",
+   "comarca": "Alt Empordà",
+   "nom": "Arribada del Carter Reial",
+   "lloc": "",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-01",
+     "",
+     ""
+    ]
+   ],
+   "rang": "",
+   "horari": "",
+   "preu": "",
+   "font": "https://empordaturisme.com/en/blog/christmas-in-the-alt-emporda-2026-lights-markets-new-years-eve-and-three-kings/",
+   "pc": "",
+   "estat": "per confirmar: hora i lloc"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "La Jonquera",
+   "comarca": "Alt Empordà",
+   "nom": "Lliura la carta al Patge Reial",
+   "lloc": "Gran Jonquera",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-02",
+     "11:00",
+     "11-13 h i 15-19 h"
+    ],
+    [
+     "2027-01-03",
+     "11:00",
+     "11-13 h i 15-19 h"
+    ],
+    [
+     "2027-01-04",
+     "11:00",
+     "11-13 h i 15-19 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.instagram.com/p/Dgzu3rLjWta/ | https://empordaturisme.com/en/blog/christmas-in-the-alt-emporda-2026-lights-markets-new-years-eve-and-three-kings/",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Sant Pere Pescador",
+   "comarca": "Alt Empordà",
+   "nom": "Arribada dels Patges Reials",
+   "lloc": "Casal",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-02",
+     "16:00",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "Amb espectacle de màgia nadalenca",
+   "preu": "",
+   "font": "https://surtdecasa.cat/emporda/agenda/2026/nadal-sant-pere-pescador/271995 | https://empordaturisme.com/en/blog/christmas-in-the-alt-emporda-2026-lights-markets-new-years-eve-and-three-kings/",
+   "pc": "lloc",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Vidreres",
+   "comarca": "Selva",
+   "nom": "Visita del Patge Carter Reial",
+   "lloc": "Davant del pavelló d'esports",
+   "org": "Ajuntament de Vidreres",
+   "dies": [
+    [
+     "2027-01-02",
+     "16:30",
+     "De 16.30 a 19 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://vidreres.cat/wp-content/uploads/2026/11/cartell_resum_nadal_26-27_310x630-3.pdf",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Figueres",
+   "comarca": "Alt Empordà",
+   "nom": "Campament Reial",
+   "lloc": "Pl. de l'Església de Sant Pere",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-02",
+     "17:00",
+     "De 17 a 20 h"
+    ],
+    [
+     "2027-01-03",
+     "17:00",
+     "De 17 a 20 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "Accés lliure",
+   "font": "https://www.figueres.cat/actualitat/noticies/figueres-presenta-la-campanya-de-nadal-amb-dues-pistes-de-gel-un-parc-infantil-i-concurs-de-balcons-entre-les-novetats | https://www.gerio.cat/noticia/1768756/consulta-les-10-activitats-imprescindibles-per-viure-el-nadal-a-figueres",
+   "pc": "horari",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Lloret de Mar",
+   "comarca": "Selva",
+   "nom": "Carter Reial amb xurros i xocolata",
+   "lloc": "Espai infantil de la Fira de Nadal, pg. Verdaguer",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-02",
+     "17:00",
+     "De 17 a 19 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.lloret.cat/sites/nadal/",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Viladamat",
+   "comarca": "Alt Empordà",
+   "nom": "Visita del patge reial Olivera amb xocolatada",
+   "lloc": "Baixos de l'Ajuntament",
+   "org": "Ajuntament de Viladamat",
+   "dies": [
+    [
+     "2027-01-02",
+     "18:00",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://viladamat.cat/agenda-de-nadal-a-viladamat/",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Vilajuïga",
+   "comarca": "Alt Empordà",
+   "nom": "Visita del Patge Reial",
+   "lloc": "Davant de l'Ajuntament",
+   "org": "Ajuntament de Vilajuïga",
+   "dies": [
+    [
+     "2027-01-02",
+     "18:00",
+     "Taller de fanalets a les 16 h a l'Espai Jove"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.vilajuiga.cat/ca/agenda/agenda-nadalenca-vilajuiga/",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Girona",
+   "comarca": "Gironès",
+   "nom": "Encesa de l'Estrella d'Orient",
+   "lloc": "Pl. de la Catedral",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-02",
+     "19:00",
+     "Il·luminació fins al 5/1, de 17 a 23 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://web.girona.cat/nadal/reis/cavalcada (consultat 28/12/2026)",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "",
+   "poble": "L'Escala",
+   "comarca": "Alt Empordà",
+   "nom": "Arribada del Patge Xover (recollida de cartes)",
+   "lloc": "Pl. Víctor Català",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-02",
+     "",
+     ""
+    ]
+   ],
+   "rang": "",
+   "horari": "",
+   "preu": "",
+   "font": "https://guiaderoses.net/alt-emporda/lescala/lescala-presenta-un-nadal-amb-mes-de-40-activitats-i-essencia-marinera/",
+   "pc": "",
+   "estat": "per confirmar: hora"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Roses",
+   "comarca": "Alt Empordà",
+   "nom": "Campament del Carter Reial",
+   "lloc": "Jardí del Mas de les Figueres",
+   "org": "Ajuntament de Roses",
+   "dies": [
+    [
+     "2027-01-03",
+     "16:00",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.rosescultura.cat/ca/programacio.html",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Hostalric",
+   "comarca": "Selva",
+   "nom": "Tarda màgica dels Reis d'Orient",
+   "lloc": "Plaça M. Teresa de Gelcen",
+   "org": "Ajuntament d'Hostalric",
+   "dies": [
+    [
+     "2027-01-03",
+     "17:00",
+     "Fins a les 20 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Pals",
+   "comarca": "Baix Empordà",
+   "nom": "Patge reial",
+   "lloc": "Entrada de l'Ajuntament",
+   "org": "Ajuntament de Pals",
+   "dies": [
+    [
+     "2027-01-03",
+     "18:30",
+     "De 18.30 a 20.30 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.pals.cat/ca/agenda/agenda-d-activitats-nadal-2026/",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "",
+   "poble": "Castelló d'Empúries",
+   "comarca": "Alt Empordà",
+   "nom": "Carter Reial",
+   "lloc": "",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-03",
+     "",
+     ""
+    ]
+   ],
+   "rang": "",
+   "horari": "",
+   "preu": "",
+   "font": "https://guiaderoses.net/alt-emporda/castello-dempuries/castello-dempuries-i-empuriabrava-presenten-lagenda-de-nadal-2026-27/",
+   "pc": "",
+   "estat": "per confirmar: hora i lloc"
+  },
+  {
+   "cat": "",
+   "poble": "Girona",
+   "comarca": "Gironès",
+   "nom": "Arribada dels patges del Rei Melcior (espectacle i recollida de cartes)",
+   "lloc": "",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-03",
+     "18:30",
+     "De 18.30 a 20 h (la pàgina diu també \"al matí\")"
+    ]
+   ],
+   "rang": "",
+   "horari": "",
+   "preu": "",
+   "font": "https://web.girona.cat/nadal/reis/cavalcada (consultat 28/12/2026) | web.girona.cat/nadal/reis/cavalcada (31/12/2026): arriben els patges, no el Rei; sense lloc publicat",
+   "pc": "lloc",
+   "estat": "confirmat (data i hora); per confirmar: lloc"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Palafrugell",
+   "comarca": "Baix Empordà",
+   "nom": "La Vigília dels Reis",
+   "lloc": "Plaça Nova",
+   "org": "Ajuntament de Palafrugell",
+   "dies": [
+    [
+     "2027-01-04",
+     "10:30",
+     "10.30–13 h i 17–19.30 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://nadal.palafrugell.cat/agenda.html",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Sant Jordi Desvalls",
+   "comarca": "Gironès",
+   "nom": "Campament Reial amb els patges i el Patge Carter (tallers)",
+   "lloc": "Pavelló Municipal",
+   "org": "Ajuntament i entitats",
+   "dies": [
+    [
+     "2027-01-04",
+     "17:30",
+     "De 17.30 a 20 h; cavalcada el 5/1 a les 17.30 h a la pl. Major"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://santjordidesvalls.cat/programacio-de-nadal-2/",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Sant Feliu de Guíxols",
+   "comarca": "Baix Empordà",
+   "nom": "Arribada per mar de les Carteres Reials",
+   "lloc": "Arribada per mar; recorregut fins al Monestir (video mapping)",
+   "org": "Ajuntament de Sant Feliu de Guíxols",
+   "dies": [
+    [
+     "2027-01-04",
+     "18:30",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.rsf.cat/obertes-les-inscripcions-per-fer-de-voluntari-a-les-activitats-de-reis-2027/ | https://guixols.cat/nadal (18/12, pàgina \"Nadal 2026-2027\", avançament gener 2027)",
+   "pc": "",
+   "estat": "confirmat (hora; punt exacte d'arribada per mar sense publicar)"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Celrà",
+   "comarca": "Gironès",
+   "nom": "Campament Reial",
+   "lloc": "",
+   "org": "Ajuntament de Celrà",
+   "dies": [
+    [
+     "2027-01-04",
+     "",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.celra.cat/ajuntament/documents/2026/agenda/2026-12-celranenca.pdf",
+   "pc": "hora i lloc",
+   "estat": "per confirmar: hora i lloc"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Vilablareix",
+   "comarca": "Gironès",
+   "nom": "Campament Reial i Cavalcada de Reis",
+   "lloc": "Plaça del Perelló",
+   "org": "Ajuntament de Vilablareix",
+   "dies": [
+    [
+     "2027-01-04",
+     "",
+     "Campament Reial"
+    ],
+    [
+     "2027-01-05",
+     "",
+     "Cavalcada"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.vilablareix.cat/noticies/el-nadal-ja-truca-la-porta-vilablareix",
+   "pc": "hores",
+   "estat": "per confirmar: hores"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Palafrugell",
+   "comarca": "Baix Empordà",
+   "nom": "Patge reial itinerant",
+   "lloc": "Carrers del centre",
+   "org": "Ajuntament de Palafrugell",
+   "dies": [
+    [
+     "2027-01-05",
+     "10:30",
+     "Fins a les 13 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://nadal.palafrugell.cat/agenda.html",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Sant Hilari Sacalm",
+   "comarca": "Selva",
+   "nom": "Campament Reial i Cavalcada de Reis",
+   "lloc": "Font del Ferro - ctra. d'Arbúcies - pl. de l'Església",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-05",
+     "16:30",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.vine.cat/esdeveniment/716539-campament-reial-i-cavalcada-de-reis/ | https://www.santhilari.cat/ (consultat 28/12/2026)",
+   "pc": "",
+   "estat": "per confirmar: hora i lloc de la cavalcada (web municipal diu només \"arribada dels Reis el dimarts 5 de gener\"; 16.30 h ve de vine.cat)"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Maçanet de la Selva",
+   "comarca": "Selva",
+   "nom": "Cavalcada de Reis",
+   "lloc": "Plaça de l'Ajuntament (arribada, 18 h) i Plaça de l'Església (rebuda, 19:30 h); cavalcada pels carrers del poble (sense recorregut detallat)",
+   "org": "Ajuntament de Maçanet de la Selva",
+   "dies": [
+    [
+     "2027-01-05",
+     "18:30",
+     "17:30 xocolatada pl. Ajuntament; 18:00 arribada dels Reis; 18:30 cavalcada; 19:30 rebuda i clau màgica pl. Església"
+    ]
+   ],
+   "rang": null,
+   "horari": "Xocolatada 17:30, arribada 18:00, cavalcada 18:30, rebuda 19:30. Ambaixada Reial 2-4/1, 17-20 h (Escola de Música)",
+   "preu": "",
+   "font": "https://surtdecasa.cat/girona/agenda/2027/reis-dorient-macanet-de-la-selva/273167 (18/12; pàgina del 15/12, \"dimarts 5 de gener\" = 2027)",
+   "pc": "recorregut",
+   "estat": "confirmat (data, hora i lloc); per confirmar: recorregut"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Palau-saverdera",
+   "comarca": "Alt Empordà",
+   "nom": "Campament Reial i arribada dels Reis d'Orient",
+   "lloc": "Font de Dalt",
+   "org": "Ajuntament de Palau-saverdera",
+   "dies": [
+    [
+     "2027-01-05",
+     "17:00",
+     "Campament a les 17 h; arribada dels Reis a les 18 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.palau-saverdera.cat/actes-previstos-per-aquest-nadal-a-palau-saverdera-4/",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Quart",
+   "comarca": "Gironès",
+   "nom": "Campament Reial i Cavalcada de Reis",
+   "lloc": "De la zona esportiva a l'Ajuntament",
+   "org": "Ajuntament de Quart",
+   "dies": [
+    [
+     "2027-01-05",
+     "17:00",
+     "Campament 17-19 h (inscripció); cavalcada 19-20 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "Gratuït",
+   "font": "https://www.quart.cat/ca/agenda/nadal/cavalcada-dels-reis-mags-dorient-2027.html",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Palafrugell",
+   "comarca": "Baix Empordà",
+   "nom": "Cavalcada de Ses Majestats els Reis d'Orient",
+   "lloc": "Carrers de Palafrugell",
+   "org": "Ajuntament de Palafrugell",
+   "dies": [
+    [
+     "2027-01-05",
+     "17:30",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://nadal.palafrugell.cat/agenda.html",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Blanes",
+   "comarca": "Selva",
+   "nom": "Arribada dels Reis per mar i Cavalcada de Reis",
+   "lloc": "Port de Blanes i carrers de la ciutat",
+   "org": "Ajuntament de Blanes",
+   "dies": [
+    [
+     "2027-01-05",
+     "17:45",
+     "17.45 h arribada en vaixell al port; 18 h cavalcada"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.escapadaambnens.com/festival/511/nadal-a-blanes-2026-programa-i-activitats/",
+   "pc": "agregador: contrastar amb blanes.cat/ennadalat",
+   "estat": "per confirmar: agregador (escapadaambnens, ara explícit 2027: 17.45 h port, 18 h cavalcada); blanes.cat i PDF del programa no accessibles"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Lloret de Mar",
+   "comarca": "Selva",
+   "nom": "Arribada dels Reis per mar i Cavalcada",
+   "lloc": "Club Nàutic → passeig → av. Just Marlès",
+   "org": "Ajuntament de Lloret de Mar",
+   "dies": [
+    [
+     "2027-01-05",
+     "17:45",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "17.45 h arribada per mar al Club Nàutic; 18.15 h cavalcada amb carrosses pel passeig fins a l'av. Just Marlès",
+   "preu": "",
+   "font": "https://www.lloret.cat/sites/nadal/",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Castell d'Aro, Platja d'Aro i s'Agaró",
+   "comarca": "Baix Empordà",
+   "nom": "Cavalcada dels Reis d'Orient a Platja d'Aro (amb tram silenciós)",
+   "lloc": "Platja d'Aro (tram silenciós a l'av. Juli Garreta)",
+   "org": "Ajuntament",
+   "dies": [
+    [
+     "2027-01-05",
+     "18:00",
+     "Tram silenciós de 18 a 18.05 h (menys llum i so). Carta Reial: OT, Biblioteca Mercè Rodoreda, El Mar dels Nens, OAC, Castell de Benedormiens"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-castell-d-aro-s-agaro-i-platja-d-aro.pdf",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Girona",
+   "comarca": "Gironès",
+   "nom": "Campament Reial i Cavalcada de Reis",
+   "lloc": "Campament al Camp de Mart (Parc de la Devesa); sortida 18 h del Camp de Mart; arribada pl. U d'Octubre de 2017 cap a les 20 h",
+   "org": "Ajuntament de Girona",
+   "dies": [
+    [
+     "2027-01-05",
+     "18:00",
+     "Campament 16-18 h; cavalcada 18-20 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "Campament 16-18 h; cavalcada 18-20 h; acte final 19.45 h. Recorregut: rotonda Fira de Girona, c. Caterina Albert, pl. Prudenci Bertrana, pl. Miquel de Palol, c. Mestre Francesc Civil, c. Santa Eugènia, pl. Marquès de Camps, c. Barcelona, c. Álvarez de Castro, Gran Via de Jaume I, av. Sant Francesc, c. Santa Clara i c. de les Hortes (a peu), pl. Santa Susanna, c. de la Sèquia, pl. U d'Octubre de 2017",
+   "preu": "",
+   "font": "https://web.girona.cat/nadal/reis/cavalcada (consultat 28/12/2026) | https://www.escapadaambnens.com/festival/65/cavalcada-de-reis-girona-2027-horaris-recorregut-i-carrers-tallats/",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Hostalric",
+   "comarca": "Selva",
+   "nom": "Cavalcada de Reis (centenari de la primera, del 1927)",
+   "lloc": "Carrers de la vila",
+   "org": "Ajuntament d'Hostalric",
+   "dies": [
+    [
+     "2027-01-05",
+     "18:00",
+     "C. Girona, av. Fortalesa, Via Romana, c. Major, c. Raval i c. Ravalet"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-hostalric.pdf",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "",
+   "poble": "L'Escala",
+   "comarca": "Alt Empordà",
+   "nom": "Arribada dels Reis d'Orient per mar",
+   "lloc": "La Platja (desembarcament); rua pels carrers La Platja, Santa Màxima, Maranges, de la Torre, del Mar, Enric Serra, placeta del Peix i c. Pintor Joan Massanet fins a la pl. de l'Església (espectacle de màgia i color)",
+   "org": "Associació Skalamàgica",
+   "dies": [
+    [
+     "2027-01-05",
+     "18:00",
+     "Desembarcament a la platja"
+    ]
+   ],
+   "rang": "",
+   "horari": "",
+   "preu": "Gratuït",
+   "font": "https://guiaderoses.net/alt-emporda/lescala/lescala-presenta-un-nadal-amb-mes-de-40-activitats-i-essencia-marinera/ | https://surtdecasa.cat/emporda/agenda/2027/cavalcada-de-reis-lescala/273600 (consultat 31/12/2026)",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Mont-ras",
+   "comarca": "Baix Empordà",
+   "nom": "Campament Reial i arribada de SSMM els Reis d'Orient",
+   "lloc": "Pavelló municipal Mª Rosa Escribano Checa",
+   "org": "Ajuntament de Mont-ras",
+   "dies": [
+    [
+     "2027-01-05",
+     "18:00",
+     "Cavalcada a les 18 h; obertura del campament a les 18.30 h; recepció dels Reis a les 19 h i xocolatada"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://mont-ras.cat/viu-el-nadal-a-mont-ras-3/",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Osor",
+   "comarca": "Selva",
+   "nom": "Arribada de Ses Majestats els Reis d'Orient",
+   "lloc": "Torre de Recs",
+   "org": "Ajuntament d'Osor",
+   "dies": [
+    [
+     "2027-01-05",
+     "18:00",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.osor.cat/2026/12/03/programa-festes-de-nadal/",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Palafrugell",
+   "comarca": "Baix Empordà",
+   "nom": "Arribada en barca dels Reis d'Orient",
+   "lloc": "Port de Llafranc",
+   "org": "Ajuntament de Palafrugell",
+   "dies": [
+    [
+     "2027-01-05",
+     "18:00",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://nadal.palafrugell.cat/agenda.html",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Palamós",
+   "comarca": "Baix Empordà",
+   "nom": "Arribada de Ses Majestats els Reis Mags d'Orient",
+   "lloc": "Moll pesquer → principals carrers → Teatre La Gorga",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-05",
+     "18:00",
+     "Arribada per mar al moll pesquer a les 18 h; després cavalcada fins al Teatre La Gorga"
+    ]
+   ],
+   "rang": null,
+   "horari": "18 h arribada per mar al moll pesquer; cavalcada fins al Teatre La Gorga (sense hora)",
+   "preu": "",
+   "font": "https://surtdecasa.cat/emporda/agenda/2026/nadal-palamos/272346 | https://www.radiocapital.cat/palamos-i-sant-joan-estrena-la-programacio-de-nadal-amb-lencesa-de-llums-i-un-mes-dactivitats/",
+   "pc": "",
+   "estat": "confirmat (hora de la cavalcada no indicada)"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Vilajuïga",
+   "comarca": "Alt Empordà",
+   "nom": "Arribada dels Reis Mags",
+   "lloc": "Font del Racó",
+   "org": "Ajuntament de Vilajuïga",
+   "dies": [
+    [
+     "2027-01-05",
+     "18:00",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.vilajuiga.cat/ca/agenda/agenda-nadalenca-vilajuiga/",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "El Port de la Selva",
+   "comarca": "Alt Empordà",
+   "nom": "Arribada de SSMM els Tres Reis d'Orient",
+   "lloc": "",
+   "org": "Ajuntament del Port de la Selva",
+   "dies": [
+    [
+     "2027-01-05",
+     "18:15",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "La fitxa diu \"Dimecres 5 de gener\" (el 5/1/2027 és dimarts)",
+   "preu": "",
+   "font": "https://surtdecasa.cat/emporda/agenda/2026/festes-de-nadal-al-port-de-la-selva/272294",
+   "pc": "",
+   "estat": "per confirmar: dia de la setmana erroni a la font, sense lloc"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Arbúcies",
+   "comarca": "Selva",
+   "nom": "Cavalcada de Reis",
+   "lloc": "Plaça 1 d'Octubre",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-05",
+     "18:30",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.vine.cat/esdeveniment/821991-cavalcada-de-reis/",
+   "pc": "",
+   "estat": "per confirmar: només resum vine.cat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Sant Feliu de Guíxols",
+   "comarca": "Baix Empordà",
+   "nom": "Cavalcada de Ses Majestats els Reis d'Orient",
+   "lloc": "Sortida: Guixols Arena; recorregut fins al Monestir (video mapping)",
+   "org": "Ajuntament de Sant Feliu de Guíxols",
+   "dies": [
+    [
+     "2027-01-05",
+     "18:30",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "Ràdio Sant Feliu (10/11): \"a dos quarts de set de la tarda\". Falta el recorregut",
+   "preu": "",
+   "font": "https://www.rsf.cat/obertes-les-inscripcions-per-fer-de-voluntari-a-les-activitats-de-reis-2027/ | https://guixols.cat/nadal (18/12, pàgina \"Nadal 2026-2027\", avançament gener 2027)",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Sant Pere Pescador",
+   "comarca": "Alt Empordà",
+   "nom": "Arribada dels Reis Mags",
+   "lloc": "Diversos espais",
+   "org": "Ajuntament de Sant Pere Pescador",
+   "dies": [
+    [
+     "2027-01-05",
+     "18:30",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "Instagram municipal deia 18 h; surtdecasa diu 18.30 h",
+   "preu": "",
+   "font": "https://surtdecasa.cat/emporda/agenda/2027/cavalcada-de-reis-sant-pere-pescador/272006",
+   "pc": "horari",
+   "estat": "per confirmar: hora (Instagram i Empordà Turisme 18 h; surtdecasa 18.30 h) i lloc"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Santa Cristina d'Aro",
+   "comarca": "Baix Empordà",
+   "nom": "Rua dels Reis Mags d'Orient",
+   "lloc": "",
+   "org": "Ajuntament de Santa Cristina d'Aro",
+   "dies": [
+    [
+     "2027-01-05",
+     "18:30",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://surtdecasa.cat/emporda/agenda/2026/nadal-santa-cristina-daro/272265",
+   "pc": "",
+   "estat": "per confirmar: agregador, sense lloc"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Viladamat",
+   "comarca": "Alt Empordà",
+   "nom": "Campament reial i visita dels Reis d'Orient",
+   "lloc": "Plaça de l'Església (trobada als baixos de l'Ajuntament)",
+   "org": "Ajuntament de Viladamat",
+   "dies": [
+    [
+     "2027-01-05",
+     "18:30",
+     "Si plou, al Local Social"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://viladamat.cat/agenda-de-nadal-a-viladamat/",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Torroella de Montgrí",
+   "comarca": "Baix Empordà",
+   "nom": "Cavalcada dels Tres Reis de l'Orient (l'Estartit)",
+   "lloc": "Del port de l'Estartit al passeig Marítim",
+   "org": "Els Reis de l'Estartit",
+   "dies": [
+    [
+     "2027-01-05",
+     "18:45",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.vine.cat/esdeveniment/517655-cavalcada-dels-tres-reis-de-l-orient/",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Figueres",
+   "comarca": "Alt Empordà",
+   "nom": "Gran Cavalcada de Reis",
+   "lloc": "Sortida del c. Borrassà (Creu de la Mà) → c. Nou, pl. Ernest Vila, c. Castelló, pl. del Gra, c. Rutlla, c. d'en Blanch, c. Caamaño i la Rambla; els Reis acaben a peu per la Rambla i el c. Girona fins a la pl. de l'Ajuntament (arribada cap a 2/4 de 9)",
+   "org": "Ajuntament de Figueres",
+   "dies": [
+    [
+     "2027-01-05",
+     "19:00",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://surtdecasa.cat/emporda/agenda/2026/nadal-figueres/272035 | https://www.gerio.cat/noticia/1768756/consulta-les-10-activitats-imprescindibles-per-viure-el-nadal-a-figueres",
+   "pc": "lloc",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Roses",
+   "comarca": "Alt Empordà",
+   "nom": "Cavalcada dels Reis d'Orient a Roses",
+   "lloc": "Av. de Rhode (port esportiu) → pl. de Catalunya",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-05",
+     "19:00",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "19 h cavalcada; 20.30 h parlament dels Reis al balcó de l'Ajuntament. Tram sense soroll de la rotonda del port esportiu al c. de Llevant",
+   "preu": "",
+   "font": "https://www.vine.cat/esdeveniment/779546-cavalcada-dels-reis-d-orient-a-roses/",
+   "pc": "",
+   "estat": "per confirmar: punt de sortida (Empordà Turisme: av. de Rhode, port esportiu; vine.cat: cruïlla av. de la Ràpita amb c. Josep Tarradellas). Hora 19 h coincident"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Vilabertran",
+   "comarca": "Alt Empordà",
+   "nom": "Cavalcada de Ses Majestats els Reis d'Orient (amb la Xaranga Maracuyà)",
+   "lloc": "Pels carrers fins a l'església de Santa Maria",
+   "org": "Associació els Reis",
+   "dies": [
+    [
+     "2027-01-05",
+     "19:00",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://vilabertran.cat/nadal-a-vilabertran-2026-2027/",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Castell d'Aro, Platja d'Aro i s'Agaró",
+   "comarca": "Baix Empordà",
+   "nom": "Cavalcada dels Reis d'Orient a Castell d'Aro",
+   "lloc": "Castell d'Aro",
+   "org": "Ajuntament",
+   "dies": [
+    [
+     "2027-01-05",
+     "20:00",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://femturisme.cat/adjunts/agenda/viu-el-nadal-a-castell-d-aro-s-agaro-i-platja-d-aro.pdf",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Lloret de Mar",
+   "comarca": "Selva",
+   "nom": "Rebuda dels Reis a l'Ajuntament i recollida de cartes",
+   "lloc": "Ajuntament (balcó / pl. de la Vila)",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-05",
+     "20:00",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "Pa i sal, discurs reial i cartes als trons reials. Web: 20 h al balcó; nota de premsa del 27/11: 19.30 h a la pl. de la Vila",
+   "preu": "",
+   "font": "https://www.lloret.cat/sites/nadal/",
+   "pc": "horari",
+   "estat": "per confirmar: hora (20 h web vs 19.30 h nota de premsa)"
+  },
+  {
+   "cat": "",
+   "poble": "Castelló d'Empúries",
+   "comarca": "Alt Empordà",
+   "nom": "Arribada dels Reis d'Orient (Empuriabrava i centre històric)",
+   "lloc": "Empuriabrava i centre històric de Castelló",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-05",
+     "",
+     ""
+    ]
+   ],
+   "rang": "",
+   "horari": "",
+   "preu": "",
+   "font": "https://guiaderoses.net/alt-emporda/castello-dempuries/castello-dempuries-i-empuriabrava-presenten-lagenda-de-nadal-2026-27/",
+   "pc": "",
+   "estat": "per confirmar: hora i recorregut"
+  },
+  {
+   "cat": "",
+   "poble": "Navata",
+   "comarca": "Alt Empordà",
+   "nom": "Cavalcada de Reis",
+   "lloc": "",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-05",
+     "",
+     ""
+    ]
+   ],
+   "rang": "",
+   "horari": "",
+   "preu": "",
+   "font": "https://empordaturisme.com/en/blog/christmas-in-the-alt-emporda-2026-lights-markets-new-years-eve-and-three-kings/",
+   "pc": "",
+   "estat": "per confirmar: hora i lloc"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Vidreres",
+   "comarca": "Selva",
+   "nom": "Cavalcada de SSMM els Reis Mags d'Orient",
+   "lloc": "Salutació als Reis a l'Haima del campament reial, plaça Lluís Companys (reserva en línia fins al 03/01); cavalcada: hora i recorregut sense publicar",
+   "org": "Ajuntament de Vidreres",
+   "dies": [
+    [
+     "2027-01-05",
+     "19:30",
+     "Salutació als Reis: 0-5 anys 19:30-20:40; 6-12 anys 20:50-21:40 (reserva en línia, residents o escolaritzats a Vidreres)"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://surtdecasa.cat/girona/agenda/2026/nadal-vidreres/272601 | https://vidreres.cat/reserves-en-linia-de-les-entrades-per-a-la-salutacio-a-ses-majestats-els-reis-dorient/ (18/12, publicat 14/12)",
+   "pc": "",
+   "estat": "confirmat: salutació als Reis (data, hora i lloc); per confirmar: hora i recorregut de la cavalcada"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Banyoles",
+   "comarca": "Pla de l'Estany",
+   "nom": "Cavalcada de Ses Majestats els Reis d'Orient",
+   "lloc": "",
+   "org": "Ajuntament de Banyoles",
+   "dies": [
+    [
+     "2027-01-05",
+     "",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://banyoles.cat/ajuntament/ajuntament/informacio-municipal/agenda/benvinguda-a-ses-majestats-els-reis-dorient-i-cavalcada-reial-1 (18/12: només \"5 de gener de 2027\", sense hora ni lloc; 2023: 18 h Passeig Darder, no aplicable)",
+   "pc": "hora i lloc",
+   "estat": "per confirmar: hora i lloc"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Salt",
+   "comarca": "Gironès",
+   "nom": "Cavalcada dels Reis Mags d'Orient",
+   "lloc": "",
+   "org": "Ajuntament de Salt",
+   "dies": [
+    [
+     "2027-01-05",
+     "",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "Recollida de cartes (Princesa Samarcanda) uns dies abans, sense data ni lloc",
+   "preu": "",
+   "font": "https://www.viladesalt.cat/wp-content/uploads/2026/11/Calendari-Salt-2027-WEB.pdf (calendari 2027: 5 de gener, carrosses pels carrers; sense hora ni lloc)",
+   "pc": "hora i lloc",
+   "estat": "per confirmar: hora i lloc"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Sant Feliu de Guíxols",
+   "comarca": "Baix Empordà",
+   "org": "Ajuntament de Sant Feliu de Guíxols (Àrea d'Esdeveniments de Ciutat i Àrea d'infància i joventut)",
+   "rang": null,
+   "horari": "",
+   "preu": "gratuït",
+   "font": "https://guixols.cat/nadal (18/12, pàgina \"Nadal 2026-2027\", avançament gener 2027)",
+   "pc": "",
+   "estat": "confirmat",
+   "nom": "Arribada dels Patges Reials amb el Mag Sàbat i recollida de cartes",
+   "lloc": "Museu de la Joguina",
+   "dies": [
+    [
+     "2027-01-02",
+     "19:00",
+     ""
+    ]
+   ]
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Sant Feliu de Guíxols",
+   "comarca": "Baix Empordà",
+   "org": "Associació de Veïns de Vilartagues, Àrea d'Esdeveniments de Ciutat i Àrea d'infància i joventut",
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://guixols.cat/nadal (18/12, pàgina \"Nadal 2026-2027\", avançament gener 2027)",
+   "pc": "",
+   "estat": "confirmat",
+   "nom": "Entrega de cartes als patges reials",
+   "lloc": "Plaça Salvador Espriu i Museu de la Joguina",
+   "dies": [
+    [
+     "2027-01-03",
+     "19:00",
+     ""
+    ]
+   ]
+  },
+  {
+   "cat": "Reis",
+   "poble": "Figueres (Vilatenim)",
+   "comarca": "Alt Empordà",
+   "nom": "Tallers, carter reial i xocolatada (Consell Municipal de Vilatenim)",
+   "lloc": "Consell Municipal de Vilatenim, Figueres",
+   "org": "",
+   "dies": [
+    [
+     "2026-12-30",
+     "",
+     ""
+    ]
+   ],
+   "rang": "",
+   "horari": "",
+   "preu": "",
+   "font": "https://www.instagram.com/p/DhN0SVJhhqB (@cre_vilatenim, 21/12; via VISITES_CENS 23/12 1105 CARNAVAL)",
+   "pc": false,
+   "estat": "per confirmar: hora (el post no en diu); portat d'un altre cens"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Riells i Viabrea",
+   "comarca": "La Selva",
+   "nom": "Cavalcada de Reis (arribada dels Reis Mags i inici de la cavalcada)",
+   "lloc": "Estació de Riells i Viabrea",
+   "org": "Ajuntament de Riells i Viabrea",
+   "dies": [
+    [
+     "2027-01-05",
+     "18:30",
+     "Arribada dels Reis Mags i inici de la cavalcada"
+    ]
+   ],
+   "rang": null,
+   "horari": "Recorregut urbà: av. M. P. Ribot, carretera Breda-La Batlloria i c. Major fins al Pavelló",
+   "preu": "",
+   "font": "https://surtdecasa.cat/girona/agenda/2027/cavalcada-de-reis-riells-i-viabrea/273282",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Palamós",
+   "comarca": "Baix Empordà",
+   "nom": "Carter Reial",
+   "lloc": "Jardins de l'1 d'Octubre",
+   "org": "",
+   "dies": [
+    [
+     "2026-12-27",
+     "12:00",
+     "De 12 a 13:30 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "12 a 13:30 h",
+   "preu": "",
+   "font": "https://www.instagram.com/activitats_baixemporda (via VISITES_CENS_2026-12-26_0215_CENSAB)",
+   "pc": "",
+   "estat": "confirmat (portat del cens A+B)"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Girona",
+   "comarca": "Gironès",
+   "nom": "Actuacions de patges per la ciutat (abans de la cavalcada)",
+   "lloc": "Diversos punts de la ciutat (baixades d'escaladors a la pl. del Vi i a la pl. de Catalunya)",
+   "org": "Ajuntament de Girona",
+   "dies": [
+    [
+     "2027-01-05",
+     "10:30",
+     "De 10.30 a 12.30 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://web.girona.cat/nadal/reis/cavalcada (consultat 28/12/2026)",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Girona",
+   "comarca": "Gironès",
+   "nom": "Bústies i recollida de cartes al portal de l'Ajuntament",
+   "lloc": "Portal de l'Ajuntament",
+   "org": "Ajuntament de Girona",
+   "dies": [
+    [
+     "2027-01-02",
+     "10:30",
+     "10.30-13.30 h"
+    ],
+    [
+     "2027-01-03",
+     "10:30",
+     "10.30-13.30 h"
+    ],
+    [
+     "2027-01-04",
+     "10:30",
+     "10.30-13.30 h i 16.30-19 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://web.girona.cat/nadal/reis/cavalcada (consultat 28/12/2026)",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Sant Hilari Sacalm",
+   "comarca": "Selva",
+   "nom": "Carter Reial",
+   "lloc": "Can Rovira (Oficina de Turisme)",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-02",
+     "10:15",
+     "10.15-13 h i 16.15-19 h"
+    ],
+    [
+     "2027-01-03",
+     "10:15",
+     "10.15-13 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "https://www.santhilari.cat/ (consultat 28/12/2026)",
+   "pc": "",
+   "estat": "confirmat"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Calonge i Sant Antoni",
+   "comarca": "Baix Empordà",
+   "nom": "Campament Reial",
+   "lloc": "",
+   "org": "",
+   "dies": [
+    [
+     "2027-01-04",
+     "18:00",
+     "De 18 a 21 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "Instagram @activitats_baixemporda (via cens A+B, 29/12)",
+   "pc": "",
+   "estat": "per confirmar: lloc exacte (la font diu només Sant Antoni de Calonge); portat d'un altre cens"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Figueres",
+   "comarca": "Alt Empordà",
+   "nom": "Taller de fanalets (Reis)",
+   "lloc": "Pl. del Doctor Ernest Vila",
+   "org": "Comerç Figueres",
+   "dies": [
+    [
+     "2027-01-04",
+     "17:00",
+     ""
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "Instagram @comercfigueres (via cens A+B, 30/12 10:06)",
+   "pc": "",
+   "estat": "confirmat; portat d'un altre cens"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Figueres",
+   "comarca": "Alt Empordà",
+   "nom": "Recollida de cartes amb el Patge Reial",
+   "lloc": "Casa Vila Moner, C/ Nou 18",
+   "org": "Comerç Figueres",
+   "dies": [
+    [
+     "2027-01-04",
+     "18:00",
+     "De 18 a 20 h"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "Instagram @comercfigueres (via cens A+B, 30/12 10:06)",
+   "pc": "",
+   "estat": "confirmat; portat d'un altre cens"
+  },
+  {
+   "cat": "concert",
+   "poble": "Figueres",
+   "comarca": "Alt Empordà",
+   "nom": "Reis del Rock",
+   "lloc": "El Bar de La Cate",
+   "org": "@barlacate",
+   "dies": [
+    [
+     "2027-01-05",
+     "22:30",
+     "A partir de les 22:30"
+    ]
+   ],
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "font": "Instagram @barlacate (via cens A+B, 30/12 10:06)",
+   "pc": "",
+   "estat": "confirmat; portat d'un altre cens (no és cavalcada)"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Cassà de la Selva",
+   "comarca": "Gironès",
+   "org": "",
+   "rang": null,
+   "horari": "",
+   "preu": "",
+   "pc": "",
+   "font": "https://surtdecasa.cat/girona/agenda/2027/arribada-dels-reis-mags-cassa-de-la-selva/273637 (consultat 31/12/2026; còpia del 30/12)",
+   "nom": "Campament Reial",
+   "lloc": "Diversos espais",
+   "dies": [
+    [
+     "2027-01-04",
+     "17:30",
+     "De 17.30 a 20 h"
+    ]
+   ],
+   "estat": "confirmat (hora); per confirmar: lloc exacte"
+  },
+  {
+   "cat": "tradicio",
+   "poble": "Cassà de la Selva",
+   "comarca": "Gironès",
+   "org": "",
+   "rang": null,
+   "horari": "Recorregut: Parc de l'Estació, Rambla Onze de Setembre, carretera Marina, c. Indústria, pl. de la Coma",
+   "preu": "",
+   "pc": "",
+   "font": "https://surtdecasa.cat/girona/agenda/2027/arribada-dels-reis-mags-cassa-de-la-selva/273637 (consultat 31/12/2026; còpia del 30/12)",
+   "nom": "Campament Reial, entrega de la clau i Cavalcada de Reis",
+   "lloc": "Campament al Parc de l'Estació; discurs reial a la pl. de la Coma",
+   "dies": [
+    [
+     "2027-01-05",
+     "19:00",
+     "Campament 15-18.30 h; 18.30 h entrega de la clau del poble; 19 h inici de la cavalcada"
+    ]
+   ],
+   "estat": "confirmat"
+  }
+ ]
+}
