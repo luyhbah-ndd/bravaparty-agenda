@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2026-12-31T06:56:50Z",
+  "updated_at": "2027-01-01T06:38:09Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -7573,6 +7573,60 @@
       "source_url": "https://livesic.com/evento/concert-d-any-nou-de-la-coral-silene-20270110113000-74456",
       "source_label": "livesic.com",
       "checked_on": "2026-12-30"
+    },
+    {
+      "id": "2027-01-02-17-00-rumba-eric-rumba-jardins-gala-girona",
+      "title": "Rumba a Jardins Gala: Eric Rumba",
+      "date": "2027-01-02",
+      "start_time": "17:00",
+      "end_time": "22:00",
+      "venue": "Jardins Gala",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "price": "Gratuït",
+      "artists": [
+        "Eric Rumba"
+      ],
+      "description": "Rumba els dissabtes de gener a Jardins Gala, de 17 a 22 h.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhiubM2Ix-J/",
+      "source_label": "@jardinsgala",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "2027-01-09-17-00-rumba-magare-jardins-gala-girona",
+      "title": "Rumba a Jardins Gala: Magaré",
+      "date": "2027-01-09",
+      "start_time": "17:00",
+      "end_time": "22:00",
+      "venue": "Jardins Gala",
+      "municipality": "Girona",
+      "comarca": "Gironès",
+      "price": "Gratuït",
+      "artists": [
+        "Magaré"
+      ],
+      "description": "Rumba els dissabtes de gener a Jardins Gala, de 17 a 22 h.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhiubM2Ix-J/",
+      "source_label": "@jardinsgala",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "2027-01-04-15-00-taller-de-fanalets-societat-l-amistat-cadaques",
+      "title": "Taller de fanalets de Reis",
+      "date": "2027-01-04",
+      "start_time": "15:00",
+      "end_time": "18:00",
+      "venue": "Societat l'Amistat",
+      "municipality": "Cadaqués",
+      "comarca": "Alt Empordà",
+      "price": "5 €",
+      "description": "Places limitades, per a nens de 0 a 7 anys acompanyats.",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/Dhm4P6kIXuY/",
+      "source_label": "@ajuntamentcadaques",
+      "checked_on": "2027-01-01"
     }
   ]
 }
