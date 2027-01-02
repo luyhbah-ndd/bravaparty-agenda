@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "updated_at": "2027-01-01T06:56:44Z",
+  "updated_at": "2027-01-02T06:50:00Z",
   "timezone": "Europe/Madrid",
   "recomanats": [
     {
@@ -6409,6 +6409,32 @@
       "source_url": "https://www.instagram.com/p/Dhm4P6kIXuY/",
       "source_label": "@ajuntamentcadaques",
       "checked_on": "2027-01-01"
+    },
+    {
+      "id": "2027-01-03-18-30-quina-livingroses-roses",
+      "title": "Quina de Nadal (Living Roses Empresaris)",
+      "date": "2027-01-03",
+      "start_time": "18:30",
+      "venue": "Plaça de Frederic Rahola",
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhlPwHyBzof/",
+      "source_label": "@livingroses_empresaris",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "id": "2027-01-06-18-30-quina-livingroses-roses",
+      "title": "Quina de Nadal (Living Roses Empresaris)",
+      "date": "2027-01-06",
+      "start_time": "18:30",
+      "venue": "Plaça de Frederic Rahola",
+      "municipality": "Roses",
+      "comarca": "Alt Empordà",
+      "status": "confirmed",
+      "source_url": "https://www.instagram.com/p/DhlPwHyBzof/",
+      "source_label": "@livingroses_empresaris",
+      "checked_on": "2027-01-02"
     }
   ]
 }
